@@ -192,7 +192,7 @@ for p in load('area_places.json', {'places': []})['places']:
         kw = zh.split('·')[0].strip() + (' ' + m.group(1) if m else '')
     add({'kw': kw, 'ko': p['ko'], 'zh': zh, 'addr': p.get('addr') or '', 'area': p.get('area') or (area_by_ll(ll) if ll else ''), 'cat': p.get('cat') or 'other',
          'desc': p.get('desc') or '', 'note': '' if p.get('conf') == '2+' else '소개한 곳이 하나뿐이에요. 가기 전에 영업을 확인해요.',
-         'rating': p.get('rating'), 'ratingSrc': p.get('ratingSrc') or '', 'll': ll, 'approx': approx})
+         'rating': p.get('rating'), 'ratingSrc': re.sub(r'\((\d+) reviews?\)', r'(후기 \1건)', (p.get('ratingSrc') or '').replace('携程', '씨트립')), 'll': ll, 'approx': approx})
 
 # 4) 약국·병원
 # 좌표(WGS84): 병원은 OSM에서 찾은 값, 약국은 주소의 거리·번지로 잡은 대략 위치
