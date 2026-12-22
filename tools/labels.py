@@ -5,7 +5,7 @@ import json, os, math, sys
 from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ko import ko_name, HAN
+from ko import ko_name, HAN, reading
 from build import wgs2gcj
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -238,7 +238,7 @@ for el in load('roads.json'):
 
 pts.sort(key=lambda p: p[3])
 roads.sort(key=lambda p: (p[3], -p[5]))
-out = {'names': names, 'zh': znames, 'pts': pts, 'roads': roads}
+out = {'names': names, 'zh': znames, 'rd': [reading(z) for z in znames], 'pts': pts, 'roads': roads}
 with open(os.path.join(ROOT, 'labels.json'), 'w', encoding='utf-8', newline='\n') as f:
     json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
 with open(os.path.join(ROOT, 'src', 'osm_pharm.json'), 'w', encoding='utf-8', newline='\n') as f:

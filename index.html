@@ -57,6 +57,8 @@ body{color:var(--ink);font:16px/1.5 system-ui,"Malgun Gothic","Apple SD Gothic N
 .ib{flex:none;font-size:24px;line-height:1;width:44px;height:44px;border:0;background:none;color:#c9ced6;cursor:pointer;margin:-4px -6px 0 0}
 .ib.fav[aria-pressed=true]{color:var(--star)}
 .ib.x{font-size:20px;color:var(--mute)}
+.rd{display:block;font-size:14px;color:#12917a;font-weight:600;overflow-wrap:anywhere}
+.menu .rd,.it .rd{display:inline;font-size:13px}
 .tags{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 0}
 .tag{font-size:12px;border-radius:9px;padding:1px 8px;background:var(--bg);color:var(--mute)}
 .tag.rt{color:#b97a00;font-weight:700}
@@ -167,7 +169,7 @@ map.on('click', e => {
   const c = e.containerPoint, d = DRAWN.find(r => c.x >= r[0] && c.x <= r[2] && c.y >= r[1] && c.y <= r[3]);
   if (!d) return closeSheet();
   const it = d[4], zh = LB.zh[it[5]];
-  BYID._lb = {id: '_lb', tmp: true, ko: LB.names[it[2]], zh, cat: 'other', kn: KN[it[4]] || '', ll: [it[0] / 1e5, it[1] / 1e5]};
+  BYID._lb = {id: '_lb', tmp: true, ko: LB.names[it[2]], zh, rd: (LB.rd || [])[it[5]] || '', cat: 'other', kn: KN[it[4]] || '', ll: [it[0] / 1e5, it[1] / 1e5]};
   openSheet('_lb');
 });
 const DRAWN = [], KN = {p: '지명', m: '의료', s: '학교', g: '공원·명소', w: '물', t: '교통', c: '가게', o: '시설'};
@@ -205,8 +207,8 @@ function sheetHtml(p) {
   if (p.kind === 'hospital') tags.push('<span class="tag">병원 · 처방</span>');
   if (p.plan) tags.push(`<span class="tag pl">내 일정${p.day ? ' ' + p.day + '일차' : ''}</span>`);
   if (!p.ll) tags.push('<span class="tag">지도 위치 없음</span>'); else if (p.approx) tags.push('<span class="tag">위치 대략</span>');
-  const menu = (p.menu || []).length ? '<ul class="menu">' + p.menu.map(m => `<li><b class="zh">${esc(m.zh)}</b> ${esc(m.ko)}${m.price ? ' · ' + esc(m.price) : ''}</li>`).join('') + '</ul>' : '';
-  return `<div class="hd"><div><span class="ko">${esc(p.ko)}</span><span class="zh">${esc(p.zh)}</span></div>${p.tmp ? '' : `<button class="ib fav" type="button" aria-pressed="${fav.has(p.id)}" aria-label="별표">★</button>`}<button class="ib x" type="button" aria-label="닫기">✕</button></div>
+  const menu = (p.menu || []).length ? '<ul class="menu">' + p.menu.map(m => `<li><b class="zh">${esc(m.zh)}</b>${m.rd ? ` <span class="rd">${esc(m.rd)}</span>` : ''} · ${esc(m.ko)}${m.price ? ' · ' + esc(m.price) : ''}</li>`).join('') + '</ul>' : '';
+  return `<div class="hd"><div><span class="ko">${esc(p.ko)}</span><span class="zh">${esc(p.zh)}</span>${p.rd ? `<span class="rd">${esc(p.rd)}</span>` : ''}</div>${p.tmp ? '' : `<button class="ib fav" type="button" aria-pressed="${fav.has(p.id)}" aria-label="별표">★</button>`}<button class="ib x" type="button" aria-label="닫기">✕</button></div>
 <div class="tags">${tags.join('')}</div>
 ${p.desc ? `<p class="desc">${esc(p.desc)}</p>` : ''}${menu}
 ${p.addr ? `<p class="addr zh">${esc(p.addr)}${p.phone ? ' · ' + esc(p.phone) : ''}${p.hours ? ' · ' + esc(p.hours) : ''}</p>` : ''}
@@ -258,7 +260,7 @@ function pharmInfo() {
   let h = '';
   if ((P.summary_ko || []).length) h += `<section class="info"><h3>마운자로 (穆峰达 · 替尔泊肽)</h3><ul>${li(P.summary_ko)}</ul></section>`;
   if ((P.prices || []).length) h += `<section class="info"><h3>값</h3><table>${P.prices.map(x => `<tr><td>${esc(x.strength)}</td><td>${esc(x.price)}${x.unit ? ' / ' + esc(x.unit) : ''}</td></tr>`).join('')}</table></section>`;
-  if ((P.phrases || []).length) h += `<section class="info"><h3>약국에서 보여 줄 말</h3>${P.phrases.map(x => `<button class="phr" type="button" data-zh="${esc(x.zh)}" data-ko="${esc(x.ko)}"><b class="zh">${esc(x.zh)}</b><span>${esc(x.ko)}</span></button>`).join('')}</section>`;
+  if ((P.phrases || []).length) h += `<section class="info"><h3>약국에서 보여 줄 말</h3>${P.phrases.map(x => `<button class="phr" type="button" data-zh="${esc(x.zh)}" data-ko="${esc(x.ko)}" data-rd="${esc(x.rd || '')}"><b class="zh">${esc(x.zh)}</b>${x.rd ? `<span class="rd">${esc(x.rd)}</span>` : ''}<span>${esc(x.ko)}</span></button>`).join('')}</section>`;
   if ((P.storage_ko || []).length) h += `<section class="info"><h3>보관·들고 오기</h3><ul>${li(P.storage_ko)}</ul></section>`;
   if ((P.customs_ko || []).length) h += `<section class="info"><h3>한국 입국할 때</h3><ul>${li(P.customs_ko)}</ul></section>`;
   if ((P.unclear_ko || []).length) h += `<section class="info"><h3>확인하지 못한 것</h3><ul>${li(P.unclear_ko)}</ul></section>`;
@@ -270,7 +272,7 @@ function list() {
   let h = `<div class="ptool"><button type="button" id="favplan">내 일정 ${PLACES.filter(p => p.plan).length}곳 모두 별표</button><button type="button" id="favlink">별표 ${fav.size}곳 링크 복사</button>${fav.size ? '<button type="button" id="favclear">별표 모두 지우기</button>' : ''}</div>` + (st.cat === 'pharm' ? pharmInfo() : '');
   for (const a of [...AREAS, ['', '그 밖']]) {
     const g = hit.filter(p => (AN[p.area] ? p.area : '') === a[0]); if (!g.length) continue;
-    h += `<h2>${a[1]}</h2>` + g.map(p => { const c = CI[p.cat] || CI.other; return `<div class="it" role="button" tabindex="0" data-id="${esc(p.id)}"><em style="--k:${c[3]}">${c[2]}</em><span><b>${esc(p.ko)}</b><small class="zh">${esc(p.zh)}</small></span>${p.rating ? `<u>${esc(p.rating)}</u>` : ''}<button class="sb" type="button" aria-pressed="${fav.has(p.id)}" aria-label="별표">★</button></div>`; }).join('');
+    h += `<h2>${a[1]}</h2>` + g.map(p => { const c = CI[p.cat] || CI.other; return `<div class="it" role="button" tabindex="0" data-id="${esc(p.id)}"><em style="--k:${c[3]}">${c[2]}</em><span><b>${esc(p.ko)}</b><small class="zh">${esc(p.zh)}${p.rd ? ` <span class="rd">${esc(p.rd)}</span>` : ''}</small></span>${p.rating ? `<u>${esc(p.rating)}</u>` : ''}<button class="sb" type="button" aria-pressed="${fav.has(p.id)}" aria-label="별표">★</button></div>`; }).join('');
   }
   $('#plist').innerHTML = h || '<p class="empty">찾는 곳이 없어요.</p>';
 }
@@ -278,7 +280,7 @@ $('#listbtn').onclick = () => { list(); $('#panel').classList.add('on'); $('#pli
 $('#pclose').onclick = () => $('#panel').classList.remove('on');
 $('#plist').onclick = async e => {
   const ph = e.target.closest('.phr');
-  if (ph) { $('#big-zh').textContent = ph.dataset.zh; $('#big-ko').textContent = ph.dataset.ko; $('#big').classList.add('on'); return; }
+  if (ph) { $('#big-zh').textContent = ph.dataset.zh; $('#big-ko').textContent = (ph.dataset.rd ? ph.dataset.rd + ' — ' : '') + ph.dataset.ko; $('#big').classList.add('on'); return; }
   const saveFav = () => { ls('yp-fav', [...fav]); refresh(); };
   if (e.target.closest('#favplan')) { PLACES.forEach(p => p.plan && fav.add(p.id)); saveFav(); return toast('내 일정을 모두 별표했어요'); }
   if (e.target.closest('#favclear')) { if (e.target.dataset.sure) { fav.clear(); saveFav(); } else { e.target.dataset.sure = 1; e.target.textContent = '한 번 더 누르면 지워요'; } return; }

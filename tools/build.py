@@ -240,6 +240,17 @@ for g in groups.values():
             p['ll'] = [round(p['ll'][0] + r * math.cos(a) * 1.26, 5), round(p['ll'][1] + r * math.sin(a), 5)]
             p['approx'] = True
 
+# 한자 옆에 적을 한글 소리
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ko import reading
+for p in out:
+    p['rd'] = reading(p['zh'])
+    for m in p.get('menu') or []:
+        m['rd'] = reading(m['zh'])
+for x in ph.get('phrases', []):
+    x['rd'] = reading(x['zh'])
+
 ORDER = {'confirmed': 0, 'likely': 1, 'ask': 2}
 out.sort(key=lambda p: (0 if p.get('plan') else 1, ORDER.get(p.get('level'), 0), -(p.get('rating') or 0)))
 for p in out:

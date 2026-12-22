@@ -174,9 +174,31 @@ def ko_name(zh, keep_generic=False):
     return re.sub(r'\s+', ' ', out).strip()
 
 
+def reading(zh):
+    """중국어를 낱말 단위로 띄어 한글 소리로 적는다 (말할 때 보는 용도)."""
+    import jieba, logging
+    jieba.setLogLevel(logging.WARNING)
+    if not getattr(reading, 'ready', False):
+        for w in ('穆峰达', '替尔泊肽', '注射液', '大药房', '毓璜顶', '所城里', '朝阳街', '蓬莱小面', '鲅鱼水饺', '海肠捞饭', '芝罘'):
+            jieba.add_word(w)
+        reading.ready = True
+    s = (zh or '').replace('（', '(').replace('）', ')')
+    out = []
+    for w in jieba.cut(s):
+        out.append(translit(w) if HAN.search(w) else w)
+    t = ' '.join(x for x in out if x.strip())
+    t = re.sub(r'\s+([,.!?;:)\]，。！？；：、）])', r'\1', t)
+    t = re.sub(r'([(\[（])\s+', r'\1', t)
+    for a, b in (('，', ','), ('。', '.'), ('！', '!'), ('？', '?'), ('；', ';'), ('：', ':'), ('、', ',')):
+        t = t.replace(a, b)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
 if __name__ == '__main__':
     for t in ['朝阳街', '所城里', '烟台山', '虹口路', '大悦城', '芝罘区', '烟台毓璜顶医院', '烟台大学', '烟台市第二中学', '南大街', '北马路', '西南河路', '毓璜顶东路',
               '蓬莱阁', '养马岛', '中国工商银行(烟台分行)', '漱玉平民大药房(毓璜顶店)', '烟台蓬莱国际机场', '烟台站', '滨海广场', '第一海水浴场', '金沙滩', '牟平区', '莱山区',
               '解放路', '胜利路', '只楚路', '机场路', '沈海高速', '荣乌高速', '黄务街道', '幸福街道', '凤凰台', '烟台开发区万达广场', '家家悦超市', '张裕酒文化博物馆', '昆嵛山',
               '栖霞市', '莱州市', '龙口市', '长岛', '雪域雄鹰', '绿叶制药', '女人街', '月亮湾', '玉皇顶公园', '全聚德', '学院路', '区', '吕剧院', '军区', '曲家', '宫家岛']:
         print(t, '->', ko_name(t), '|', translit(t))
+    for t in ['你好，请问有穆峰达（替尔泊肽注射液）吗？', '秀珍蟹面', '烟台毓璜顶医院', '招牌蟹黄面', '漱玉平民大药房(毓璜顶店)', '需要处方吗？可以用护照吗？']:
+        print(t, '=>', reading(t))
