@@ -1,0 +1,271 @@
+{
+  "places": [
+    {"zh": "烟台山景区", "ko": "옌타이산 (옛 영사관 건물과 등대가 있는 해안 언덕)", "cat": "sight", "area": "zhifu_old", "addr": "", "onMap": true, "score": 3,
+     "why": "샤오훙수 일정 글 대부분이 첫 코스로 넣어요. 등대와 전망대에서 제1해수욕장과 항구가 보이고, 내려오면 바로 차오양제예요.",
+     "caution": "한 글은 오전 9시 전에 가라고 해요. 다른 여행기에는 17시 이후 화장실 불을 끈다는 말이 있어요(샤오훙수 아님).",
+     "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/698efbe40000000015031f49", "https://www.xiaohongshu.com/explore/68f5c8b1000000000703716f", "https://www.xiaohongshu.com/explore/6a321a2200000000150270a4"], "srcKind": "xhs-snippet"},
+
+    {"zh": "朝阳街", "ko": "차오양제 (근대 서양식 건물이 늘어선 보행 거리)", "cat": "sight", "area": "zhifu_old", "addr": "", "onMap": true, "score": 3,
+     "why": "여러 글이 사진 찍는 곳으로 꼽아요. 판다 인형 벽(만신호텔 곰 벽), 중수거 서점, 문구·소품 가게가 있고, 밤에는 술집과 식당에서 밴드 공연을 한다고 해요.",
+     "caution": "아침에는 사람이 적고 조용하다는 글이 있어요. 술집 이름은 확인하지 못했어요.",
+     "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a321a2200000000150270a4", "https://www.xiaohongshu.com/explore/6a4122520000000017009464", "https://www.xiaohongshu.com/mobile/question/3708089"], "srcKind": "xhs-snippet"},
+
+    {"zh": "所城里", "ko": "쒀청리 (명나라 군영 터에 남은 옛 골목)", "cat": "sight", "area": "zhifu_old", "addr": "", "onMap": true, "score": 3,
+     "why": "회색 벽돌 골목, 쉬안화먼, 하트 골목(爱心胡同), 옌타이 글자 벽이 사진 장소로 나와요. 밤에 등이 켜진 뒤가 낫다는 글이 있어요. 완다광장 바로 옆이에요.",
+     "caution": "한 글은 유명 가게만 가지 말고 안쪽 골목의 동네 간식집을 보라고 해요.",
+     "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a321a2200000000150270a4", "https://www.xiaohongshu.com/explore/6a22963d0000000036000f60", "https://www.xiaohongshu.com/explore/698da8d1000000001d013cb7"], "srcKind": "xhs-snippet"},
+
+    {"zh": "虹口1920(苹果小镇)", "ko": "훙커우1920 (사과 조형물이 있는 해변 복합 단지)", "cat": "sight", "area": "zhifu_old", "addr": "大马路111号 (하이다오르지 지점 주소로 확인)", "onMap": true, "score": 3,
+     "why": "이곳만 다룬 샤오훙수 글이 두 편 있어요. 입장료가 없고, 정문의 큰 빨간 사과 건물과 사과 분수, 문구·소품 가게 줄, 훙커우미술관이 있어요. 훙커우대주점 남쪽 입구로 들어가 바다 쪽으로 걸으라고 해요.",
+     "caution": "물범 모양 사과 롤케이크는 하루 수량이 정해져 있어 오후 2시쯤 다 팔린다고 해요.",
+     "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/68dbde2000000000070143fb", "https://www.xiaohongshu.com/explore/6a4772d3000000001603d8fb", "https://www.xiaohongshu.com/explore/6a22963d0000000036000f60"], "srcKind": "xhs-snippet"},
+
+    {"zh": "张裕酒文化博物馆", "ko": "장위 주문화박물관 (장위 와인 회사의 지하 저장고와 전시관)", "cat": "sight", "area": "zhifu_old", "addr": "", "onMap": true, "score": 3,
+     "why": "네 편 이상의 글에 나와요. 입장료 80위안, 8:00-17:00, 월요일 휴관이라고 적혀 있어요. 학생표 40위안에 레드·화이트 와인 두 잔과 브랜디 작은 병 담기가 들어 있었다는 후기가 있어요.",
+     "caution": "요금과 휴관일은 샤오훙수 글에 적힌 값이라 방문 전에 다시 확인해야 해요.",
+     "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/698da8d1000000001d013cb7", "https://www.xiaohongshu.com/explore/697f21fd000000000a02c83e", "https://www.xiaohongshu.com/explore/68f5c8b1000000000703716f"], "srcKind": "xhs-snippet"},
+
+    {"zh": "蓬莱阁", "ko": "펑라이거 (황해와 발해 경계에 선 옛 누각)", "cat": "sight", "area": "penglai", "addr": "", "onMap": true, "score": 3,
+     "why": "옌타이 9대 명소 글의 첫 번째예요. 입장료 98위안, 8:00-17:00, 하루 전에 사면 할인이라고 해요. 한 글은 누각보다 옆의 톈헝잔다오(田横栈道, 라오베이산)를 꼭 걸으라고 해요.",
+     "caution": "한 글은 누각 자체는 마지막에 짧게 보면 된다고 해요. 톈헝잔다오는 계단이 많아요. 시내에서 멀어서 빼라는 글도 있어요.",
+     "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a321a2200000000150270a4", "https://www.xiaohongshu.com/explore/6a2254f60000000007028d14", "https://www.xiaohongshu.com/explore/68da1d820000000011015c95"], "srcKind": "xhs-snippet"},
+
+    {"zh": "养马岛", "ko": "양마다오 (다리로 건너가는 섬, 해안 일주 도로)", "cat": "sight", "area": "muping_ymd", "addr": "", "onMap": true, "score": 3,
+     "why": "섬 일주 글이 여러 편 있어요. 장다오 큰 액자, 하이뤄둥, 친펑야, 롄화시자오(일몰) 순서로 전동 스쿠터를 빌려 3-4시간 돌아요. 한 글쓴이는 눈 온 뒤의 겨울이 여름보다 좋다고 썼어요.",
+     "caution": "맑은 날이 아니면 물색이 탁해요. 바람이 세요. 하이뤄둥은 썰물 때만 들어가요. 섬 안 길이 좁아 차로 돌기 어렵다고 해요. 시내에서 차로 약 45분이에요.",
+     "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/693fcf0c000000001e0212d9", "https://www.xiaohongshu.com/explore/6a14023b0000000008025b37", "https://www.xiaohongshu.com/mobile/question/2850510"], "srcKind": "xhs-snippet"},
+
+    {"zh": "烟台海昌渔人码头", "ko": "위런마터우 (하이창 어인부두, 해변 산책로와 상점가)", "cat": "sight", "area": "laishan", "addr": "", "onMap": true, "score": 3,
+     "why": "일정 글 대부분이 둘째 날 저녁 코스로 넣어요. 나무 산책로와 썰물 때 드러나는 바닷속 철길이 사진 장소예요.",
+     "caution": "철길 사진은 밀물 시간을 피해야 해요. 텐트 술집 자리는 최소 주문이 290위안쯤이라는 글이 있어요. 1월 영업 여부는 확인하지 못했어요.",
+     "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a321a2200000000150270a4", "https://www.xiaohongshu.com/explore/68da1d820000000011015c95", "https://www.xiaohongshu.com/mobile/question/3708089"], "srcKind": "xhs-snippet"},
+
+    {"zh": "金沙滩海滨公园(孤独的鲸)", "ko": "진사탄 (금모래 해변, 고래 조형물 '고독한 고래')", "cat": "sight", "area": "kaifaqu", "addr": "", "onMap": true, "score": 3,
+     "why": "톈마잔차오, 스광타, 고래 조형물, 진사탄을 하루에 묶는 일정이 여러 글에 나와요.",
+     "caution": "즈푸 구시가에서 멀고 지점 사이 거리도 멀다고 해요. 글은 모두 따뜻한 계절 기준이에요.",
+     "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/68da1d820000000011015c95", "https://www.xiaohongshu.com/explore/6a321a2200000000150270a4", "https://www.xiaohongshu.com/explore/698efbe40000000015031f49"], "srcKind": "xhs-snippet"},
+
+    {"zh": "东炮台海滨风景区", "ko": "둥파오타이 (청나라 해안 포대, 물범 만)", "cat": "sight", "area": "zhifu_old", "addr": "", "onMap": false, "score": 3,
+     "why": "세 편의 글에 나와요. 크루프 대포와 바닷가 산책로가 있고, 물범 만은 입장료 30위안에 먹이 생선 한 접시(세 마리쯤)가 들어 있다고 해요.",
+     "caution": "야생 점박이물범은 운이 좋아야 본다고 해요. 구시가 중심에서 동쪽으로 떨어져 있어요. 겨울 운영은 확인하지 못했어요.",
+     "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/697f21fd000000000a02c83e", "https://www.xiaohongshu.com/explore/68f5c8b1000000000703716f", "https://www.xiaohongshu.com/explore/6a22963d0000000036000f60"], "srcKind": "xhs-snippet"},
+
+    {"zh": "芝罘湾广场", "ko": "즈푸완 광장 (항구 옆 해변 광장)", "cat": "sight", "area": "zhifu_old", "addr": "", "onMap": true, "score": 2,
+     "why": "즈푸구 일정 글에서 옌타이산, 차오양제 다음 코스로 나와요. 17번 2층 버스가 세 곳을 모두 지나고 요금은 1위안이라고 해요.",
+     "caution": "", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/68f5c8b1000000000703716f", "https://www.xiaohongshu.com/explore/6a22963d0000000036000f60"], "srcKind": "xhs-snippet"},
+
+    {"zh": "滨海广场", "ko": "빈하이 광장 (구시가 해변 광장)", "cat": "sight", "area": "zhifu_old", "addr": "", "onMap": true, "score": 2,
+     "why": "즈푸완 광장, 옌타이산, 차오양제, 빈하이 광장, 쒀청리 순서의 도보 코스에 들어 있어요.",
+     "caution": "", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a22963d0000000036000f60", "https://www.xiaohongshu.com/explore/6a408a07000000001603ddc6"], "srcKind": "xhs-snippet"},
+
+    {"zh": "广仁路", "ko": "광런루 (옛 건물과 소품 가게 거리)", "cat": "sight", "area": "zhifu_old", "addr": "", "onMap": true, "score": 2,
+     "why": "두 편의 글이 옛 옌타이 건물과 작은 문예풍 가게가 많은 거리로 소개해요. 가는 길에 들르는 곳으로 적혀 있어요.",
+     "caution": "", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/698da8d1000000001d013cb7", "https://www.xiaohongshu.com/explore/6a4122520000000017009464"], "srcKind": "xhs-snippet"},
+
+    {"zh": "天马栈桥", "ko": "톈마 잔차오 (바다로 뻗은 다리)", "cat": "sight", "area": "kaifaqu", "addr": "", "onMap": true, "score": 2,
+     "why": "3일 일정 글과 2일 일정 글에서 첫날 출발점이에요. 톈마잔차오, 스광타, 고래 조형물, 진사탄 순서로 걸어요.",
+     "caution": "즈푸 구시가에서 멀어요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/68da1d820000000011015c95", "https://www.xiaohongshu.com/explore/6a4122520000000017009464"], "srcKind": "xhs-snippet"},
+
+    {"zh": "钟书阁(烟台朝阳街店)", "ko": "중수거 (차오양제의 서점)", "cat": "sight", "area": "zhifu_old", "addr": "", "onMap": true, "score": 2,
+     "why": "두 편의 글이 차오양제에서 사진 찍는 곳으로 꼽아요. 한 글에는 중수거, 곰 벽, 리샹서점이 모두 차오양제에 있다고 적혀 있어요.",
+     "caution": "지점 이름은 지도 앱에서 확인해야 해요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/mobile/question/3708089", "https://www.xiaohongshu.com/explore/6a4122520000000017009464"], "srcKind": "xhs-snippet"},
+
+    {"zh": "八仙过海景区", "ko": "바셴궈하이 (팔선 전설을 주제로 한 해상 공원)", "cat": "sight", "area": "penglai", "addr": "", "onMap": true, "score": 2,
+     "why": "한 글은 바셴궈하이, 펑라이거, 원청성을 하루 코스로 묶어요. 다른 글쓴이는 표를 사지 않고 밖에서 갈매기와 바다만 보고 사진을 찍었어요.",
+     "caution": "안에 들어가 본 후기는 찾지 못했어요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a2254f60000000007028d14", "https://www.xiaohongshu.com/explore/69fc6db0000000003501e293"], "srcKind": "xhs-snippet"},
+
+    {"zh": "文成城堡", "ko": "원청청바오 (바로크 양식 성, 영화 촬영지)", "cat": "sight", "area": "penglai", "addr": "", "onMap": false, "score": 2,
+     "why": "한 글이 펑라이 하루 코스에 넣고, 영화 '서홍시 수부' 촬영지라고 적어요. 샤오훙수 사진을 실은 펑파이 기사에도 펑라이 명소로 나와요.",
+     "caution": "요금과 겨울 개방은 확인하지 못했어요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/69fc6db0000000003501e293", "https://www.thepaper.cn/newsDetail_forward_24583826"], "srcKind": "xhs-snippet"},
+
+    {"zh": "旺角小渔村(二马路店)", "ko": "왕자오 샤오위춘 (어촌식 해산물·루차이 식당)", "cat": "food", "area": "zhifu_old", "addr": "二马路66号", "onMap": true, "score": 3,
+     "why": "가장 많은 글에 나온 식당이에요. 하이창라오판(개불 덮밥)과 파기름 해산물 모둠을 시키라고 해요. 해산물은 주로 삶아서 낸다고 해요. 펑파이 기사에는 2022 필식방 식당으로 적혀 있어요.",
+     "caution": "", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/68f5c8b1000000000703716f", "https://www.xiaohongshu.com/explore/6a510f3b0000000008000e17", "https://www.thepaper.cn/newsDetail_forward_24583826"], "srcKind": "xhs-snippet"},
+
+    {"zh": "李氏疙瘩汤海鲜大排档(烟台山店)", "ko": "리스 거다탕 (해산물 수제비탕과 해산물 포장마차식 식당)", "cat": "food", "area": "zhifu_old", "addr": "쒀청리점은 向阳街道福来里12号", "onMap": false, "score": 3,
+     "why": "샤오훙수 글 두 편이 옌타이산점의 해산물 거다탕을 추천해요. 건더기가 많고 가정식 맛이라고 해요. 펑파이 기사는 쒀청리점을 오래된 현지 포장마차식 식당으로 소개해요.",
+     "caution": "", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/68f5c8b1000000000703716f", "https://www.xiaohongshu.com/explore/698da8d1000000001d013cb7", "https://www.thepaper.cn/newsDetail_forward_24583826"], "srcKind": "xhs-snippet"},
+
+    {"zh": "百纳·观澜(朝阳街店)", "ko": "바이나 관란 (차오양제의 루차이 식당)", "cat": "food", "area": "zhifu_old", "addr": "", "onMap": true, "score": 2,
+     "why": "두 편의 일정 글이 삼치 물만두(鲅鱼水饺)와 해산물 거다탕의 평이 좋다고 적어요.",
+     "caution": "", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/68f5c8b1000000000703716f", "https://www.xiaohongshu.com/explore/698da8d1000000001d013cb7"], "srcKind": "xhs-snippet"},
+
+    {"zh": "荣祥海鲜", "ko": "룽샹 하이셴 (옌타이산 아래 해산물 식당)", "cat": "food", "area": "zhifu_old", "addr": "", "onMap": true, "score": 2,
+     "why": "샤오훙수 '옌타이 맛집' 모음에 두 번 나와요. 손님은 현지인이 많고, 매운 해산물 볶음과 매운 돼지 횡격막살 볶음(辣炒护心肉)이 추천 메뉴예요.",
+     "caution": "가게 환경은 보통이고 줄을 자주 선다고 해요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/mobile/question/820974"], "srcKind": "xhs-snippet"},
+
+    {"zh": "蓬莱春(芝罘店)", "ko": "펑라이춘 (오래된 루차이 식당)", "cat": "food", "area": "zhifu_old", "addr": "毓璜顶西路13号", "onMap": true, "score": 2,
+     "why": "샤오훙수 모음은 주좐다창(九转大肠)과 다루몐(打卤面)을 적고, 펑파이 기사는 싼셴 먼쯔(三鲜焖子)를 꼭 시키라고 해요. 다른 여행기에는 1인 약 90위안으로 나와요.",
+     "caution": "", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/mobile/question/820974", "https://www.thepaper.cn/newsDetail_forward_24583826"], "srcKind": "xhs-snippet"},
+
+    {"zh": "好礼家海鲜餐厅", "ko": "하오리자 (해산물 식당)", "cat": "food", "area": null, "addr": "", "onMap": false, "score": 2,
+     "why": "옌타이에 5일 머문 글쓴이가 추천했고 다른 일정 글에도 같은 내용이 있어요. 하이창라오판과 삼치 물만두를 시키고, 2인 세트가 단품보다 절반쯤 싸다고 해요.",
+     "caution": "지점과 위치가 글에 없어 지도 앱에서 찾아야 해요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/698efbe40000000015031f49", "https://www.xiaohongshu.com/explore/698da8d1000000001d013cb7"], "srcKind": "xhs-snippet"},
+
+    {"zh": "建兴饭店蓬莱小面", "ko": "젠싱 (펑라이의 샤오몐 가게)", "cat": "food", "area": "penglai", "addr": "东关路与育才街交叉口", "onMap": true, "score": 2,
+     "why": "샤오훙수 글쓴이가 펑라이거에 가는 날 여기서 먹었고 4위안짜리 한 그릇이면 된다고 해요. 펑파이 기사는 펑라이구 간식 1위 가게로 적어요.",
+     "caution": "오후까지만 영업한다고 해요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a2254f60000000007028d14", "https://www.thepaper.cn/newsDetail_forward_24583826"], "srcKind": "xhs-snippet"},
+
+    {"zh": "映像烟台(时光塔店)", "ko": "잉샹 옌타이 (진사탄 근처 해산물 식당)", "cat": "food", "area": "kaifaqu", "addr": "", "onMap": false, "score": 2,
+     "why": "두 편의 글에 나와요. 현지 친구가 데려간 9년 된 가게이고, 진열대에서 골라 바로 조리해요. 삼치 물만두와 하이창라오판을 시키라고 해요. 고래 조형물 옆이에요.",
+     "caution": "즈푸 구시가에서 멀어요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a538c4a000000001102dba1", "https://www.xiaohongshu.com/explore/6a4122520000000017009464"], "srcKind": "xhs-snippet"},
+
+    {"zh": "烟大小吃街", "ko": "옌다 샤오츠제 (옌타이대학 앞 간식 거리)", "cat": "night", "area": "laishan", "addr": "", "onMap": false, "score": 2,
+     "why": "샤오훙수 글 두 편과 펑파이 기사에 나와요. 둥베이 큰 주먹밥, 카오렁몐, 으깬 감자 비빔면을 먹으라고 하고, 실내와 실외가 함께 있으며 값이 싸다고 해요.",
+     "caution": "1월 노점 영업은 확인하지 못했어요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a510f3b0000000008000e17", "https://www.xiaohongshu.com/explore/698da8d1000000001d013cb7", "https://www.thepaper.cn/newsDetail_forward_24583826"], "srcKind": "xhs-snippet"},
+
+    {"zh": "三合园水饺(二马路店)", "ko": "싼허위안 수이자오 (물만두 전문점)", "cat": "food", "area": "zhifu_old", "addr": "", "onMap": true, "score": 1,
+     "why": "샤오훙수 '옌타이 맛집' 모음이 재료 선별, 소 만들기, 얇은 피와 많은 소로 옌타이에서 이름난 만두집이라고 적어요. 씨트립에서는 평점 4.7이고 삼치 물만두와 회향 물만두가 자주 나와요.",
+     "caution": "", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/mobile/question/820974", "https://gs.ctrip.com/html5/you/foods/170.html"], "srcKind": "xhs-snippet"},
+
+    {"zh": "东升灌浆包", "ko": "둥성 관장바오 (육즙 찐만두 가게)", "cat": "food", "area": "zhifu_old", "addr": "", "onMap": true, "score": 1,
+     "why": "혼자 여행한 글쓴이가 옥수수·돼지고기·새우 만두와 좁쌀죽을 먹고 괜찮았다고 썼어요.",
+     "caution": "대표 메뉴인 관장바오와 나오판(脑饭)은 다 팔려서 먹지 못했다고 해요. 일찍 가야 해요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a510f3b0000000008000e17"], "srcKind": "xhs-snippet"},
+
+    {"zh": "赶海儿", "ko": "간하이얼 (해산물 식당)", "cat": "food", "area": "zhifu_old", "addr": "", "onMap": true, "score": 1,
+     "why": "한 글쓴이가 옌타이산에서 내려와 점심에 갔어요. 파기름 개불, 삶은 새우, 삼치 물만두를 시켰고 양이 많았으며 과일 접시를 그냥 줬다고 해요.",
+     "caution": "점심에 사람이 많았지만 일반석은 있었다고 해요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/mobile/question/3708089"], "srcKind": "xhs-snippet"},
+
+    {"zh": "好再来蓬莱小面(文化宫南街店)", "ko": "하오짜이라이 (펑라이 샤오몐 가게)", "cat": "food", "area": "zhifu_mall", "addr": "", "onMap": false, "score": 1,
+     "why": "혼자 여행한 글쓴이가 생선 육수 면(鱼卤面)과 뼈에서 발라낸 고기(拆骨肉)를 먹었어요. 육수가 진하고 고기가 부드러우며 값이 싸다고 썼어요.",
+     "caution": "구역은 지점 이름으로 추정했어요. 주소는 지도 앱에서 확인해야 해요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a510f3b0000000008000e17"], "srcKind": "xhs-snippet"},
+
+    {"zh": "佳和鲅鱼水饺", "ko": "자허 (펑라이의 삼치 물만두 식당)", "cat": "food", "area": "penglai", "addr": "", "onMap": false, "score": 1,
+     "why": "펑라이거에 간 글쓴이가 저녁에 먹고 식감이 좋았다고 썼어요.",
+     "caution": "샤오훙수 근거는 한 편이에요. 소후에 올라온 '자허옌(佳和宴)' 추천 글 여러 편은 문장이 서로 비슷해 광고로 보여서 근거에서 뺐어요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a2254f60000000007028d14"], "srcKind": "xhs-snippet"},
+
+    {"zh": "奇山焖子", "ko": "치산 먼쯔 (옌타이식 전분묵 구이 가게)", "cat": "food", "area": "zhifu_old", "addr": "奇山东街105号", "onMap": false, "score": 1,
+     "why": "샤오훙수 사진을 실은 펑파이 기사가 옌타이 사람이 어릴 때 먹던 맛의 먼쯔 가게로 소개해요.",
+     "caution": "2023년 기사예요. 영업 여부를 확인해야 해요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.thepaper.cn/newsDetail_forward_24583826"], "srcKind": "cites-xhs"},
+
+    {"zh": "二马路野馄饨烧烤", "ko": "얼마루 예훈툰 사오카오 (훈툰과 꼬치구이 야식집)", "cat": "night", "area": "zhifu_old", "addr": "芝罘区二马路74号", "onMap": false, "score": 1,
+     "why": "샤오훙수 글에 1인 약 55위안, 심야까지 영업한다고 적혀 있어요. 옌타이산 근처예요.",
+     "caution": "근거는 한 편이에요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/mobile/question/820974"], "srcKind": "xhs-snippet"},
+
+    {"zh": "海岛日记(第一海水浴场店)", "ko": "하이다오 르지 (흰 건물의 바다 전망 카페)", "cat": "cafe", "area": "zhifu_old", "addr": "大马路111号虹口1920院内16号楼", "onMap": true, "score": 3,
+     "why": "훙커우1920 글에 문 앞 사진 장치가 나오고, 위층에 해산물 식당 촨샤오셴(船小鲜)이 있어 식사 뒤에 차를 마시기 좋다는 글이 있어요. 양마다오점은 섬 일주 글 두 편에 흰 건물과 글자 벽으로 나와요.",
+     "caution": "커피 맛에 대한 평은 찾지 못했어요. 양마다오점과 헷갈리지 않게 지점 이름을 확인해야 해요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/68dbde2000000000070143fb", "https://www.xiaohongshu.com/explore/69e6fcdf000000002200c4a1", "https://www.xiaohongshu.com/explore/693fcf0c000000001e0212d9"], "srcKind": "xhs-snippet"},
+
+    {"zh": "所图咖啡", "ko": "쒀투 카페 (쒀청리 사합원의 북카페)", "cat": "cafe", "area": "zhifu_old", "addr": "芝罘区所城里12号（原所城里社区图书馆）", "onMap": true, "score": 2,
+     "why": "옌타이 문화관광국의 카페 안내 기사가 샤오훙수 사진을 실어 소개했어요. 옛 동네 도서관을 고친 사합원이고, 밤 생야자 라테(板栗生椰拿铁)를 추천해요. 영업은 09:30-20:00로 적혀 있어요.",
+     "caution": "기사는 2022년 3월 것이에요. 다른 글은 주소를 时彦街12号로 적어요.", "lnglat": null, "coordsys": null,
+     "src": ["https://m.binzhouw.com/detail/455265"], "srcKind": "cites-xhs"},
+
+    {"zh": "ChaDu躔度咖啡(莱山灯塔店)", "ko": "찬두 카페 (흰 등대 건물 안 카페)", "cat": "cafe", "area": "laishan", "addr": "莱山区滨海中路黄海游乐城瞭望塔", "onMap": false, "score": 2,
+     "why": "샤오훙수 맛집 모음은 코코넛밀크 추이빙(椰奶翠冰)을 적고, 문화관광국 기사는 가게 특제 커피를 추천해요. 옌타이의 오래된 현지 카페라고 해요.",
+     "caution": "즈푸 구시가에서 멀어요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/mobile/question/820974", "https://m.binzhouw.com/detail/455265", "https://www.sina.cn/news/detail/5063987188204192.html"], "srcKind": "xhs-snippet"},
+
+    {"zh": "白浪咖啡(渔人码头)", "ko": "바이랑 카페 (위런마터우 바닷가 카페)", "cat": "cafe", "area": "laishan", "addr": "滨海中路45号渔人码头11号悦港西侧一楼", "onMap": true, "score": 1,
+     "why": "샤오훙수 글 한 편이 창가에서 비 오는 바다를 볼 수 있고 1인 약 35위안이라고 적어요.",
+     "caution": "웨이보 글은 성수기와 주말에 붐비고 음료 품질이 좋지 않다고 적어요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a408a07000000001603ddc6", "https://www.sina.cn/news/detail/5063987188204192.html"], "srcKind": "xhs-snippet"},
+
+    {"zh": "灼壳Fjake", "ko": "줘커 (훙커우1920의 디저트·커피 가게)", "cat": "cafe", "area": "zhifu_old", "addr": "", "onMap": true, "score": 1,
+     "why": "훙커우1920 글이 디저트 팝업 가게로 소개해요. 디저트는 가끔 바뀌고 커피 메뉴는 그대로라고 해요.",
+     "caution": "팝업 형태라 1월 영업을 확인해야 해요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/68dbde2000000000070143fb"], "srcKind": "xhs-snippet"},
+
+    {"zh": "小野院子 coffee&the store", "ko": "샤오예 위안쯔 (18층 바다 전망 카페 겸 소품 가게)", "cat": "cafe", "area": "zhifu_old", "addr": "芝罘区南山路53号天鸿凯旋大厦4号楼18楼1804", "onMap": true, "score": 1,
+     "why": "웨이보의 바다 전망 카페 10곳 글에 나와요. 고층에서 바다가 보이고 주인이 고른 소품과 옷을 팔아요.",
+     "caution": "샤오훙수 근거는 찾지 못했어요. 2024년 8월 글이에요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.sina.cn/news/detail/5063987188204192.html"], "srcKind": "other"},
+
+    {"zh": "Burno Coffee Pro 部落鸟咖啡(大悦城店)", "ko": "부뤄냐오 카페 (다웨청 6층 카페)", "cat": "cafe", "area": "zhifu_mall", "addr": "大悦城6F", "onMap": true, "score": 1,
+     "why": "웨이보의 바다 전망 카페 10곳 글에 나와요. 옌타이산과 항구가 보인다고 해요.",
+     "caution": "샤오훙수 근거는 찾지 못했어요. 2024년 8월 글이에요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.sina.cn/news/detail/5063987188204192.html"], "srcKind": "other"},
+
+    {"zh": "FUNAPPLE苹果艺术商店", "ko": "펀애플 (훙커우1920의 사과 주제 기념품 가게)", "cat": "shop", "area": "zhifu_old", "addr": "", "onMap": false, "score": 2,
+     "why": "훙커우1920 글 두 편에 나와요. 360도 사과 집 사진 장소, 갓 짠 옌타이 사과 주스, 사과 문구·소품, 도장 찍는 곳이 있어요. 트립닷컴 한국어 글에도 사과 주제 가게로 나와요.",
+     "caution": "", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/68dbde2000000000070143fb", "https://www.xiaohongshu.com/explore/6a4772d3000000001603d8fb"], "srcKind": "xhs-snippet"},
+
+    {"zh": "十字街夜市", "ko": "스쯔제 야시장", "cat": "night", "area": "zhifu_old", "addr": "", "onMap": true, "score": 1,
+     "why": "샤오훙수 사진을 실은 펑파이 기사가 옌타이 야시장 네 곳 중 하나로 적어요.",
+     "caution": "샤오훙수 글에서는 찾지 못했어요. 1월 영업 여부를 확인하지 못했어요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.thepaper.cn/newsDetail_forward_24583826"], "srcKind": "cites-xhs"},
+
+    {"zh": "南洪街", "ko": "난훙제 (먹자골목)", "cat": "night", "area": "zhifu_mall", "addr": "", "onMap": true, "score": 1,
+     "why": "샤오훙수 사진을 실은 펑파이 기사가 옌타이 야시장 네 곳 중 하나로 적어요.",
+     "caution": "샤오훙수 글에서는 찾지 못했어요. 1월 영업 여부를 확인하지 못했어요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.thepaper.cn/newsDetail_forward_24583826"], "srcKind": "cites-xhs"},
+
+    {"zh": "万达广场(烟台芝罘店)", "ko": "완다 광장 (쒀청리 옆 쇼핑몰)", "cat": "shop", "area": "zhifu_old", "addr": "", "onMap": true, "score": 1,
+     "why": "샤오훙수 글에 완다점 식당이 나와요. 둥겅다오 딤섬집, 궈샤오야오 새우완자 1인 훠궈, 완다 진제의 가리비·굴 구이 노점이에요. 굴은 겨울에 먹으라고 해요.",
+     "caution": "쇼핑몰 자체를 추천한 글은 아니에요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/mobile/question/820974", "https://www.xiaohongshu.com/mobile/question/451514"], "srcKind": "xhs-snippet"},
+
+    {"zh": "太阳谷", "ko": "타이양구 (새로 연 목욕·찜질·마사지 시설)", "cat": "massage", "area": "laishan", "addr": "莱山区 体育公园附近", "onMap": false, "score": 1,
+     "why": "샤오훙수 목욕 시설 후기 한 편이 있어요. 1층은 찜질과 식사, 2층은 휴게와 마사지, 3층은 객실이에요. 때밀이 30분 59.9위안, 숙박비 29위안으로 적혀 있어요.",
+     "caution": "입구에서 일회용 수건을 주지 않아서 수건을 가져가라고 해요. 정확한 이름과 주소는 지도 앱에서 확인해야 해요.", "lnglat": null, "coordsys": null,
+     "src": ["https://www.xiaohongshu.com/explore/6a131374000000003601fede"], "srcKind": "xhs-snippet"}
+  ],
+  "onMap_status": {
+    "xhs_supported": ["烟台山", "朝阳街", "所城里", "虹口1920", "张裕酒文化博物馆", "蓬莱阁", "养马岛", "渔人码头", "金沙滩", "芝罘湾广场", "滨海广场", "广仁路", "天马栈桥", "钟书阁", "八仙过海", "旺角小渔村", "百纳·观澜", "荣祥海鲜", "蓬莱春", "建兴面馆", "海岛日记"],
+    "xhs_single_mention": ["理想书店", "三合园水饺", "东升灌浆包", "赶海儿", "白浪咖啡", "灼壳", "万达广场"],
+    "only_cites_xhs_or_other": ["所图咖啡", "小野院子", "部落鸟咖啡 Burno", "十字街夜市", "南洪街", "8鲜蓬莱小面", "广兴果园(苹果冰淇淋)"],
+    "no_evidence_found": ["三仙山", "烟台市博物馆", "秀珍蟹面", "福山大面福山院子", "灯塔姥姥胶东海鲜面", "福来齐", "本家大院", "全聚德", "山海纪·果木烤鸭", "抹直口特色菜馆", "里所当然", "斑马LIVE HOUSE", "良子足浴", "董氏足林", "大悦城"]
+  },
+  "notes_ko": [
+    "샤오훙수 글 원문은 한 편도 열지 못했어요. 글 주소 10개를 열었는데 모두 rednote.com으로 넘어간 뒤 빈 화면만 나왔고, 우회는 시도하지 않았어요.",
+    "srcKind 'xhs-snippet'은 xiaohongshu.com으로 범위를 좁힌 웹 검색이 돌려준 글 제목과 본문 발췌만 읽었다는 뜻이에요. 요청한 세 값으로 줄이려면 'cites-xhs'와 같은 급으로 보면 돼요. 'xhs' 값은 하나도 없어요.",
+    "검색 도구가 여러 글의 발췌를 섞어서 요약해 주기 때문에 어느 문장이 어느 글에서 나왔는지는 정확하지 않을 수 있어요. src에는 그 내용이 나온 검색의 결과 글 중 가장 가까운 것을 적었어요.",
+    "좋아요 수와 저장 수는 볼 수 없었어요. score는 서로 다른 글 몇 편에 나왔는지로만 매겼어요.",
+    "검색에 잡힌 샤오훙수 글은 20편쯤이고 대부분 2025년 가을부터 2026년 사이의 일정 글이에요. 식당·카페 한 곳만 다룬 글은 거의 잡히지 않았어요. 그래서 구경할 곳의 근거는 많고 식당·카페·술집·마사지의 근거는 적어요.",
+    "여러 글에 되풀이된 음식은 하이창라오판(개불 덮밥), 삼치 물만두, 옌타이 먼쯔, 펑라이 샤오몐, 바셴궈하이 만두, 해산물 거다탕이에요. 아침으로는 펑라이 샤오몐, 유탸오, 싼탕(糁汤), 채소 말이 전병이 나와요.",
+    "숙소는 여러 글이 옌타이산·차오양제 근처를 권해요. 17번 2층 버스가 옌타이산, 차오양제, 즈푸완 광장을 지나고 요금은 1위안이라고 해요.",
+    "겨울 관련 내용은 적어요. 양마다오는 눈 온 뒤가 좋다는 글이 한 편 있고, 창다오는 바람이 세면 배가 뜨지 않는다는 글이 있어요. 펑라이거는 2월에 납매와 매화를 볼 수 있다고 해요. 야시장·텐트 술집·해변 카페의 1월 영업은 어느 글에서도 확인하지 못했어요.",
+    "해산물은 훙리시장(红利市场)에서 사서 식당에 조리를 맡기면 가공비가 한 근에 10-20위안이라는 글이 한 편 있어요.",
+    "한국어 자료에서 샤오훙수를 인용한 글은 찾지 못했어요. 트립닷컴 한국어 글에는 광싱궈위안(广兴果园)의 사과 아이스크림이 나오고, 사과 맛이 가장 진한 것을 고르라고 해요.",
+    "area가 null인 곳은 글에 위치가 없어서 비워 둔 거예요. lnglat은 어느 자료에도 좌표가 없어서 모두 null이에요.",
+    "ko의 발음은 외래어 표기법의 중국어 표기 기준으로 적었어요."
+  ],
+  "unclear_ko": [
+    "기존 후보 중 三仙山, 烟台市博物馆, 秀珍蟹面, 福山大面福山院子, 灯塔姥姥胶东海鲜面, 福来齐, 本家大院, 全聚德, 山海纪·果木烤鸭, 抹直口特色菜馆, 里所当然, 斑马LIVE HOUSE, 良子足浴, 董氏足林, 大悦城은 샤오훙수 관련 근거를 찾지 못했어요. 인기가 없다는 뜻이 아니고 검색에 잡히지 않았다는 뜻이에요.",
+    "8鲜蓬莱小面(胜利路店)은 씨트립 필수 방문 순위 2위로 나오지만 샤오훙수 근거는 없어요.",
+    "理想书店은 차오양제에 있다는 한 줄만 있어요.",
+    "建兴: 샤오훙수 글은 '建兴小面', 펑파이 기사는 '建兴饭店蓬莱小面'으로 적어요. 지도의 '建兴面馆'과 같은 가게인지 주소(东关路与育才街交叉口)로 확인해야 해요.",
+    "'옌타이 민간 미쉐린' 글의 가게는 32년 된 2대째 가게이고 하오얼펀 문어(耗儿粉八爪鱼), 자오마 새우볼, 말린 새우·게 볶음면을 추천하는데 발췌에 가게 이름이 없어요. 글 주소: https://www.xiaohongshu.com/explore/69cb7b56000000001d019869",
+    "쒀청리 근처의 오래된 빵집 후기가 있어요. 무게로 팔고 10위안 단위로 섞어 담을 수 있으며 다황빙(大黄饼)과 자오옌빙(椒盐饼)을 추천하는데 가게 이름이 없어요. 글 주소: https://www.xiaohongshu.com/explore/68db8b39000000000302e9e1",
+    "이름만 나오고 위치가 없어 목록에서 뺀 곳: 渔港甄宴·海鲜烟台菜(작은 감자 전복 조림, 싼셴 먼쯔, 바셴 만두), 平阳饭店(바셴궈하이 만두), 万盛合(하이창라오판, 전복 조림), 禄源饭店(싼셴 먼쯔, 쯔란 콩팥), 喜乐餐厅(굴 튀김, 식사 시간 줄), 老宋烧烤(제팡루 근처 옛날식 꼬치), 老味道烧烤(즈푸), 京顺朝鲜小吃(두부탕은 좋고 자장면은 느끼하다는 평), 兰宇商店(차오양제의 오래된 간식 가게).",
+    "카페 哈咖啡(秋枫), tian咖啡(라테), Coffee gospel(콩가루 시폰), 中于咖啡 Flo.Coffee(코코넛 아메리카노, 上市里祥隆中心b座30F), 拾贰(위런마터우 쪽 바다 전망)은 샤오훙수 모음에 한 번씩 나와요. 中于咖啡 외에는 주소가 없어요.",
+    "2022년 문화관광국 기사에 나온 SUGARCOFFEE 城市咖啡(滨海广场44号)와 土耳其咖啡(二马路87号世贸一楼)는 지금도 영업하는지 확인하지 못했어요.",
+    "朝阳街의 술집, 훙커우1920의 훙커우미술관 전시, 둥파오타이 물범 만의 겨울 운영은 이름이나 일정을 확인하지 못했어요.",
+    "yantai.yituidy.com의 '샤오훙수 이용자가 가 본 옌타이 인기 가게' 글은 접속이 끊겨 읽지 못했어요."
+  ]
+}

@@ -292,8 +292,29 @@ for p in out:
     for k in [k for k, v in p.items() if v in ('', None, [], False)]:
         del p[k]
 
+# 샤오훙수 조사: 이미 있는 곳에는 평을 붙이고, 두 편 이상에서 추천된 새 곳은 넣는다
+XSAME = {'烟台山景区': '烟台山', '烟台海昌渔人码头': '海昌渔人码头风景区', '八仙过海景区': '八仙过海', '建兴饭店蓬莱小面': '建兴面馆 (东关路店)', '灼壳Fjake': '灼壳',
+         'Burno Coffee Pro 部落鸟咖啡(大悦城店)': '部落鸟咖啡 Burno Coffee Pro (大悦城店)', '虹口1920(苹果小镇)': '虹口1920', '金沙滩海滨公园(孤独的鲸)': '金沙滩海滨公园', '广仁路': '广仁路开埠文化旅游区',
+         '钟书阁(烟台朝阳街店)': '钟书阁', '荣祥海鲜': '荣祥海鲜·鲁菜·音乐餐厅·东聚阁 (朝阳街店)', '旺角小渔村(二马路店)': '旺角小渔村', '百纳·观澜(朝阳街店)': '百纳·观澜', '蓬莱春(芝罘店)': '蓬莱春',
+         '万达广场(烟台芝罘店)': '万达广场', '白浪咖啡(渔人码头)': '白浪咖啡 (渔人码头店)', '东升灌浆包': '东升灌浆包 (辛庄街总店)'}
+XLL = {'东炮台海滨风景区': ([121.43072, 37.53423], False), '文成城堡': ([120.94776, 37.76517], False), 'ChaDu躔度咖啡(莱山灯塔店)': ([121.44752, 37.48856], False),
+       '映像烟台(时光塔店)': ([121.21681, 37.57461], True), 'FUNAPPLE苹果艺术商店': ([121.40768, 37.53771], True), '李氏疙瘩汤海鲜大排档(烟台山店)': ([121.40113, 37.54582], True)}
+byz = {norm(p['zh']): p for p in out}
+for x in load('xhs.json', {}).get('places', []):
+    if x['srcKind'] == 'other':
+        continue
+    o = byz.get(norm(XSAME.get(x['zh'], x['zh'])))
+    if not o:
+        if x['score'] < 2 or x['zh'] not in XLL:
+            continue
+        ll, ap = XLL[x['zh']]
+        ll = to_gcj(ll, 'wgs84')
+        o = {'id': 'h' + hashlib.md5(norm(x['zh']).encode('utf-8')).hexdigest()[:7], 'ko': x['ko'], 'zh': x['zh'], 'area': area_by_ll(ll), 'cat': x['cat'], 'desc': '', 'addr': x.get('addr') or '', 'll': ll, 'approx': ap}
+        out.append(o)
+        byz[norm(o['zh'])] = o
+    o['xhs'], o['xn'], o['xc'] = x['score'], x['why'], x.get('caution') or ''
 byzh = {norm(p['zh']): p['id'] for p in out}
-scen, PICK = [], set()
+scen = []
 for sc in load('scenarios.json', []):
     ids = []
     for z in sc['zh']:
@@ -303,11 +324,11 @@ for sc in load('scenarios.json', []):
             print('!! scenario', sc['k'], 'missing', z)
     if sc['k'] == 'depart':
         ids += AIR
-    for i in ids:
-        PICK.add(i)
     scen.append({'k': sc['k'], 'e': sc['e'], 't': sc['t'], 'tips': sc['tips'], 'ids': ids})
+# 여행모드에 남길 곳: 샤오훙수에서 두 편 이상 추천된 곳과 꼭 필요한 교통·약국·공항 식당
+PICK = {byzh[norm(z)] for z in ('烟台蓬莱国际机场', '烟台站', '烟台毓璜顶医院', '漱玉平民大药房 (毓璜顶店)', '燕喜堂 (庆善街店)') if norm(z) in byzh} | set(AIR[:2])
 for p in out:
-    if p['id'] in PICK:
+    if p['id'] in PICK or (p.get('xhs') or 0) >= 2:
         p['pick'] = 1
 pharm = {k: ph.get(k, []) for k in ('summary_ko', 'prices', 'phrases', 'storage_ko', 'customs_ko', 'unclear_ko')}
 with open(os.path.join(ROOT, 'data.js'), 'w', encoding='utf-8', newline='\n') as f:
