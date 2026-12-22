@@ -308,7 +308,7 @@ for x in load('xhs.json', {}).get('places', []):
         if x['score'] < 2 or x['zh'] not in XLL:
             continue
         ll, ap = XLL[x['zh']]
-        ll = to_gcj(ll, 'wgs84')
+        ll = to_gcj(ll, 'gcj02' if x['zh'].startswith('李氏') else 'wgs84')
         o = {'id': 'h' + hashlib.md5(norm(x['zh']).encode('utf-8')).hexdigest()[:7], 'ko': x['ko'], 'zh': x['zh'], 'area': area_by_ll(ll), 'cat': x['cat'], 'desc': '', 'addr': x.get('addr') or '', 'll': ll, 'approx': ap}
         out.append(o)
         byz[norm(o['zh'])] = o
@@ -325,6 +325,15 @@ for sc in load('scenarios.json', []):
     if sc['k'] == 'depart':
         ids += AIR
     scen.append({'k': sc['k'], 'e': sc['e'], 't': sc['t'], 'tips': sc['tips'], 'ids': ids})
+route = []
+for d in load('route.json', []):
+    ids, notes = [], []
+    for z, n in d['stops']:
+        if norm(z) in byzh:
+            ids.append(byzh[norm(z)]); notes.append(n)
+        else:
+            print('!! route', d['k'], 'missing', z)
+    route.append({'k': d['k'], 'e': '', 't': d['t'], 'tips': d['tips'], 'ids': ids, 'notes': notes})
 # 여행모드에 남길 곳: 샤오훙수에서 두 편 이상 추천된 곳과 꼭 필요한 교통·약국·공항 식당
 PICK = {byzh[norm(z)] for z in ('烟台蓬莱国际机场', '烟台站', '烟台毓璜顶医院', '漱玉平民大药房 (毓璜顶店)', '燕喜堂 (庆善街店)') if norm(z) in byzh} | set(AIR[:2])
 for p in out:
@@ -333,6 +342,7 @@ for p in out:
 pharm = {k: ph.get(k, []) for k in ('summary_ko', 'prices', 'phrases', 'storage_ko', 'customs_ko', 'unclear_ko')}
 with open(os.path.join(ROOT, 'data.js'), 'w', encoding='utf-8', newline='\n') as f:
     f.write('const PLACES = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
+    f.write('const ROUTE = ' + json.dumps(route, ensure_ascii=False, separators=(',', ':')) + ';\n')
     f.write('const SCEN = ' + json.dumps(scen, ensure_ascii=False, separators=(',', ':')) + ';\n')
     f.write('window.PHARM = ' + json.dumps(pharm, ensure_ascii=False, separators=(',', ':')) + ';\n')
 

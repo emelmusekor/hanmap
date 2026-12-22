@@ -193,11 +193,11 @@ const dpApp = p => 'dianping://searchshoplist?keyword=' + encodeURIComponent(kw(
 function toast(t) { const e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove('on'), 2000); }
 async function copy(t) { try { await navigator.clipboard.writeText(t); return true; } catch { return false; } }
 
-const SC = () => SCEN.find(x => x.k === st.sc);
+const SC = () => (st.trip ? ROUTE : SCEN).find(x => x.k === st.sc);
 const tripUrl = p => p.trip === 'train' ? 'https://kr.trip.com/trains/china/' : 'https://kr.trip.com/global-gssearch/searchlist/search?keyword=' + encodeURIComponent(kw(p));
 function match(p) {
   if (st.sc) return SC().ids.includes(p.id);  // 상황을 고르면 그 장소들만
-  if (st.trip && !(fav.has(p.id) || p.pick)) return false;  // 여행모드: 꼭 필요한 곳과 별표한 곳만
+  if (st.fv && !fav.has(p.id)) return false;  // 저장한 곳만
   if (st.cat === 'fav') { if (!fav.has(p.id)) return false; }
   else if (st.cat === 'plan') { if (!p.plan) return false; }
   else if (st.cat !== 'all' && p.cat !== st.cat) return false;
@@ -252,10 +252,17 @@ function chips() {
   const n = k => { const c = st.cat; st.cat = k; const r = PLACES.filter(match).length; st.cat = c; return r; };
   $('#cats').innerHTML = [['all', '모두'], ['fav', '★ 별표'], ['plan', '내 일정'], ...CATS].map(c => [c, n(c[0])]).filter(x => x[1] || x[0][0] === 'all' || x[0][0] === 'fav' || x[0][0] === st.cat)
     .map(([c, k]) => `<button class="chip" type="button" data-c="${c[0]}" aria-pressed="${st.cat === c[0]}">${c[2] ? c[2] + ' ' : ''}${c[1]}<small>${k}</small></button>`).join('');
-  $('#scen').innerHTML = SCEN.filter(x => x.ids.length).map(x => `<button class="chip sc" type="button" data-s="${x.k}" aria-pressed="${st.sc === x.k}">${x.e} ${x.t}</button>`).join('');
+  $('#scen').innerHTML = (st.trip ? ROUTE : SCEN).filter(x => x.ids.length).map(x => `<button class="chip sc" type="button" data-s="${x.k}" aria-pressed="${st.sc === x.k}">${x.e} ${x.t}</button>`).join('');
   $('#cats').style.display = st.sc || st.trip ? 'none' : ''; $('#map').classList.toggle('sc', !!st.sc);
 }
-function refresh() { chips(); draw(); if (typeof drawLabels === 'function' && LB) drawLabels(); if ($('#panel').classList.contains('on')) list(); }
+let rline = null;
+function drawRoute() {
+  if (rline) { rline.remove(); rline = null; }
+  if (!st.trip || !SC()) return;
+  const pts = SC().ids.map(id => BYID[id]).filter(p => p && p.ll).map(p => [p.ll[1], p.ll[0]]);
+  if (pts.length > 1) rline = L.polyline(pts, {color: '#0aa869', weight: 4, opacity: .75, dashArray: '2 9', lineCap: 'round', interactive: false}).addTo(map);
+}
+function refresh() { if (st.trip && !SC()) st.sc = 'd1'; if (!st.trip && st.sc && !SC()) st.sc = ''; drawRoute(); chips(); draw(); if (typeof drawLabels === 'function' && LB) drawLabels(); if ($('#panel').classList.contains('on')) list(); }
 
 // ---- 아래 정보 ----
 function sheetHtml(p) {
@@ -282,7 +289,7 @@ function openSheet(id, fly) {
   const prev = cur; cur = id;
   if (prev && MK[prev] && BYID[prev]) MK[prev].setIcon(icon(BYID[prev]));
   if (p.ll && !p.tmp) {
-    if (!layer.hasLayer(MK[id] || {})) { st.cat = 'all'; st.q = ''; $('#q').value = ''; if (!fav.has(id)) st.trip = false; st.sc = ''; refresh(); }
+    if (!layer.hasLayer(MK[id] || {})) { st.cat = 'all'; st.q = ''; $('#q').value = ''; st.trip = false; st.fv = false; st.sc = ''; tripUi(); refresh(); }
     MK[id].setIcon(icon(p)); MK[id].setZIndexOffset(2000);
     if (fly) map.setView([p.ll[1], p.ll[0]], Math.max(map.getZoom(), 16));
   }
@@ -294,8 +301,8 @@ function closeSheet() {
   if (prev && MK[prev] && BYID[prev]) { MK[prev].setIcon(icon(BYID[prev])); MK[prev].setZIndexOffset(fav.has(prev) ? 600 : BYID[prev].plan ? 300 : 0); }
 }
 $('#sheet').onclick = async e => {
-  if (e.target.closest('.scoff')) { st.sc = ''; closeSheet(); return refresh(); }
-  if (e.target.closest('.scfav')) { SC().ids.forEach(id => fav.add(id)); ls('yp-fav', [...fav]); chips(); return toast('모두 별표했어요. 여행모드에서 볼 수 있어요'); }
+  if (e.target.closest('.scoff')) { st.sc = ''; st.trip = false; tripUi(); closeSheet(); return refresh(); }
+  if (e.target.closest('.scfav')) { SC().ids.forEach(id => fav.add(id)); ls('yp-fav', [...fav]); chips(); return toast('모두 별표했어요. 아래 저장에서 볼 수 있어요'); }
   if (e.target.closest('.scback')) return scSheet();
   if (!cur) { if (e.target.closest('.scx')) return closeSheet(); const r = e.target.closest('.it'); if (r) openSheet(r.dataset.id, true); return; }
   const p = BYID[cur]; if (!p) return;
@@ -341,8 +348,8 @@ function list() {
   }
   $('#plist').innerHTML = h || '<p class="empty">찾는 곳이 없어요.</p>';
 }
-$('#homebtn').onclick = () => { closeSheet(); $('#panel').classList.remove('on'); if (st.sc) { st.sc = ''; refresh(); } };
-$('#favbtn').onclick = () => { if (!fav.size) return toast('저장한 곳이 없어요. 장소를 눌러 ★를 켜요'); closeSheet(); fitTo(PLACES.filter(p => p.ll && fav.has(p.id))); toast('저장한 ' + fav.size + '곳이에요'); };
+$('#homebtn').onclick = () => { closeSheet(); $('#panel').classList.remove('on'); if (st.sc || st.trip || st.fv) { st.sc = ''; st.trip = false; st.fv = false; tripUi(); refresh(); } };
+$('#favbtn').onclick = () => { if (!fav.size) return toast('저장한 곳이 없어요. 장소를 눌러 ★를 켜요'); st.trip = false; st.sc = ''; st.fv = true; st.cat = 'all'; st.q = ''; $('#q').value = ''; closeSheet(); tripUi(); refresh(); fitTo(PLACES.filter(p => p.ll && fav.has(p.id))); toast('저장한 ' + fav.size + '곳만 보여요'); };
 $('#listbtn').onclick = () => { list(); $('#panel').classList.add('on'); $('#plist').scrollTop = 0; };
 $('#pclose').onclick = () => $('#panel').classList.remove('on');
 $('#plist').onclick = async e => {
@@ -359,20 +366,21 @@ $('#plist').onclick = async e => {
 };
 $('#big-x').onclick = () => $('#big').classList.remove('on');
 
-$('#cats').onclick = e => { const b = e.target.closest('[data-c]'); if (!b) return; st.cat = b.dataset.c; st.sc = ''; closeSheet(); refresh(); if (st.cat === 'pharm' && !ls('yp-rx')) { ls('yp-rx', 1); toast('목록을 누르면 마운자로 안내가 나와요'); } };
+$('#cats').onclick = e => { const b = e.target.closest('[data-c]'); if (!b) return; st.cat = b.dataset.c; st.sc = ''; st.fv = false; tripUi(); closeSheet(); refresh(); if (st.cat === 'pharm' && !ls('yp-rx')) { ls('yp-rx', 1); toast('목록을 누르면 마운자로 안내가 나와요'); } };
 const fitTo = pts => { if (pts.length) map.fitBounds(L.latLngBounds(pts.map(p => [p.ll[1], p.ll[0]])).pad(0.2), {maxZoom: 16, paddingTopLeft: [0, 110], paddingBottomRight: [0, Math.min(innerHeight * 0.45, 360)]}); };
 function scSheet() {
   const x = SC(); if (!x) return; cur = null;
-  const rows = x.ids.map((id, i) => { const p = BYID[id], c = CI[p.cat] || CI.other; return `<div class="it" role="button" tabindex="0" data-id="${esc(id)}"><em class="no" style="--k:${c[3]}">${i + 1}</em><span><b>${esc(p.ko)}</b><small class="zh">${esc(p.zh)}</small></span></div>`; }).join('');
-  const s = $('#sheet'); s.innerHTML = `<div class="hd"><div><span class="ko">${x.e} ${esc(x.t)}</span></div><button class="ib x scx" type="button" aria-label="닫기">✕</button></div><ul class="sct">${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>${rows}<button class="scb scfav" type="button">이 ${x.ids.length}곳 모두 별표</button> <button class="scb scoff" type="button">상황 끄기</button>`;
+  const rows = x.ids.map((id, i) => { const p = BYID[id], c = CI[p.cat] || CI.other; return `<div class="it" role="button" tabindex="0" data-id="${esc(id)}"><em class="no" style="--k:${c[3]}">${i + 1}</em><span><b>${esc(p.ko)}</b><small${x.notes ? '' : ' class="zh"'}>${esc(x.notes ? x.notes[i] : p.zh)}</small></span></div>`; }).join('');
+  const s = $('#sheet'); s.innerHTML = `<div class="hd"><div><span class="ko">${x.e} ${esc(x.t)}</span></div><button class="ib x scx" type="button" aria-label="닫기">✕</button></div><ul class="sct">${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>${rows}<button class="scb scfav" type="button">이 ${x.ids.length}곳 모두 별표</button> <button class="scb scoff" type="button">${st.trip ? '여행모드 끄기' : '상황 끄기'}</button>`;
   s.scrollTop = 0; s.classList.add('on', 'scs');
 }
 $('#scen').onclick = e => {
   const b = e.target.closest('[data-s]'); if (!b) return;
-  st.sc = st.sc === b.dataset.s ? '' : b.dataset.s; closeSheet(); refresh();
+  st.sc = st.sc === b.dataset.s && !st.trip ? '' : b.dataset.s; st.fv = false; closeSheet(); refresh();
+  if (st.trip) ls('yp-day', st.sc);
   if (st.sc) { fitTo(PLACES.filter(p => p.ll && match(p))); scSheet(); }
 };
-$('#q').value = st.q; $('#q').oninput = e => { st.q = e.target.value.trim(); st.sc = ''; closeSheet(); refresh(); };
+$('#q').value = st.q; $('#q').oninput = e => { st.q = e.target.value.trim(); st.sc = ''; st.trip = false; st.fv = false; tripUi(); closeSheet(); refresh(); };
 $('#q').onkeydown = e => { if (e.key === 'Enter') { e.target.blur(); const pts = PLACES.filter(p => p.ll && match(p)); if (pts.length === 1) openSheet(pts[0].id, true); else if (pts.length) map.fitBounds(L.latLngBounds(pts.map(p => [p.ll[1], p.ll[0]])).pad(0.15), {maxZoom: 16, paddingTopLeft: [0, 110]}); else toast('찾는 곳이 없어요'); } };
 $('#lang').onclick = () => { koOn = !koOn; ls('yp-ko', koOn); setTiles(); drawLabels(); toast(koOn ? '지도 글자: 한글' : '지도 글자: 중국어 원문'); };
 
@@ -459,18 +467,17 @@ $('#loc').onclick = () => {
   }, () => toast('위치를 가져오지 못했어요'), {enableHighAccuracy: true, timeout: 10000});
 };
 // ---- 여행모드: 별표한 곳만 지도와 목록에 남겨요 ----
-function tripUi() { $('#tripbtn').setAttribute('aria-pressed', !!st.trip); $('#map').classList.toggle('trip', !!st.trip); }
+function tripUi() { $('#tripbtn').setAttribute('aria-pressed', !!st.trip); $('#favbtn').setAttribute('aria-pressed', !!st.fv); $('#homebtn').style.color = st.trip || st.fv ? '#8b9099' : ''; $('#map').classList.toggle('trip', !!st.trip); }
 const fitFav = () => { const pts = PLACES.filter(p => p.ll && fav.has(p.id)); if (pts.length) map.fitBounds(L.latLngBounds(pts.map(p => [p.ll[1], p.ll[0]])).pad(0.2), {maxZoom: 16, paddingTopLeft: [0, 110]}); };
 $('#tripbtn').onclick = () => {
-  st.sc = ''; st.trip = !st.trip; if (st.trip && st.cat !== 'all' && !PLACES.some(match)) st.cat = 'all';
-  st.cat = 'all'; st.q = ''; $('#q').value = ''; closeSheet(); tripUi(); refresh();
-  toast(st.trip ? '여행모드: 꼭 필요한 ' + PLACES.filter(match).length + '곳만 보여요' : '여행모드를 껐어요. 모든 장소가 보여요');
+  st.trip = !st.trip; st.fv = false; st.sc = st.trip ? (ls('yp-day') || 'd1') : ''; st.cat = 'all'; st.q = ''; $('#q').value = ''; closeSheet(); tripUi(); refresh();
+  if (st.trip) { fitTo(PLACES.filter(p => p.ll && match(p))); scSheet(); } else toast('여행모드를 껐어요. 모든 장소가 보여요');
 };
 // 다른 기기에서 복사한 별표 링크(#fav=...)를 열면 별표를 옮겨 와요
 const hm = location.hash.match(/^#fav=(.+)$/);
 if (hm) {
   const ids = decodeURIComponent(hm[1]).split(',').filter(id => BYID[id]); ids.forEach(id => fav.add(id)); ls('yp-fav', [...fav]);
-  history.replaceState(null, '', location.pathname); if (ids.length) { st.trip = true; setTimeout(() => { fitFav(); toast('별표 ' + ids.length + '곳을 가져왔어요'); }, 300); }
+  history.replaceState(null, '', location.pathname); if (ids.length) { st.trip = false; st.sc = ''; st.fv = true; setTimeout(() => { fitFav(); toast('별표 ' + ids.length + '곳을 가져왔어요'); }, 300); }
 }
 if (st.sc && !SC()) st.sc = '';
 tripUi(); refresh();
