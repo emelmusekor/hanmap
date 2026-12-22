@@ -194,7 +194,7 @@ function toast(t) { const e = $('#toast'); e.textContent = t; e.classList.add('o
 async function copy(t) { try { await navigator.clipboard.writeText(t); return true; } catch { return false; } }
 
 const SC = () => (st.trip ? ROUTE : SCEN).find(x => x.k === st.sc);
-const tripUrl = p => p.trip === 'train' ? 'https://kr.trip.com/trains/china/' : 'https://kr.trip.com/global-gssearch/searchlist/search?keyword=' + encodeURIComponent(kw(p));
+const tripUrl = p => p.turl || (p.trip === 'train' ? 'https://kr.trip.com/trains/china/' : p.cat === 'hotel' ? 'https://kr.trip.com/hotels/list?city=533' : 'https://kr.trip.com/things-to-do/list?keyword=' + encodeURIComponent(kw(p).split(' ')[0]));
 function match(p) {
   if (st.sc) return SC().ids.includes(p.id);  // 상황을 고르면 그 장소들만
   if (st.fv && !fav.has(p.id)) return false;  // 저장한 곳만
@@ -280,7 +280,7 @@ ${p.desc ? `<p class="desc">${esc(p.desc)}</p>` : ''}${p.xn ? `<p class="xn"><b>
 ${p.addr ? `<p class="addr zh">${esc(p.addr)}${p.phone ? ' · ' + esc(p.phone) : ''}${p.hours ? ' · ' + esc(p.hours) : ''}</p>` : ''}
 ${p.note ? `<p class="note">${esc(p.note)}</p>` : ''}
 ${st.sc && !p.tmp ? '<button class="scb scback" type="button">‹ ' + esc(SC().t) + ' 순서 보기</button>' : ''}
-${['transit', 'hotel', 'sight'].includes(p.cat) || (p.tmp && p.kn === '교통') ? `<a class="b-trip" href="${tripUrl(p)}" target="_blank" rel="noopener">${p.trip === 'train' ? '트립닷컴에서 기차표 예매' : p.cat === 'hotel' ? '트립닷컴에서 숙소 예약 검색' : '트립닷컴에서 예매·검색'}</a>` : ''}
+${p.trip === 'train' || ['hotel', 'sight'].includes(p.cat) ? `<a class="b-trip" href="${tripUrl(p)}" target="_blank" rel="noopener">${p.trip === 'train' ? '트립닷컴에서 기차표 예매' : p.cat === 'hotel' ? (p.turl ? '트립닷컴에서 이 숙소 예약' : '트립닷컴 옌타이 숙소 목록') : '트립닷컴에서 입장권 찾기'}</a>` : ''}
 ${p.cat === 'pharm' ? '<button class="phr rxg" type="button"><b style="font-size:15px">마운자로 사는 순서·값·보관·입국 안내</b></button>' : ''}
 <div class="btns"><a class="b-amap" href="${amapUrl(p)}" target="_blank" rel="noopener">고덕지도에서 보기</a><a class="b-dp" href="${dpWeb(p)}" target="_blank" rel="noopener">다중뎬핑에서 보기</a><button class="b-cp" type="button">이름 복사</button></div>`;
 }
