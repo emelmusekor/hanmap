@@ -193,6 +193,7 @@ function sheetHtml(p) {
 ${p.desc ? `<p class="desc">${esc(p.desc)}</p>` : ''}${menu}
 ${p.addr ? `<p class="addr zh">${esc(p.addr)}${p.phone ? ' · ' + esc(p.phone) : ''}${p.hours ? ' · ' + esc(p.hours) : ''}</p>` : ''}
 ${p.note ? `<p class="note">${esc(p.note)}</p>` : ''}
+${p.cat === 'pharm' ? '<button class="phr rxg" type="button"><b style="font-size:15px">마운자로 사는 순서·값·보관·입국 안내</b></button>' : ''}
 <div class="btns"><a class="b-amap" href="${amapUrl(p)}" target="_blank" rel="noopener">고덕지도에서 보기</a><a class="b-dp" href="${dpWeb(p)}" target="_blank" rel="noopener">다중뎬핑에서 보기</a><button class="b-cp" type="button">복사</button></div>`;
 }
 function openSheet(id, fly) {
@@ -214,6 +215,7 @@ function closeSheet() {
 $('#sheet').onclick = async e => {
   const p = BYID[cur]; if (!p) return;
   if (e.target.closest('.x')) return closeSheet();
+  if (e.target.closest('.rxg')) { st.cat = 'pharm'; st.q = ''; $('#q').value = ''; refresh(); list(); $('#panel').classList.add('on'); $('#plist').scrollTop = 0; return; }
   if (e.target.closest('.fav')) {
     fav.has(p.id) ? fav.delete(p.id) : fav.add(p.id); ls('yp-fav', [...fav]);
     e.target.closest('.fav').setAttribute('aria-pressed', fav.has(p.id)); chips(); if (MK[p.id]) MK[p.id].setIcon(icon(p)); return;

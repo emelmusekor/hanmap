@@ -179,13 +179,26 @@ for p in load('area_places.json', {'places': []})['places']:
          'rating': p.get('rating'), 'ratingSrc': p.get('ratingSrc') or '', 'll': ll, 'approx': bool(p.get('coordApprox'))})
 
 # 4) 약국·병원
+# 좌표(WGS84): 병원은 OSM에서 찾은 값, 약국은 주소의 거리·번지로 잡은 대략 위치
+HOSP, SWH, JFS, NDJ, BML = (121.38432, 37.53442), (121.38672, 37.53841), (121.40010, 37.53186), (121.38784, 37.53592), (121.3952, 37.5430)
+PH_LL = {norm(k): v for k, v in {
+    '烟台毓璜顶医院': (*HOSP, False), '烟台山医院': (121.40008, 37.54222, True), '烟台毓璜顶医院莱山院区': (121.41421, 37.45540, False),
+    '漱玉平民大药房(毓璜顶店)': (*HOSP, True), '燕喜堂(庆善街店)': (*HOSP, True), '中医世家(毓璜顶店)': (*HOSP, True), '立健药店(北大街店)': (*HOSP, True),
+    '烟台国药大药房': (*SWH, True), '漱玉平民大药房(解放路店)': (*JFS, True), '燕喜堂(解放路店)': (*JFS, True), '立健药店(百药堂店)': (121.40008, 37.54222, True),
+    '烟台润药大药房': (*NDJ, True), '中医世家(南大街中心店)': (*NDJ, True), '立健药店(北马路店)': (*BML, True), '燕喜堂(北马路93号)': (*BML, True),
+    '立健药店(莱山万象城一店)': (121.43311, 37.47432, True), '立健药店(开发区泰山路7号)': (121.26290, 37.55328, True)}.items()}
 ph = load('pharmacy.json', {})
 for i, p in enumerate(ph.get('places', [])):
     zh = clean_zh(p.get('zh'))
-    ll = to_gcj(p.get('lnglat'), p.get('coordsys'))
+    ll, approx = to_gcj(p.get('lnglat'), p.get('coordsys')), bool(p.get('coordApprox'))
+    if not ll and norm(zh) in PH_LL:
+        lng, lat, approx = PH_LL[norm(zh)]
+        ll = to_gcj([lng, lat], 'wgs84')
+    txt = zh + (p.get('addr') or '')
+    p['area'] = p.get('area') or ('laishan' if '莱山' in txt else 'kaifaqu' if '开发区' in txt else None)
     add({'id': 'rx%02d' % (i + 1), 'ko': p['ko'], 'zh': zh, 'addr': p.get('addr') or '', 'phone': p.get('phone') or '', 'hours': p.get('hours') or '',
          'area': p.get('area') or (area_by_ll(ll) if ll else 'zhifu_mall'), 'cat': 'pharm', 'desc': p.get('desc') or '',
-         'level': p.get('level') or 'ask', 'kind': p.get('kind') or 'pharmacy', 'll': ll, 'approx': bool(p.get('coordApprox'))})
+         'level': p.get('level') or 'ask', 'kind': p.get('kind') or 'pharmacy', 'll': ll, 'approx': approx})
 
 # 같은 자리에 겹친 핀은 조금씩 벌린다 (약 25m 간격의 원)
 groups = {}
