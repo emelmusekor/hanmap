@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>연태 지도</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<style>
+:root{color-scheme:light;--card:#fff;--ink:#1b1e24;--mute:#646b78;--line:#e1e4ea;--bg:#f4f5f7;--amap:#1677ff;--dp:#ff6633;--star:#f5a400;--ok:#12917a}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden}
+body{color:var(--ink);font:16px/1.5 system-ui,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;-webkit-text-size-adjust:100%}
+.zh{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Malgun Gothic",sans-serif}
+#map{position:fixed;inset:0;background:#e8eaed;z-index:0}
+.leaflet-container{font:inherit}
+/* 위 막대 */
+#top{position:fixed;top:0;left:0;right:0;z-index:1000;padding:calc(8px + env(safe-area-inset-top)) 8px 0;pointer-events:none}
+#top>*{pointer-events:auto}
+.bar{display:flex;gap:6px;max-width:760px;margin:0 auto}
+#q{flex:1;font:inherit;min-height:44px;border-radius:22px;border:0;background:var(--card);color:var(--ink);padding:0 16px;box-shadow:0 2px 8px rgba(0,0,0,.22)}
+.rb{flex:none;font:inherit;font-weight:700;min-height:44px;border-radius:22px;border:0;background:var(--card);color:var(--ink);padding:0 16px;box-shadow:0 2px 8px rgba(0,0,0,.22);cursor:pointer}
+.row{display:flex;gap:6px;overflow-x:auto;padding:6px 0 4px;max-width:760px;margin:0 auto;scrollbar-width:none}
+.row::-webkit-scrollbar{display:none}
+.chip{flex:none;font:inherit;font-size:14px;min-height:34px;border-radius:17px;border:0;background:var(--card);color:var(--ink);padding:0 11px;cursor:pointer;white-space:nowrap;box-shadow:0 1px 5px rgba(0,0,0,.2)}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.chip small{opacity:.6;margin-left:3px}
+.chip.ar{background:rgba(255,255,255,.88);font-size:13px;min-height:30px}
+/* 오른쪽 단추 */
+#side{position:fixed;right:8px;bottom:calc(28px + env(safe-area-inset-bottom));z-index:1000;display:grid;gap:8px}
+#side button{font:inherit;font-weight:700;font-size:13px;width:46px;height:46px;border-radius:23px;border:0;background:var(--card);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.25);cursor:pointer}
+/* 핀 */
+.pin{position:relative;width:30px;height:30px}
+.pin i{position:absolute;inset:0;border-radius:50%;background:var(--k);border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.5);display:grid;place-items:center;font-style:normal;font-size:15px;line-height:1}
+.pin.ap i{border-style:dashed}
+.pin.fv i{border-color:var(--star);box-shadow:0 0 0 2px var(--star),0 1px 4px rgba(0,0,0,.5)}
+.pin.pl i::after{content:"";position:absolute;right:-3px;top:-3px;width:9px;height:9px;border-radius:50%;background:var(--ok);border:1.5px solid #fff}
+.pin.on i{transform:scale(1.3);box-shadow:0 0 0 4px rgba(22,119,255,.45),0 1px 4px rgba(0,0,0,.5)}
+.pin b{position:absolute;left:50%;top:31px;transform:translateX(-50%);white-space:nowrap;font-size:12px;font-weight:700;line-height:1.15;color:#1b1e24;text-shadow:-1px -1px 0 #fff,1px -1px 0 #fff,-1px 1px 0 #fff,1px 1px 0 #fff,0 0 4px #fff;display:none;pointer-events:none;max-width:9.5em;overflow:hidden;text-overflow:ellipsis}
+.z16 .pin.pl b,.z16 .pin.fv b,.z17 .pin b,.pin.on b{display:block}
+.me{width:16px;height:16px;border-radius:50%;background:#1677ff;border:3px solid #fff;box-shadow:0 0 0 6px rgba(22,119,255,.25)}
+/* 아래 정보 */
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:1100;background:var(--card);border-radius:18px 18px 0 0;box-shadow:0 -4px 18px rgba(0,0,0,.25);padding:10px 14px calc(14px + env(safe-area-inset-bottom));max-height:62dvh;overflow-y:auto;transform:translateY(105%);transition:transform .22s;max-width:760px;margin:0 auto}
+#sheet.on{transform:none}
+.hd{display:flex;gap:6px;align-items:flex-start}
+.hd div{flex:1}
+.ko{font-weight:700;font-size:19px;line-height:1.3;overflow-wrap:anywhere;display:block}
+.hd .zh{display:block;font-size:15px;color:var(--mute);overflow-wrap:anywhere}
+.ib{flex:none;font-size:24px;line-height:1;width:44px;height:44px;border:0;background:none;color:#c9ced6;cursor:pointer;margin:-4px -6px 0 0}
+.ib.fav[aria-pressed=true]{color:var(--star)}
+.ib.x{font-size:20px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 0}
+.tag{font-size:12px;border-radius:9px;padding:1px 8px;background:var(--bg);color:var(--mute)}
+.tag.rt{color:#b97a00;font-weight:700}
+.tag.pl,.tag.lv-confirmed{background:#dff3ee;color:var(--ok);font-weight:700}
+.tag.lv-likely{background:#fdf0cf;color:#8a5a00;font-weight:700}
+.desc{margin:8px 0 0;font-size:15px;overflow-wrap:anywhere}
+.note,.addr{margin:4px 0 0;font-size:13px;color:var(--mute);overflow-wrap:anywhere}
+.menu{margin:6px 0 0;padding:0;list-style:none;font-size:14px}
+.menu li{padding:3px 0;border-top:1px dashed var(--line)}
+.btns{display:grid;grid-template-columns:1fr 1fr auto;gap:6px;margin-top:12px}
+.btns a,.btns button{font:inherit;font-weight:700;font-size:15px;min-height:46px;border-radius:12px;border:0;display:flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;padding:0 12px}
+.b-amap{background:var(--amap);color:#fff}.b-dp{background:var(--dp);color:#fff}.b-cp{background:var(--bg);color:var(--ink)}
+/* 목록 */
+#panel{position:fixed;inset:0;z-index:1200;background:var(--bg);display:none;flex-direction:column}
+#panel.on{display:flex}
+.ph{display:flex;align-items:center;gap:8px;padding:calc(10px + env(safe-area-inset-top)) 12px 10px;background:var(--card);border-bottom:1px solid var(--line)}
+.ph b{flex:1;font-size:18px}
+.pb{flex:1;overflow-y:auto;padding:4px 12px 40px;max-width:760px;width:100%;margin:0 auto}
+.pb h2{font-size:16px;margin:16px 2px 4px}
+.it{display:flex;gap:10px;align-items:center;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;margin:6px 0;cursor:pointer}
+.it em{flex:none;font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--k);display:grid;place-items:center;font-size:15px}
+.it span{flex:1}
+.it b{display:block;font-size:15.5px;line-height:1.3}.it small{display:block;font-size:13px;color:var(--mute)}
+.it u{flex:none;text-decoration:none;color:var(--star);font-size:13px;font-weight:700}
+.info{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0;font-size:14.5px}
+.info h3{margin:0 0 4px;font-size:16px}
+.info ul{margin:0;padding-left:18px}.info li{margin:3px 0;overflow-wrap:anywhere}
+.info table{width:100%;border-collapse:collapse;font-size:14px}.info td{padding:4px;border-top:1px solid var(--line);vertical-align:top}
+.phr{display:block;width:100%;text-align:left;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:6px 0 0;cursor:pointer}
+.phr b{display:block;font-size:17px}.phr span{font-size:13px;color:var(--mute)}
+.empty{color:var(--mute);text-align:center;padding:40px 0}
+#big{position:fixed;inset:0;z-index:1300;background:#fff;color:#000;display:none;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}
+#big.on{display:flex}
+#big b{font-size:clamp(34px,10vw,64px);line-height:1.3;word-break:break-all}
+#big span{margin-top:16px;font-size:16px;color:#555}
+#big button{margin-top:28px;font:inherit;font-weight:700;min-height:48px;border-radius:24px;border:0;background:#000;color:#fff;padding:0 28px}
+#toast{position:fixed;left:50%;top:calc(110px + env(safe-area-inset-top));transform:translateX(-50%);background:rgba(27,30,36,.92);color:#fff;border-radius:20px;padding:8px 16px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:1400;max-width:90vw;text-align:center}
+#toast.on{opacity:1}
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="top">
+  <div class="bar"><input id="q" type="search" placeholder="이름·음식·중국어로 찾기" autocomplete="off"><button class="rb" id="listbtn" type="button">목록</button></div>
+  <div class="row" id="cats"></div>
+  <div class="row" id="areas"></div>
+</div>
+<div id="side"><button id="lang" type="button" aria-label="지도 글자">中/EN</button><button id="loc" type="button" aria-label="내 위치">내 위치</button></div>
+<section id="sheet" aria-live="polite"></section>
+<section id="panel"><div class="ph"><b id="ptitle">목록</b><button class="rb" id="pclose" type="button" style="box-shadow:none;background:var(--bg)">지도</button></div><div class="pb" id="plist"></div></section>
+<div id="big" role="dialog" aria-modal="true"><b class="zh" id="big-zh"></b><span id="big-ko"></span><button type="button" id="big-x">닫기</button></div>
+<div id="toast" role="status"></div>
+<script src="vendor/leaflet.js"></script>
+<script src="data.js"></script>
+<script>
+const AREAS = [
+  ['zhifu_old', '구시가·바닷가'], ['zhifu_mall', '즈푸 시내'], ['laishan', '라이산'], ['kaifaqu', '개발구·푸산'],
+  ['penglai', '펑라이'], ['muping_ymd', '무핑·양마도'], ['changdao', '창다오'], ['far', '근교']
+];
+const CATS = [['food', '맛집', '🍜', '#ff8a3d'], ['cafe', '카페', '☕', '#a9744f'], ['bar', '술집', '🍺', '#d9a400'], ['sight', '관광지', '🏛', '#2f9e6e'],
+  ['shop', '쇼핑', '🛍', '#d857a4'], ['night', '야경', '🌃', '#4a55c8'], ['massage', '마사지', '💆', '#8e6ad9'], ['pharm', '약국', '💊', '#e5484d'],
+  ['hotel', '숙소', '🛏', '#3e7bd6'], ['other', '기타', '✈', '#6b7280']];
+const CI = Object.fromEntries(CATS.map(c => [c[0], c])), AN = Object.fromEntries(AREAS);
+const LV = {confirmed: '판매 확인', likely: '취급 가능성 높음', ask: '가서 물어보기'};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+const ls = (k, v) => { try { if (v === undefined) return JSON.parse(localStorage.getItem(k)); localStorage.setItem(k, JSON.stringify(v)); } catch { return null; } };
+let fav = new Set(ls('yp-fav') || []);
+const st = Object.assign({cat: 'all', q: ''}, ls('yp-st') || {});
+const BYID = Object.fromEntries(PLACES.map(p => [p.id, p]));
+
+// 검색어: 괄호를 띄어쓰기로 바꿔 가게 이름과 지점명을 함께 넣어요
+const kw = p => p.zh.replace(/[()（）]/g, ' ').replace(/\s+/g, ' ').trim();
+const amapUrl = p => 'https://uri.amap.com/search?keyword=' + encodeURIComponent(kw(p)) + '&city=370600&src=yantai-map&callnative=1';
+const dpWeb = p => 'https://m.dianping.com/shoplist/148/search?from=m_search&keyword=' + encodeURIComponent(kw(p));
+const dpApp = p => 'dianping://searchshoplist?keyword=' + encodeURIComponent(kw(p));
+function toast(t) { const e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove('on'), 2000); }
+async function copy(t) { try { await navigator.clipboard.writeText(t); return true; } catch { return false; } }
+
+function match(p) {
+  if (st.cat === 'fav') { if (!fav.has(p.id)) return false; }
+  else if (st.cat === 'plan') { if (!p.plan) return false; }
+  else if (st.cat !== 'all' && p.cat !== st.cat) return false;
+  if (st.q) { const h = (p.ko + ' ' + p.zh + ' ' + (p.desc || '') + ' ' + (p.addr || '') + ' ' + (p.menu || []).map(m => m.zh + ' ' + m.ko).join(' ')).toLowerCase(); if (!st.q.toLowerCase().split(/\s+/).every(w => h.includes(w))) return false; }
+  return true;
+}
+
+// ---- 지도 (고덕지도 타일, 좌표는 GCJ-02 그대로) ----
+const map = L.map('map', {zoomControl: false, attributionControl: true, minZoom: 9, maxZoom: 18, maxBounds: [[36.4, 119.6], [38.6, 122.6]]});
+map.attributionControl.setPrefix('').addAttribution('© 高德地图 AutoNavi');
+let lang = ls('yp-lang') || 'zh_cn', tiles;
+function setTiles() {
+  if (tiles) tiles.remove();
+  tiles = L.tileLayer('https://wprd0{s}.is.autonavi.com/appmaptile?lang=' + lang + '&size=1&scl=1&style=7&x={x}&y={y}&z={z}', {subdomains: '1234', maxZoom: 18, referrerPolicy: 'no-referrer'}).addTo(map);
+}
+setTiles();
+const view = ls('yp-view');
+if (view) map.setView(view.c, view.z); else map.setView([37.5405, 121.398], 14);
+const zc = () => { const z = map.getZoom(), c = $('#map').classList; c.toggle('z16', z >= 16); c.toggle('z17', z >= 17); };
+map.on('zoomend', zc); zc();
+map.on('moveend', () => { const c = map.getCenter(); ls('yp-view', {c: [c.lat, c.lng], z: map.getZoom()}); });
+map.on('click', () => closeSheet());
+
+const MK = {}; let cur = null;
+const short = p => p.ko.replace(/\s*\(.*$/, '');
+function icon(p) {
+  const c = CI[p.cat] || CI.other;
+  return L.divIcon({className: '', iconSize: [30, 30], iconAnchor: [15, 15],
+    html: `<div class="pin${p.approx ? ' ap' : ''}${fav.has(p.id) ? ' fv' : ''}${p.plan ? ' pl' : ''}${cur === p.id ? ' on' : ''}" style="--k:${c[3]}"><i>${c[2]}</i><b>${esc(short(p))}</b></div>`});
+}
+const layer = L.layerGroup().addTo(map);
+function draw() {
+  layer.clearLayers();
+  for (const p of PLACES) {
+    if (!p.ll || !match(p)) continue;
+    const m = MK[p.id] || (MK[p.id] = L.marker([p.ll[1], p.ll[0]], {icon: icon(p), keyboard: false}).on('click', e => { L.DomEvent.stopPropagation(e); openSheet(p.id); }));
+    m.setIcon(icon(p)); m.setZIndexOffset(cur === p.id ? 2000 : fav.has(p.id) ? 600 : p.plan ? 300 : 0); layer.addLayer(m);
+  }
+}
+function chips() {
+  ls('yp-st', st);
+  const n = k => { const c = st.cat; st.cat = k; const r = PLACES.filter(match).length; st.cat = c; return r; };
+  $('#cats').innerHTML = [['all', '모두'], ['fav', '★ 별표'], ['plan', '내 일정'], ...CATS].map(c => [c, n(c[0])]).filter(x => x[1] || x[0][0] === 'all' || x[0][0] === 'fav' || x[0][0] === st.cat)
+    .map(([c, k]) => `<button class="chip" type="button" data-c="${c[0]}" aria-pressed="${st.cat === c[0]}">${c[2] ? c[2] + ' ' : ''}${c[1]}<small>${k}</small></button>`).join('');
+  $('#areas').innerHTML = AREAS.filter(a => PLACES.some(p => p.area === a[0] && p.ll)).map(a => `<button class="chip ar" type="button" data-a="${a[0]}">${a[1]}</button>`).join('');
+}
+function refresh() { chips(); draw(); if ($('#panel').classList.contains('on')) list(); }
+
+// ---- 아래 정보 ----
+function sheetHtml(p) {
+  const c = CI[p.cat] || CI.other, tags = [`<span class="tag">${c[2]} ${c[1]}</span>`, `<span class="tag">${AN[p.area] || ''}</span>`];
+  if (p.rating) tags.push(`<span class="tag rt">★ ${esc(p.rating)}${p.ratingSrc ? ' · ' + esc(p.ratingSrc) : ''}</span>`);
+  if (p.level) tags.push(`<span class="tag lv-${p.level}">${LV[p.level]}</span>`);
+  if (p.kind === 'hospital') tags.push('<span class="tag">병원 · 처방</span>');
+  if (p.plan) tags.push(`<span class="tag pl">내 일정${p.day ? ' ' + p.day + '일차' : ''}</span>`);
+  if (!p.ll) tags.push('<span class="tag">지도 위치 없음</span>'); else if (p.approx) tags.push('<span class="tag">위치 대략</span>');
+  const menu = (p.menu || []).length ? '<ul class="menu">' + p.menu.map(m => `<li><b class="zh">${esc(m.zh)}</b> ${esc(m.ko)}${m.price ? ' · ' + esc(m.price) : ''}</li>`).join('') + '</ul>' : '';
+  return `<div class="hd"><div><span class="ko">${esc(p.ko)}</span><span class="zh">${esc(p.zh)}</span></div><button class="ib fav" type="button" aria-pressed="${fav.has(p.id)}" aria-label="별표">★</button><button class="ib x" type="button" aria-label="닫기">✕</button></div>
+<div class="tags">${tags.join('')}</div>
+${p.desc ? `<p class="desc">${esc(p.desc)}</p>` : ''}${menu}
+${p.addr ? `<p class="addr zh">${esc(p.addr)}${p.phone ? ' · ' + esc(p.phone) : ''}${p.hours ? ' · ' + esc(p.hours) : ''}</p>` : ''}
+${p.note ? `<p class="note">${esc(p.note)}</p>` : ''}
+<div class="btns"><a class="b-amap" href="${amapUrl(p)}" target="_blank" rel="noopener">고덕지도에서 보기</a><a class="b-dp" href="${dpWeb(p)}" target="_blank" rel="noopener">다중뎬핑에서 보기</a><button class="b-cp" type="button">복사</button></div>`;
+}
+function openSheet(id, fly) {
+  const p = BYID[id]; if (!p) return;
+  const prev = cur; cur = id;
+  if (prev && MK[prev] && BYID[prev]) MK[prev].setIcon(icon(BYID[prev]));
+  if (p.ll) {
+    if (!layer.hasLayer(MK[id] || {})) { st.cat = 'all'; st.q = ''; $('#q').value = ''; refresh(); }
+    MK[id].setIcon(icon(p)); MK[id].setZIndexOffset(2000);
+    if (fly) map.setView([p.ll[1], p.ll[0]], Math.max(map.getZoom(), 16));
+  }
+  const s = $('#sheet'); s.innerHTML = sheetHtml(p); s.scrollTop = 0; s.classList.add('on');
+  if (p.ll) setTimeout(() => { const pt = map.latLngToContainerPoint([p.ll[1], p.ll[0]]), lim = innerHeight - s.offsetHeight - 50; if (pt.y > lim) map.panBy([0, pt.y - lim + 30]); }, 240);
+}
+function closeSheet() {
+  $('#sheet').classList.remove('on'); const prev = cur; cur = null;
+  if (prev && MK[prev] && BYID[prev]) { MK[prev].setIcon(icon(BYID[prev])); MK[prev].setZIndexOffset(fav.has(prev) ? 600 : BYID[prev].plan ? 300 : 0); }
+}
+$('#sheet').onclick = async e => {
+  const p = BYID[cur]; if (!p) return;
+  if (e.target.closest('.x')) return closeSheet();
+  if (e.target.closest('.fav')) {
+    fav.has(p.id) ? fav.delete(p.id) : fav.add(p.id); ls('yp-fav', [...fav]);
+    e.target.closest('.fav').setAttribute('aria-pressed', fav.has(p.id)); chips(); if (MK[p.id]) MK[p.id].setIcon(icon(p)); return;
+  }
+  if (e.target.closest('.b-cp')) return toast(await copy(kw(p)) ? '중국어 이름을 복사했어요' : '복사하지 못했어요');
+  if (e.target.closest('.b-dp')) {
+    // 다중뎬핑 웹 검색은 로그인을 요구해요. 폰에서는 앱을 먼저 열고, 안 열리면 웹으로 가요
+    copy(kw(p));
+    if (mobile) {
+      e.preventDefault();
+      const t = setTimeout(() => { if (!document.hidden) location.href = dpWeb(p); }, 1600);
+      addEventListener('visibilitychange', () => clearTimeout(t), {once: true});
+      location.href = dpApp(p);
+    }
+    toast('이름을 복사했어요. 검색창에 붙여 넣어도 돼요');
+  }
+};
+
+// ---- 목록 ----
+function pharmInfo() {
+  const P = window.PHARM || {}, li = a => (a || []).map(x => `<li>${esc(x)}</li>`).join('');
+  let h = '';
+  if ((P.summary_ko || []).length) h += `<section class="info"><h3>마운자로 (穆峰达 · 替尔泊肽)</h3><ul>${li(P.summary_ko)}</ul></section>`;
+  if ((P.prices || []).length) h += `<section class="info"><h3>값</h3><table>${P.prices.map(x => `<tr><td>${esc(x.strength)}</td><td>${esc(x.price)}${x.unit ? ' / ' + esc(x.unit) : ''}</td></tr>`).join('')}</table></section>`;
+  if ((P.phrases || []).length) h += `<section class="info"><h3>약국에서 보여 줄 말</h3>${P.phrases.map(x => `<button class="phr" type="button" data-zh="${esc(x.zh)}" data-ko="${esc(x.ko)}"><b class="zh">${esc(x.zh)}</b><span>${esc(x.ko)}</span></button>`).join('')}</section>`;
+  if ((P.storage_ko || []).length) h += `<section class="info"><h3>보관·들고 오기</h3><ul>${li(P.storage_ko)}</ul></section>`;
+  if ((P.customs_ko || []).length) h += `<section class="info"><h3>한국 입국할 때</h3><ul>${li(P.customs_ko)}</ul></section>`;
+  if ((P.unclear_ko || []).length) h += `<section class="info"><h3>확인하지 못한 것</h3><ul>${li(P.unclear_ko)}</ul></section>`;
+  return h;
+}
+function list() {
+  const hit = PLACES.filter(match);
+  $('#ptitle').textContent = '목록 ' + hit.length + '곳';
+  let h = st.cat === 'pharm' ? pharmInfo() : '';
+  for (const a of [...AREAS, ['', '그 밖']]) {
+    const g = hit.filter(p => (AN[p.area] ? p.area : '') === a[0]); if (!g.length) continue;
+    h += `<h2>${a[1]}</h2>` + g.map(p => { const c = CI[p.cat] || CI.other; return `<button class="it" type="button" data-id="${esc(p.id)}"><em style="--k:${c[3]}">${c[2]}</em><span><b>${fav.has(p.id) ? '★ ' : ''}${esc(p.ko)}</b><small class="zh">${esc(p.zh)}</small></span>${p.rating ? `<u>★ ${esc(p.rating)}</u>` : ''}</button>`; }).join('');
+  }
+  $('#plist').innerHTML = h || '<p class="empty">찾는 곳이 없어요.</p>';
+}
+$('#listbtn').onclick = () => { list(); $('#panel').classList.add('on'); $('#plist').scrollTop = 0; };
+$('#pclose').onclick = () => $('#panel').classList.remove('on');
+$('#plist').onclick = e => {
+  const ph = e.target.closest('.phr');
+  if (ph) { $('#big-zh').textContent = ph.dataset.zh; $('#big-ko').textContent = ph.dataset.ko; $('#big').classList.add('on'); return; }
+  const b = e.target.closest('.it'); if (!b) return;
+  $('#panel').classList.remove('on'); map.invalidateSize(); openSheet(b.dataset.id, true);
+};
+$('#big-x').onclick = () => $('#big').classList.remove('on');
+
+$('#cats').onclick = e => { const b = e.target.closest('[data-c]'); if (!b) return; st.cat = b.dataset.c; closeSheet(); refresh(); if (st.cat === 'pharm' && !ls('yp-rx')) { ls('yp-rx', 1); toast('목록을 누르면 마운자로 안내가 나와요'); } };
+$('#areas').onclick = e => {
+  const b = e.target.closest('[data-a]'); if (!b) return;
+  const pts = PLACES.filter(p => p.area === b.dataset.a && p.ll && match(p)), all = pts.length ? pts : PLACES.filter(p => p.area === b.dataset.a && p.ll);
+  if (all.length) map.fitBounds(L.latLngBounds(all.map(p => [p.ll[1], p.ll[0]])).pad(0.15), {maxZoom: 16, paddingTopLeft: [0, 110]});
+};
+$('#q').value = st.q; $('#q').oninput = e => { st.q = e.target.value.trim(); closeSheet(); refresh(); };
+$('#q').onkeydown = e => { if (e.key === 'Enter') { e.target.blur(); const pts = PLACES.filter(p => p.ll && match(p)); if (pts.length === 1) openSheet(pts[0].id, true); else if (pts.length) map.fitBounds(L.latLngBounds(pts.map(p => [p.ll[1], p.ll[0]])).pad(0.15), {maxZoom: 16, paddingTopLeft: [0, 110]}); else toast('찾는 곳이 없어요'); } };
+$('#lang').onclick = () => { lang = lang === 'zh_cn' ? 'en' : 'zh_cn'; ls('yp-lang', lang); setTiles(); toast(lang === 'en' ? '지도 글자: 영어' : '지도 글자: 중국어'); };
+
+// ---- 내 위치 (GPS의 WGS-84를 GCJ-02로 바꿔 찍어요) ----
+function wgs2gcj(lng, lat) {
+  const a = 6378245, ee = 0.00669342162296594323, PI = Math.PI, x = lng - 105, y = lat - 35;
+  let dLat = -100 + 2 * x + 3 * y + 0.2 * y * y + 0.1 * x * y + 0.2 * Math.sqrt(Math.abs(x)) + (20 * Math.sin(6 * x * PI) + 20 * Math.sin(2 * x * PI)) * 2 / 3 + (20 * Math.sin(y * PI) + 40 * Math.sin(y / 3 * PI)) * 2 / 3 + (160 * Math.sin(y / 12 * PI) + 320 * Math.sin(y * PI / 30)) * 2 / 3;
+  let dLng = 300 + x + 2 * y + 0.1 * x * x + 0.1 * x * y + 0.1 * Math.sqrt(Math.abs(x)) + (20 * Math.sin(6 * x * PI) + 20 * Math.sin(2 * x * PI)) * 2 / 3 + (20 * Math.sin(x * PI) + 40 * Math.sin(x / 3 * PI)) * 2 / 3 + (150 * Math.sin(x / 12 * PI) + 300 * Math.sin(x / 30 * PI)) * 2 / 3;
+  const rad = lat / 180 * PI, magic = 1 - ee * Math.sin(rad) ** 2, sq = Math.sqrt(magic);
+  dLat = dLat * 180 / (a * (1 - ee) / (magic * sq) * PI); dLng = dLng * 180 / (a / sq * Math.cos(rad) * PI);
+  return [lng + dLng, lat + dLat];
+}
+let me;
+$('#loc').onclick = () => {
+  if (!navigator.geolocation) return toast('이 기기에서는 위치를 쓸 수 없어요');
+  toast('위치를 찾고 있어요');
+  navigator.geolocation.getCurrentPosition(g => {
+    const inChina = g.coords.longitude > 73 && g.coords.longitude < 135.1 && g.coords.latitude > 18 && g.coords.latitude < 53.6;
+    const [lng, lat] = inChina ? wgs2gcj(g.coords.longitude, g.coords.latitude) : [g.coords.longitude, g.coords.latitude];
+    if (!map.options.maxBounds.contains([lat, lng])) return toast('지금은 연태 밖에 있어요');
+    if (!me) me = L.marker([lat, lng], {icon: L.divIcon({className: '', iconSize: [22, 22], iconAnchor: [11, 11], html: '<div class="me"></div>'}), interactive: false, zIndexOffset: 3000}).addTo(map); else me.setLatLng([lat, lng]);
+    map.setView([lat, lng], Math.max(map.getZoom(), 16));
+  }, () => toast('위치를 가져오지 못했어요'), {enableHighAccuracy: true, timeout: 10000});
+};
+refresh();
+</script>
+</body>
+</html>

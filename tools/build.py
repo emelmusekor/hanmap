@@ -1,0 +1,217 @@
+# -*- coding: utf-8 -*-
+"""src/*.json 을 합쳐 data.js 를 만든다.  python -X utf8 tools/build.py
+좌표는 모두 GCJ-02(고덕지도 좌표)로 맞춘다."""
+import json, re, os, math
+from collections import Counter
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, 'src')
+
+
+def load(name, default):
+    p = os.path.join(SRC, name)
+    if not os.path.exists(p):
+        return default
+    with open(p, encoding='utf-8') as f:
+        return json.load(f)
+
+
+# ---- 좌표 변환 ----
+A, EE = 6378245.0, 0.00669342162296594323
+
+
+def _tlat(x, y):
+    r = -100.0 + 2.0 * x + 3.0 * y + 0.2 * y * y + 0.1 * x * y + 0.2 * math.sqrt(abs(x))
+    r += (20.0 * math.sin(6.0 * x * math.pi) + 20.0 * math.sin(2.0 * x * math.pi)) * 2.0 / 3.0
+    r += (20.0 * math.sin(y * math.pi) + 40.0 * math.sin(y / 3.0 * math.pi)) * 2.0 / 3.0
+    r += (160.0 * math.sin(y / 12.0 * math.pi) + 320 * math.sin(y * math.pi / 30.0)) * 2.0 / 3.0
+    return r
+
+
+def _tlng(x, y):
+    r = 300.0 + x + 2.0 * y + 0.1 * x * x + 0.1 * x * y + 0.1 * math.sqrt(abs(x))
+    r += (20.0 * math.sin(6.0 * x * math.pi) + 20.0 * math.sin(2.0 * x * math.pi)) * 2.0 / 3.0
+    r += (20.0 * math.sin(x * math.pi) + 40.0 * math.sin(x / 3.0 * math.pi)) * 2.0 / 3.0
+    r += (150.0 * math.sin(x / 12.0 * math.pi) + 300.0 * math.sin(x / 30.0 * math.pi)) * 2.0 / 3.0
+    return r
+
+
+def wgs2gcj(lng, lat):
+    dlat, dlng = _tlat(lng - 105.0, lat - 35.0), _tlng(lng - 105.0, lat - 35.0)
+    rad = lat / 180.0 * math.pi
+    magic = 1 - EE * math.sin(rad) ** 2
+    sq = math.sqrt(magic)
+    dlat = (dlat * 180.0) / ((A * (1 - EE)) / (magic * sq) * math.pi)
+    dlng = (dlng * 180.0) / (A / sq * math.cos(rad) * math.pi)
+    return lng + dlng, lat + dlat
+
+
+def bd2gcj(lng, lat):
+    x, y = lng - 0.0065, lat - 0.006
+    z = math.sqrt(x * x + y * y) - 0.00002 * math.sin(y * math.pi * 3000.0 / 180.0)
+    t = math.atan2(y, x) - 0.000003 * math.cos(x * math.pi * 3000.0 / 180.0)
+    return z * math.cos(t), z * math.sin(t)
+
+
+def to_gcj(ll, sys_):
+    if not ll or len(ll) != 2:
+        return None
+    try:
+        lng, lat = float(ll[0]), float(ll[1])
+    except (TypeError, ValueError):
+        return None
+    if lat > 100 > lng:  # 순서가 뒤바뀐 것
+        lng, lat = lat, lng
+    s = (sys_ or 'gcj02').lower()
+    if s.startswith('wgs'):
+        lng, lat = wgs2gcj(lng, lat)
+    elif s.startswith('bd'):
+        lng, lat = bd2gcj(lng, lat)
+    if not (120.5 < lng < 121.8 and 36.5 < lat < 38.1):
+        return None
+    return [round(lng, 5), round(lat, 5)]
+
+
+HANGUL = re.compile(r'[\uac00-\ud7a3]')
+
+
+def clean_zh(zh):
+    """한글만 든 괄호(지점명을 한글로만 적은 것)는 떼어 낸다."""
+    zh = re.sub(r'\s*[（(]([^（()）]*)[)）]', lambda m: '' if HANGUL.search(m.group(1)) else ' (' + m.group(1).strip() + ')', zh or '')
+    return re.sub(r'\s+', ' ', zh).strip()
+
+
+def norm(zh):
+    return re.sub(r'[\s()（）·\-]', '', zh or '').lower()
+
+
+PAGE_AREA = {'펑라이': 'penglai', '옌타이산': 'zhifu_old', '차오양제': 'zhifu_old', '쒀청리': 'zhifu_old',
+             '훙커우1920': 'zhifu_old', '빈하이광장': 'zhifu_old', '완다': 'zhifu_mall', '다웨청': 'zhifu_mall', '스마오': 'zhifu_old'}
+KEY_AREA = {'zhangyu': 'zhifu_old', 'zfw': 'zhifu_old', 'museum': 'zhifu_mall'}
+
+
+def area_by_ll(ll):
+    lng, lat = ll
+    if lng < 120.72 and lat > 37.88 or (lat > 37.88):
+        return 'changdao'
+    if lng < 121.0:
+        return 'penglai' if lat > 37.7 else 'far'
+    if lat < 37.3 or lng > 121.75:
+        return 'far'
+    if lng < 121.32:
+        return 'kaifaqu'
+    if lng > 121.55:
+        return 'muping_ymd'
+    if lng > 121.43 and lat < 37.50:
+        return 'laishan'
+    return 'zhifu_old' if (lat >= 37.538 and lng >= 121.393) else 'zhifu_mall'
+
+
+plan = load('plan_places.json', {'places': [], 'mapPins': {'pins': {}}})
+PINS = plan.get('mapPins', {}).get('pins', {})
+
+
+def pin(key):
+    v = PINS.get(key)
+    return list(v['lnglat']) if v else None
+
+
+# 일정 페이지에 좌표가 없던 곳: OSM에서 찾은 좌표(WGS84) 또는 가까운 기준점
+EXTRA_LL = {'zfw': (to_gcj([121.38747, 37.54349], 'wgs84'), False), 'museum': (to_gcj([121.38784, 37.53592], 'wgs84'), False)}
+APPROX_ZH = {'万达广场': 'mo_wd', '城隍庙': 'sc_center', '所城刘氏大院': 'sc_center', '天后行宫': 'sc_center', '蓬莱水城': 'penglaige'}
+EXTRA_PIN = {'dk_meetfresh': 'meetfresh_dyc', 'dk_heytea': 'heytea_zh', 'dk_mixue': 'mixue_sml', 'dk_manji': 'manji_zh', 'dk_dao': 'dao_coffee',
+             'dk_sugar': 'sugar_coffee', 'dk_pagoda': 'pagoda_wd', 'ht_baina': 'baina_hotel', 'sh_shimao': 'jjy_sm', 'dk_sbx': 'chaoyangjie'}
+EXTRA_APPROX = {'sh_shimao', 'dk_sbx', 'dk_dao', 'dk_sugar'}
+
+out, seen = [], {}
+
+
+def add(p):
+    k = norm(p['zh'])
+    if not k:
+        return
+    if k in seen:
+        o = seen[k]
+        for f in ('rating', 'ratingSrc', 'addr', 'phone', 'hours', 'll'):
+            if not o.get(f) and p.get(f):
+                o[f] = p[f]
+                if f == 'll':
+                    o['approx'] = p.get('approx')
+        return
+    p['id'] = p.get('id') or ('p%03d' % (len(out) + 1))
+    seen[k] = p
+    out.append(p)
+
+
+# 1) 내 연태 일정에 나온 곳
+for p in plan['places']:
+    zh = clean_zh(p.get('zh'))
+    if not zh or zh == '北河街':
+        continue
+    note = re.sub(r'\s*·?\s*좌표: [^·.]*', '', p.get('note') or '')
+    note = re.sub(r'페이지[^.]*좌표[^.]*\.?', '', note)
+    note = re.sub(r'(DRK|mapPins|페이지 내부)[^.]*\.?', '', note)
+    note = re.sub(r"지점명 '[^']*'은 한글로만 적혀 있어요\.?", '', note).strip(' ·')
+    days = p.get('day') or []
+    ll, approx = to_gcj(p.get('lnglat'), 'gcj02'), (p.get('coordAcc') or 0) >= 1
+    if not ll and p.get('key') in EXTRA_LL:
+        ll, approx = EXTRA_LL[p['key']]
+    if not ll and zh in APPROX_ZH:
+        ll, approx = pin(APPROX_ZH[zh]), True
+    add({'id': 'pl_' + (p.get('key') or norm(zh)[:8]), 'ko': p['ko'], 'zh': zh, 'addr': '' if HANGUL.search(p.get('addr') or '') else (p.get('addr') or ''),
+         'area': KEY_AREA.get(p.get('key')) or PAGE_AREA.get(p.get('area')) or (area_by_ll(ll) if ll else 'zhifu_old'),
+         'cat': p['cat'], 'desc': p.get('desc') or '', 'note': note, 'plan': True, 'll': ll, 'approx': approx,
+         'day': '·'.join(str(d) for d in days) if days else '',
+         'menu': [{'zh': m.get('zh', ''), 'ko': m.get('ko', ''), 'price': m.get('price', '') or ''} for m in (p.get('menu') or [])]})
+
+# 2) 일정의 마실 것·과일·쇼핑, 숙소
+for p in load('plan_extra.json', []):
+    key = EXTRA_PIN.get(p['id']) or p['id'].split('_', 1)[1]
+    p['plan'], p['ll'], p['approx'] = True, pin(key), p['id'] in EXTRA_APPROX
+    add(p)
+
+# 3) 지역별 조사
+for p in load('area_places.json', {'places': []})['places']:
+    zh = clean_zh(p.get('zh'))
+    ll = to_gcj(p.get('lnglat'), p.get('coordsys'))
+    add({'ko': p['ko'], 'zh': zh, 'addr': p.get('addr') or '', 'area': p.get('area') or (area_by_ll(ll) if ll else ''), 'cat': p.get('cat') or 'other',
+         'desc': p.get('desc') or '', 'note': '' if p.get('conf') == '2+' else '소개한 곳이 하나뿐이에요. 가기 전에 영업을 확인해요.',
+         'rating': p.get('rating'), 'ratingSrc': p.get('ratingSrc') or '', 'll': ll, 'approx': bool(p.get('coordApprox'))})
+
+# 4) 약국·병원
+ph = load('pharmacy.json', {})
+for i, p in enumerate(ph.get('places', [])):
+    zh = clean_zh(p.get('zh'))
+    ll = to_gcj(p.get('lnglat'), p.get('coordsys'))
+    add({'id': 'rx%02d' % (i + 1), 'ko': p['ko'], 'zh': zh, 'addr': p.get('addr') or '', 'phone': p.get('phone') or '', 'hours': p.get('hours') or '',
+         'area': p.get('area') or (area_by_ll(ll) if ll else 'zhifu_mall'), 'cat': 'pharm', 'desc': p.get('desc') or '',
+         'level': p.get('level') or 'ask', 'kind': p.get('kind') or 'pharmacy', 'll': ll, 'approx': bool(p.get('coordApprox'))})
+
+# 같은 자리에 겹친 핀은 조금씩 벌린다 (약 25m 간격의 원)
+groups = {}
+for p in out:
+    if p.get('ll'):
+        groups.setdefault((round(p['ll'][0], 4), round(p['ll'][1], 4)), []).append(p)
+for g in groups.values():
+    if len(g) > 1:
+        for i, p in enumerate(g):
+            a = 2 * math.pi * i / len(g)
+            r = 0.00022 * (1 + len(g) / 8)
+            p['ll'] = [round(p['ll'][0] + r * math.cos(a) * 1.26, 5), round(p['ll'][1] + r * math.sin(a), 5)]
+            p['approx'] = True
+
+ORDER = {'confirmed': 0, 'likely': 1, 'ask': 2}
+out.sort(key=lambda p: (0 if p.get('plan') else 1, ORDER.get(p.get('level'), 0), -(p.get('rating') or 0)))
+for p in out:
+    for k in [k for k, v in p.items() if v in ('', None, [], False)]:
+        del p[k]
+
+pharm = {k: ph.get(k, []) for k in ('summary_ko', 'prices', 'phrases', 'storage_ko', 'customs_ko', 'unclear_ko')}
+with open(os.path.join(ROOT, 'data.js'), 'w', encoding='utf-8', newline='\n') as f:
+    f.write('const PLACES = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
+    f.write('window.PHARM = ' + json.dumps(pharm, ensure_ascii=False, separators=(',', ':')) + ';\n')
+
+print(len(out), 'places,', sum(1 for p in out if p.get('ll')), 'with coordinates')
+print(Counter(p['area'] for p in out))
+print(Counter(p['cat'] for p in out))
+print('no coords:', [p['ko'] for p in out if not p.get('ll')][:40])
