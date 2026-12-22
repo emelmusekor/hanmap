@@ -26,6 +26,13 @@ body{color:var(--ink);font:16px/1.5 system-ui,"Malgun Gothic","Apple SD Gothic N
 .chip{flex:none;font:inherit;font-size:14px;min-height:34px;border-radius:17px;border:0;background:var(--card);color:var(--ink);padding:0 11px;cursor:pointer;white-space:nowrap;box-shadow:0 1px 5px rgba(0,0,0,.2)}
 .chip[aria-pressed=true]{background:var(--ink);color:#fff}
 .chip small{opacity:.6;margin-left:3px}
+#tripbtn[aria-pressed=true]{background:#12917a;color:#fff}
+.trip .pin b{display:block}
+.trip .pin i{transform:scale(1.15)}
+.it .sb{flex:none;font:inherit;font-size:22px;line-height:1;width:40px;height:40px;border:0;background:none;color:#c9ced6;cursor:pointer;margin:-6px -8px -6px 0}
+.it .sb[aria-pressed=true]{color:var(--star)}
+.ptool{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 2px}
+.ptool button{font:inherit;font-size:14px;font-weight:700;min-height:38px;border-radius:19px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px;cursor:pointer}
 .chip.ar{background:rgba(255,255,255,.88);font-size:13px;min-height:30px}
 /* 오른쪽 단추 */
 #side{position:fixed;right:8px;bottom:calc(28px + env(safe-area-inset-bottom));z-index:1000;display:grid;gap:8px}
@@ -93,7 +100,7 @@ body{color:var(--ink);font:16px/1.5 system-ui,"Malgun Gothic","Apple SD Gothic N
 <body>
 <div id="map"></div>
 <div id="top">
-  <div class="bar"><input id="q" type="search" placeholder="이름·음식·중국어로 찾기" autocomplete="off"><button class="rb" id="listbtn" type="button">목록</button></div>
+  <div class="bar"><input id="q" type="search" placeholder="이름·음식·중국어로 찾기" autocomplete="off"><button class="rb" id="tripbtn" type="button" aria-pressed="false">여행모드</button><button class="rb" id="listbtn" type="button">목록</button></div>
   <div class="row" id="cats"></div>
   <div class="row" id="areas"></div>
 </div>
@@ -119,7 +126,7 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&
 const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
 const ls = (k, v) => { try { if (v === undefined) return JSON.parse(localStorage.getItem(k)); localStorage.setItem(k, JSON.stringify(v)); } catch { return null; } };
 let fav = new Set(ls('yp-fav') || []);
-const st = Object.assign({cat: 'all', q: ''}, ls('yp-st') || {});
+const st = Object.assign({cat: 'all', q: '', trip: false}, ls('yp-st') || {});
 const BYID = Object.fromEntries(PLACES.map(p => [p.id, p]));
 
 // 검색어: 괄호를 띄어쓰기로 바꿔 가게 이름과 지점명을 함께 넣어요
@@ -131,6 +138,7 @@ function toast(t) { const e = $('#toast'); e.textContent = t; e.classList.add('o
 async function copy(t) { try { await navigator.clipboard.writeText(t); return true; } catch { return false; } }
 
 function match(p) {
+  if (st.trip && !fav.has(p.id)) return false;  // 여행모드: 별표한 곳만
   if (st.cat === 'fav') { if (!fav.has(p.id)) return false; }
   else if (st.cat === 'plan') { if (!p.plan) return false; }
   else if (st.cat !== 'all' && p.cat !== st.cat) return false;
@@ -211,7 +219,7 @@ function openSheet(id, fly) {
   const prev = cur; cur = id;
   if (prev && MK[prev] && BYID[prev]) MK[prev].setIcon(icon(BYID[prev]));
   if (p.ll && !p.tmp) {
-    if (!layer.hasLayer(MK[id] || {})) { st.cat = 'all'; st.q = ''; $('#q').value = ''; refresh(); }
+    if (!layer.hasLayer(MK[id] || {})) { st.cat = 'all'; st.q = ''; $('#q').value = ''; if (!fav.has(id)) st.trip = false; refresh(); }
     MK[id].setIcon(icon(p)); MK[id].setZIndexOffset(2000);
     if (fly) map.setView([p.ll[1], p.ll[0]], Math.max(map.getZoom(), 16));
   }
@@ -228,7 +236,7 @@ $('#sheet').onclick = async e => {
   if (e.target.closest('.rxg')) { st.cat = 'pharm'; st.q = ''; $('#q').value = ''; refresh(); list(); $('#panel').classList.add('on'); $('#plist').scrollTop = 0; return; }
   if (e.target.closest('.fav')) {
     fav.has(p.id) ? fav.delete(p.id) : fav.add(p.id); ls('yp-fav', [...fav]);
-    e.target.closest('.fav').setAttribute('aria-pressed', fav.has(p.id)); chips(); if (MK[p.id]) MK[p.id].setIcon(icon(p)); return;
+    e.target.closest('.fav').setAttribute('aria-pressed', fav.has(p.id)); chips(); if (MK[p.id]) MK[p.id].setIcon(icon(p)); if (st.trip) { draw(); if (LB) drawLabels(); } return;
   }
   if (e.target.closest('.b-cp')) return toast(await copy(kw(p)) ? '중국어 이름을 복사했어요' : '복사하지 못했어요');
   if (e.target.closest('.b-dp')) {
@@ -259,19 +267,25 @@ function pharmInfo() {
 function list() {
   const hit = PLACES.filter(match);
   $('#ptitle').textContent = '목록 ' + hit.length + '곳';
-  let h = st.cat === 'pharm' ? pharmInfo() : '';
+  let h = `<div class="ptool"><button type="button" id="favplan">내 일정 ${PLACES.filter(p => p.plan).length}곳 모두 별표</button><button type="button" id="favlink">별표 ${fav.size}곳 링크 복사</button>${fav.size ? '<button type="button" id="favclear">별표 모두 지우기</button>' : ''}</div>` + (st.cat === 'pharm' ? pharmInfo() : '');
   for (const a of [...AREAS, ['', '그 밖']]) {
     const g = hit.filter(p => (AN[p.area] ? p.area : '') === a[0]); if (!g.length) continue;
-    h += `<h2>${a[1]}</h2>` + g.map(p => { const c = CI[p.cat] || CI.other; return `<button class="it" type="button" data-id="${esc(p.id)}"><em style="--k:${c[3]}">${c[2]}</em><span><b>${fav.has(p.id) ? '★ ' : ''}${esc(p.ko)}</b><small class="zh">${esc(p.zh)}</small></span>${p.rating ? `<u>★ ${esc(p.rating)}</u>` : ''}</button>`; }).join('');
+    h += `<h2>${a[1]}</h2>` + g.map(p => { const c = CI[p.cat] || CI.other; return `<div class="it" role="button" tabindex="0" data-id="${esc(p.id)}"><em style="--k:${c[3]}">${c[2]}</em><span><b>${esc(p.ko)}</b><small class="zh">${esc(p.zh)}</small></span>${p.rating ? `<u>${esc(p.rating)}</u>` : ''}<button class="sb" type="button" aria-pressed="${fav.has(p.id)}" aria-label="별표">★</button></div>`; }).join('');
   }
   $('#plist').innerHTML = h || '<p class="empty">찾는 곳이 없어요.</p>';
 }
 $('#listbtn').onclick = () => { list(); $('#panel').classList.add('on'); $('#plist').scrollTop = 0; };
 $('#pclose').onclick = () => $('#panel').classList.remove('on');
-$('#plist').onclick = e => {
+$('#plist').onclick = async e => {
   const ph = e.target.closest('.phr');
   if (ph) { $('#big-zh').textContent = ph.dataset.zh; $('#big-ko').textContent = ph.dataset.ko; $('#big').classList.add('on'); return; }
+  const saveFav = () => { ls('yp-fav', [...fav]); refresh(); };
+  if (e.target.closest('#favplan')) { PLACES.forEach(p => p.plan && fav.add(p.id)); saveFav(); return toast('내 일정을 모두 별표했어요'); }
+  if (e.target.closest('#favclear')) { if (e.target.dataset.sure) { fav.clear(); saveFav(); } else { e.target.dataset.sure = 1; e.target.textContent = '한 번 더 누르면 지워요'; } return; }
+  if (e.target.closest('#favlink')) { const u = location.origin + location.pathname + '#fav=' + [...fav].join(','); return toast(await copy(u) ? '링크를 복사했어요. 폰에서 열면 별표가 옮겨져요' : '복사하지 못했어요'); }
   const b = e.target.closest('.it'); if (!b) return;
+  const sb = e.target.closest('.sb');
+  if (sb) { const id = b.dataset.id; fav.has(id) ? fav.delete(id) : fav.add(id); ls('yp-fav', [...fav]); sb.setAttribute('aria-pressed', fav.has(id)); chips(); draw(); if (LB) drawLabels(); $('#favlink').textContent = `별표 ${fav.size}곳 링크 복사`; return; }
   $('#panel').classList.remove('on'); map.invalidateSize(); openSheet(b.dataset.id, true);
 };
 $('#big-x').onclick = () => $('#big').classList.remove('on');
@@ -368,7 +382,23 @@ $('#loc').onclick = () => {
     map.setView([lat, lng], Math.max(map.getZoom(), 16));
   }, () => toast('위치를 가져오지 못했어요'), {enableHighAccuracy: true, timeout: 10000});
 };
-refresh();
+// ---- 여행모드: 별표한 곳만 지도와 목록에 남겨요 ----
+function tripUi() { $('#tripbtn').setAttribute('aria-pressed', !!st.trip); $('#map').classList.toggle('trip', !!st.trip); }
+const fitFav = () => { const pts = PLACES.filter(p => p.ll && fav.has(p.id)); if (pts.length) map.fitBounds(L.latLngBounds(pts.map(p => [p.ll[1], p.ll[0]])).pad(0.2), {maxZoom: 16, paddingTopLeft: [0, 110]}); };
+$('#tripbtn').onclick = () => {
+  if (!st.trip && !fav.size) return toast('별표한 곳이 없어요. 장소를 눌러 ★를 켜거나 목록에서 골라요');
+  st.trip = !st.trip; if (st.trip && st.cat !== 'all' && !PLACES.some(match)) st.cat = 'all';
+  closeSheet(); tripUi(); refresh(); if (st.trip) fitFav();
+  toast(st.trip ? '여행모드: 별표한 ' + fav.size + '곳만 보여요' : '여행모드를 껐어요');
+};
+// 다른 기기에서 복사한 별표 링크(#fav=...)를 열면 별표를 옮겨 와요
+const hm = location.hash.match(/^#fav=(.+)$/);
+if (hm) {
+  const ids = decodeURIComponent(hm[1]).split(',').filter(id => BYID[id]); ids.forEach(id => fav.add(id)); ls('yp-fav', [...fav]);
+  history.replaceState(null, '', location.pathname); if (ids.length) { st.trip = true; setTimeout(() => { fitFav(); toast('별표 ' + ids.length + '곳을 가져왔어요'); }, 300); }
+}
+if (st.trip && !fav.size) st.trip = false;
+tripUi(); refresh();
 </script>
 </body>
 </html>

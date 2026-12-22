@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """src/*.json 을 합쳐 data.js 를 만든다.  python -X utf8 tools/build.py
 좌표는 모두 GCJ-02(고덕지도 좌표)로 맞춘다."""
-import json, re, os, math
+import json, re, os, math, hashlib
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -146,7 +146,8 @@ def add(p):
                 if f == 'll':
                     o['approx'] = p.get('approx')
         return
-    p['id'] = p.get('id') or ('p%03d' % (len(out) + 1))
+    if not p.get('id') or p['id'].startswith('ox'):
+        p['id'] = ('x' if p.get('cat') == 'pharm' else 'a') + hashlib.md5(k.encode('utf-8')).hexdigest()[:7]  # 다시 만들어도 바뀌지 않는 번호
     seen[k] = p
     out.append(p)
 
