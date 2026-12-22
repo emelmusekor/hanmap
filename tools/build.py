@@ -185,6 +185,16 @@ for p in load('transit.json', []):
     ll = to_gcj(p['lnglat'], 'wgs84')
     add({'id': p['id'], 'ko': p['ko'], 'zh': p['zh'], 'area': area_by_ll(ll), 'cat': 'transit', 'desc': p['desc'], 'll': ll, 'approx': bool(p.get('approx')), 'trip': p.get('trip') or ''})
 
+# 2-2) 공항 안 식당: 국제선 승객이 갈 수 있는 곳만 (보안검색 전, 국제선 출국심사 후)
+AIR = []
+for i, p in enumerate(x for x in load('airport_food.json', {}).get('places', []) if x.get('zone') in ('landside', 'intl_airside')):
+    zh = re.sub(r'[（(]安检外[）)]', '', p['zh'])
+    q = {'id': 'ap_%d' % i, 'ko': '공항 ' + p['ko'], 'zh': zh, 'kw': p.get('zh_query') or zh, 'area': 'penglai', 'cat': p['cat'], 'desc': p.get('desc') or '',
+         'note': '위치: %s · 영업 %s (공항 사이트에 적힌 시간이고 날짜가 없어요)' % (p['where'], p['hours']), 'll': [120.98547, 37.65169], 'approx': True}
+    seen['__ap%d' % i] = q
+    out.append(q)
+    AIR.append(q['id'])
+
 # 3) 지역별 조사
 # 일정에 이미 있는 곳과 이름만 다른 것은 일정 쪽에 별점만 옮긴다
 SAME = {'烟台山景区': '烟台山', '烟台滨海广场': '滨海广场', '虹口1920历史文化街区': '虹口1920', '八仙过海景区': '八仙过海', '芝罘万达广场': '万达广场', '世茂广场': '烟台世茂广场',
@@ -291,6 +301,8 @@ for sc in load('scenarios.json', []):
             ids.append(byzh[norm(z)])
         else:
             print('!! scenario', sc['k'], 'missing', z)
+    if sc['k'] == 'depart':
+        ids += AIR
     for i in ids:
         PICK.add(i)
     scen.append({'k': sc['k'], 'e': sc['e'], 't': sc['t'], 'tips': sc['tips'], 'ids': ids})

@@ -1,0 +1,563 @@
+{
+ "places": [
+  {
+   "ko": "취안스 푸산 다몐 (푸산식 국수)",
+   "zh": "权氏福山大面（安检外）",
+   "zh_query": "烟台蓬莱国际机场 权氏福山大面",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 出发层近1号门中式浮岛",
+   "loc_zh": "出发层近1号门中式浮岛",
+   "cat": "food",
+   "where": "T2 · 보안검색 전(일반구역) · 출발층 1번 문 근처 중식 코너",
+   "zone": "landside",
+   "hours": "05:30-21:30",
+   "desc": "공항 공식 안내에 '보안검색 밖'으로 적힌 국수집이에요. 해물 창궈몐, 해물 다루몐, 소고기 국수, 삼치 물만두(鲅鱼水饺)를 팔아요. 가격은 안내에 없어요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56&page=2",
+    "https://www.ytairport.com.cn/index/Restaurant/info.html?cate=56&id=57"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "산둥 메이스후이 (산둥 음식 식당)",
+   "zh": "山东美食汇",
+   "zh_query": "烟台蓬莱国际机场 山东美食汇",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 A号值机口夹层",
+   "loc_zh": "A号值机口夹层",
+   "cat": "food",
+   "where": "T2 · 보안검색 전(일반구역) · A 체크인 구역 쪽 중간층(夹层)",
+   "zone": "landside",
+   "hours": "05:30-21:30",
+   "desc": "루차이(산둥 요리), 쓰촨 요리, 면, 죽을 한곳에서 팔아요. 공식 안내에 밥과 국수는 무료로 더 준다고 적혀 있어요. 보안검색 전인지는 안내에 직접 적혀 있지 않고, 체크인 구역 위치로 보아 그렇게 판단했어요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56&page=2",
+    "https://www.ytairport.com.cn/index/Restaurant/info.html?cate=56&id=55"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "KFC",
+   "zh": "肯德基",
+   "zh_query": "烟台蓬莱国际机场 肯德基",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 5号门国际出发浮岛 / 国内出发厅216登机口对面",
+   "loc_zh": "5号门国际出发浮岛 / 国内出发厅216登机口对面",
+   "cat": "food",
+   "where": "T2 · 5번 문 국제선 출발 코너(보안검색 전) 1곳, 국내선 216번 탑승구 맞은편 1곳",
+   "zone": "landside",
+   "hours": "06:00-22:00 / 06:30-20:00",
+   "desc": "매장이 두 곳이에요. 공식 안내에 영업시간이 06:00-22:00과 06:30-20:00 두 가지로 적혀 있는데, 어느 시간이 국제선 쪽 매장인지는 적혀 있지 않아요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56",
+    "https://www.ytairport.com.cn/index/Restaurant/info.html?cate=56&id=47"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "민딩 반판 (한식풍 덮밥)",
+   "zh": "敏丁拌饭",
+   "zh_query": "烟台蓬莱国际机场 敏丁拌饭",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 5号门内国际出发浮岛",
+   "loc_zh": "5号门内国际出发浮岛",
+   "cat": "food",
+   "where": "T2 · 5번 문 안쪽 국제선 출발 코너(보안검색 전)",
+   "zone": "landside",
+   "hours": "06:30-20:00",
+   "desc": "주문을 받으면 바로 만드는 덮밥·비빔밥 체인점이에요. 가격은 안내에 없어요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56&page=2"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "웨이즈창 툰구 라몐 (돈코츠 라멘)",
+   "zh": "味之藏·豚骨拉面",
+   "zh_query": "烟台蓬莱国际机场 味之藏·豚骨拉面",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 5号门内国际浮岛",
+   "loc_zh": "5号门内国际浮岛",
+   "cat": "food",
+   "where": "T2 · 국제선 출발홀 5번 문 맞은편 코너(보안검색 전)",
+   "zone": "landside",
+   "hours": "06:30-20:00",
+   "desc": "일본식 라멘과 세트 메뉴를 팔아요. 드래곤패스 안내에는 '국제선 출발, 보안검색 전'으로 적혀 있고 영업시간이 06:30-22:00으로 달라요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56&page=2",
+    "https://tw.dragonpass.com.cn/airport/YNT/r4522170/",
+    "https://tw.dragonpass.com.cn/airport/YNT/restaurant/"
+   ],
+   "conf": "2+"
+  },
+  {
+   "ko": "웨이이러우 카페이 (국수·볶음밥·커피)",
+   "zh": "味一楼·咖啡",
+   "zh_query": "烟台蓬莱国际机场 味一楼·咖啡",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 国际出发266登机口旁",
+   "loc_zh": "国际出发266登机口旁",
+   "cat": "food",
+   "where": "T2 · 국제선 출발 구역 266번 탑승구 옆(출국심사 후)",
+   "zone": "intl_airside",
+   "hours": "07:00-20:00",
+   "desc": "공식 안내에서 국제선 출발 구역 안에 있다고 확인되는 유일한 식당이에요. 소고기 라몐, 비빔면, 볶음밥, 커피를 팔고 위안화 현금·위챗·알리페이 외에 원화와 달러, 해외 카드도 받는다고 적혀 있어요. 07:00에 열어서 06시대 출발편 전에는 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56&page=2",
+    "https://www.ytairport.com.cn/index/Restaurant/info.html?cate=56&id=58"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "난샤오관 (상하이 요리·샤오룽바오)",
+   "zh": "南小馆",
+   "zh_query": "烟台蓬莱国际机场 南小馆",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 中庭服务台对面",
+   "loc_zh": "中庭服务台对面",
+   "cat": "food",
+   "where": "T2 · 국내선 보안검색 후 · 2층 중앙홀 안내데스크 맞은편",
+   "zone": "dom_airside",
+   "hours": "06:30-22:00",
+   "desc": "샤오난궈 계열의 상하이 요리점이에요. 샤오룽바오, 쉐차이 러우쓰몐, 충유 카이양 반몐, 셰펀 두부를 팔아요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56",
+    "https://tw.dragonpass.com.cn/airport/YNT/r4522214/",
+    "https://u.shm.com.cn/2024-06/28/content_5398560.html"
+   ],
+   "conf": "2+"
+  },
+  {
+   "ko": "싼허위안 수이자오 (삼치 물만두)",
+   "zh": "三合园水饺",
+   "zh_query": "烟台蓬莱国际机场 三合园水饺",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 A指廊213及206登机口对面",
+   "loc_zh": "A指廊213及206登机口对面",
+   "cat": "food",
+   "where": "T2 · 국내선 보안검색 후 · A 탑승동 213·206번 탑승구 맞은편",
+   "zone": "dom_airside",
+   "hours": "05:30-22:00",
+   "desc": "1939년에 문을 연 옌타이 물만두집의 공항 매장이에요. 삼치 물만두(鲅鱼水饺)와 갑오징어 물만두(墨鱼水饺)가 대표 메뉴예요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56",
+    "https://tw.dragonpass.com.cn/airport/YNT/r4522261/"
+   ],
+   "conf": "2+"
+  },
+  {
+   "ko": "천샹구이 (란저우 우육면)",
+   "zh": "陈香贵",
+   "zh_query": "烟台蓬莱国际机场 陈香贵",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 A指廊215登机口对面",
+   "loc_zh": "A指廊215登机口对面",
+   "cat": "food",
+   "where": "T2 · 국내선 보안검색 후 · A 탑승동 215번 탑승구 맞은편",
+   "zone": "dom_airside",
+   "hours": "05:30-22:00",
+   "desc": "란저우식 소고기 국수 체인점이에요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56",
+    "https://tw.dragonpass.com.cn/airport/YNT/r4522274/"
+   ],
+   "conf": "2+"
+  },
+  {
+   "ko": "위샤오몐 (충칭 소면)",
+   "zh": "愚小面",
+   "zh_query": "烟台蓬莱国际机场 愚小面",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 A指廊216登机口对面",
+   "loc_zh": "A指廊216登机口对面",
+   "cat": "food",
+   "where": "T2 · 국내선 보안검색 후 · A 탑승동 216번 탑승구 맞은편",
+   "zone": "dom_airside",
+   "hours": "05:30-21:30",
+   "desc": "충칭식 매운 국수 체인점이에요. 드래곤패스에는 영업시간이 05:30-22:00으로 적혀 있어요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56&page=2",
+    "https://tw.dragonpass.com.cn/airport/YNT/r4522218/"
+   ],
+   "conf": "2+"
+  },
+  {
+   "ko": "두바이팡 바위 수이자오 (삼치 물만두)",
+   "zh": "独鲅一方·鲅鱼水饺店",
+   "zh_query": "烟台蓬莱国际机场 独鲅一方·鲅鱼水饺店",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 国内出发中庭F2-CY-02",
+   "loc_zh": "国内出发中庭F2-CY-02",
+   "cat": "food",
+   "where": "T2 · 국내선 출발 중앙홀(F2-CY-02)",
+   "zone": "dom_airside",
+   "hours": "05:30-22:00",
+   "desc": "옌타이에서 시작한 삼치 물만두·해산물 브랜드예요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56&page=3"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "옌타이 메이스후이 (펑라이 샤오몐·물만두)",
+   "zh": "烟台美食汇",
+   "zh_query": "烟台蓬莱国际机场 烟台美食汇",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 B指廊231登机口旁",
+   "loc_zh": "B指廊231登机口旁",
+   "cat": "food",
+   "where": "T2 · 국내선 보안검색 후 · B 탑승동 231번 탑승구 옆",
+   "zone": "dom_airside",
+   "hours": "05:30-21:30",
+   "desc": "펑라이 샤오몐, 삼치 물만두, 산둥식 왕만두, 샤오룽바오를 팔아요. 공식 사이트의 상세 페이지에만 있고 목록에는 나오지 않아서 지금도 영업하는지 확인이 필요해요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/info.html?cate=56&id=61"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "더저우 파지 (더저우식 닭 조림)",
+   "zh": "德州扒鸡",
+   "zh_query": "烟台蓬莱国际机场 德州扒鸡",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 A指廊201登机口对面、B指廊230登机口旁",
+   "loc_zh": "A指廊201登机口对面、B指廊230登机口旁",
+   "cat": "food",
+   "where": "T2 · 국내선 보안검색 후 · A 탑승동 201번 맞은편, B 탑승동 230번 옆",
+   "zone": "dom_airside",
+   "hours": "06:30-22:00",
+   "desc": "산둥 더저우의 닭 조림을 포장해 파는 곳이에요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "솽황단 (젠빙)",
+   "zh": "双黄蛋",
+   "zh_query": "烟台蓬莱国际机场 双黄蛋",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 216-217登机口中间",
+   "loc_zh": "216-217登机口中间",
+   "cat": "food",
+   "where": "T2 · 국내선 보안검색 후 · 216·217번 탑승구 사이",
+   "zone": "dom_airside",
+   "hours": "05:30-21:30",
+   "desc": "난징에서 시작한 젠빙(중국식 전병) 가게예요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56&page=2"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "루이싱 커피 (Luckin Coffee)",
+   "zh": "瑞幸咖啡",
+   "zh_query": "烟台蓬莱国际机场 瑞幸咖啡",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 A指廊215登机口对面、B指廊228登机口旁",
+   "loc_zh": "A指廊215登机口对面、B指廊228登机口旁",
+   "cat": "cafe",
+   "where": "T2 · 국내선 보안검색 후 · A 탑승동 215번 맞은편, B 탑승동 228번 옆",
+   "zone": "dom_airside",
+   "hours": "05:30-22:00",
+   "desc": "생코코넛 라테 같은 커피와 샌드위치, 빵을 팔아요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "스타벅스",
+   "zh": "星巴克咖啡",
+   "zh_query": "烟台蓬莱国际机场 星巴克咖啡",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 中庭区域",
+   "loc_zh": "中庭区域",
+   "cat": "cafe",
+   "where": "T2 · 중앙홀(中庭) 구역",
+   "zone": "unknown",
+   "hours": "07:00-21:00",
+   "desc": "공식 안내에는 '중앙홀 구역'이라고만 적혀 있어요. 같은 중앙홀의 난샤오관이 국내선 보안검색 후 2층으로 안내되어 있어서 스타벅스도 국내선 구역일 가능성이 높지만 확인하지 못했어요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56&page=2",
+    "https://u.shm.com.cn/2024-06/28/content_5398560.html"
+   ],
+   "conf": "2+"
+  },
+  {
+   "ko": "데어리퀸 (DQ 아이스크림)",
+   "zh": "DQ",
+   "zh_query": "烟台蓬莱国际机场 DQ",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 中庭服务台对面",
+   "loc_zh": "中庭服务台对面",
+   "cat": "cafe",
+   "where": "T2 · 중앙홀 안내데스크 맞은편",
+   "zone": "unknown",
+   "hours": "05:30-22:00",
+   "desc": "아이스크림 가게예요. 난샤오관과 같은 위치 설명이라 국내선 보안검색 후 구역으로 보이지만 안내에 직접 적혀 있지는 않아요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "메이즈롄 (홍콩식 밀크티)",
+   "zh": "美芝莲",
+   "zh_query": "烟台蓬莱国际机场 美芝莲",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 A指廊218-219登机口对面",
+   "loc_zh": "A指廊218-219登机口对面",
+   "cat": "cafe",
+   "where": "T2 · 국내선 보안검색 후 · A 탑승동 218·219번 탑승구 맞은편",
+   "zone": "dom_airside",
+   "hours": "05:30-21:30",
+   "desc": "홍콩식 밀크티(丝袜奶茶)를 파는 곳이에요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56&page=2",
+    "https://tw.dragonpass.com.cn/airport/YNT/r4522269/"
+   ],
+   "conf": "2+"
+  },
+  {
+   "ko": "후상아이 (과일차)",
+   "zh": "沪上阿姨鲜果茶",
+   "zh_query": "烟台蓬莱国际机场 沪上阿姨鲜果茶",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 B指廊214登机口旁",
+   "loc_zh": "B指廊214登机口旁",
+   "cat": "cafe",
+   "where": "T2 · 국내선 보안검색 후 · 214번 탑승구 옆(공식 안내에는 B 탑승동으로 적혀 있어요)",
+   "zone": "dom_airside",
+   "hours": "05:30-22:00",
+   "desc": "과일차와 밀크티를 파는 체인점이에요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "장위 1892 체험점 (장위 와인)",
+   "zh": "张裕1892体验店",
+   "zh_query": "烟台蓬莱国际机场 张裕1892体验店",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 张裕红酒长廊",
+   "loc_zh": "张裕红酒长廊",
+   "cat": "shop",
+   "where": "T2 · 장위 와인 회랑(张裕红酒长廊). 보안검색 전후는 확인하지 못했어요.",
+   "zone": "unknown",
+   "hours": "06:30-09:30 (공식 사이트 표기 그대로)",
+   "desc": "옌타이 와인 회사 장위의 매장이에요. 장위 쪽 홍보 기사에는 2개 층에서 와인 시음을 하고 99위안·199위안 세트 식사를 판다고 나와요. 공식 사이트의 영업시간 09:30 종료는 오타일 수 있어요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=59&page=2",
+    "https://static.weeklyonstock.com/25/0728/zbf144028.html",
+    "https://you.ctrip.com/traffic/yantai170/j13100925-dianping.html"
+   ],
+   "conf": "2+"
+  },
+  {
+   "ko": "옌타이 즈자오 (옌타이 특산품·사과 가공품)",
+   "zh": "烟台制造",
+   "zh_query": "烟台蓬莱国际机场 烟台制造",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 张裕红酒长廊旁",
+   "loc_zh": "张裕红酒长廊旁",
+   "cat": "shop",
+   "where": "T2 · 장위 와인 회랑 옆. 보안검색 전후는 확인하지 못했어요.",
+   "zone": "unknown",
+   "hours": "05:30-22:00",
+   "desc": "옌타이 특산품 매장이에요. 훙푸스 사과로 만든 사과칩, 사과 주스, 아이스크림을 팔아요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=59&page=2"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "산둥 특산품점 (핀웨이 옌타이·슈리 옌타이·투유자)",
+   "zh": "山东特产店",
+   "zh_query": "烟台蓬莱国际机场 山东特产店",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 品味烟台：219、232-234登机口旁；秀礼烟台：201-202、222登机口旁；途优佳特产：209-210登机口旁",
+   "loc_zh": "品味烟台：219、232-234登机口旁；秀礼烟台：201-202、222登机口旁；途优佳特产：209-210登机口旁",
+   "cat": "shop",
+   "where": "T2 · 국내선 보안검색 후 · 201~234번 탑승구 주변 5곳",
+   "zone": "dom_airside",
+   "hours": "05:30-21:30",
+   "desc": "해삼, 전복, 아자오(阿胶) 같은 산둥·옌타이 특산품을 파는 매장 묶음이에요. 간판은 品味烟台, 秀礼烟台, 途优佳特产으로 나뉘어 있어요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=59&page=2"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "밍웨이 하이선 (해삼)",
+   "zh": "明威海参",
+   "zh_query": "烟台蓬莱国际机场 明威海参",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 B指廊232—234登机口旁",
+   "loc_zh": "B指廊232—234登机口旁",
+   "cat": "shop",
+   "where": "T2 · 국내선 보안검색 후 · B 탑승동 232~234번 탑승구 옆",
+   "zone": "dom_airside",
+   "hours": "06:30-09:30 (공식 사이트 표기 그대로)",
+   "desc": "해삼 전문 체인점이에요. 영업시간 09:30 종료는 공식 사이트 표기이고 오타일 수 있어요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=59&page=2"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "쥔톈 궈위안 / 광싱 궈위안 (옌타이 사과·과일)",
+   "zh": "君恬果园",
+   "zh_query": "烟台蓬莱国际机场 君恬果园",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 A指廊216、217登机口对面，B指廊232登机口对面",
+   "loc_zh": "A指廊216、217登机口对面，B指廊232登机口对面",
+   "cat": "shop",
+   "where": "T2 · 국내선 보안검색 후 · A 탑승동 216·217번 맞은편, B 탑승동 232번 맞은편",
+   "zone": "dom_airside",
+   "hours": "05:30-22:00",
+   "desc": "옌타이 사과, 라이양 배, 체리와 과일 가공품을 팔아요. 공식 안내에는 君恬果园/广兴果园/广兴果汁 세 이름이 함께 적혀 있어요. 국내선 탑승 구역이라 국제선 승객은 이용하기 어려워요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=56"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "인웨 궈위안 (사과 제품)",
+   "zh": "音乐果园",
+   "zh_query": "烟台蓬莱国际机场 音乐果园",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 中庭头等舱休息室旁",
+   "loc_zh": "中庭头等舱休息室旁",
+   "cat": "shop",
+   "where": "T2 · 중앙홀 일등석 라운지 옆",
+   "zone": "unknown",
+   "hours": "06:30-22:00",
+   "desc": "옌타이 보스다 그룹이 운영하는 사과 제품 매장이에요. 중앙홀 위치라 국내선 구역으로 보이지만 확인하지 못했어요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=59&page=2"
+   ],
+   "conf": "1"
+  },
+  {
+   "ko": "핑궈 짜오우쥐 (사과 기념품)",
+   "zh": "苹果造物局",
+   "zh_query": "烟台蓬莱国际机场 苹果造物局",
+   "addr": "山东省烟台市蓬莱区烟台蓬莱国际机场T2航站楼 候机楼内F2-LS-06",
+   "loc_zh": "候机楼内F2-LS-06",
+   "cat": "shop",
+   "where": "T2 · 터미널 안 F2-LS-06",
+   "zone": "unknown",
+   "hours": "06:30-22:00",
+   "desc": "사과를 주제로 한 기념품 가게예요. 점포 번호 F2가 무엇을 뜻하는지는 안내에 설명이 없어요.",
+   "rating": null,
+   "ratingSrc": null,
+   "lnglat": null,
+   "coordsys": null,
+   "src": [
+    "https://www.ytairport.com.cn/index/Restaurant/index.html?cate=59&page=3"
+   ],
+   "conf": "1"
+  }
+ ],
+ "airport_ko": [
+  "옌타이 펑라이 국제공항은 2024년 6월 28일 T2가 문을 연 뒤 국내선과 국제선을 모두 T2에서 처리해요. 위키백과에는 T1이 T2 개장과 함께 닫았다고 적혀 있어요.",
+  "개장 당시 보도(수이무왕)에 따르면 3층에 체크인 홀, 국내선 보안검색, 국제선 출입국 심사 구역, 국제선 출발 구역이 있고, 1층에 국내선·국제선 수하물 찾는 곳과 도착 로비가 있어요. 2층은 국내선 출발·도착 구역이에요.",
+  "공식 사이트 식당 안내에서 '5번 문 국제선 출발 코너(5号门国际出发浮岛)'라는 표현이 반복돼요. 국제선 체크인은 출발층 5번 문 쪽으로 가면 돼요. 2024년 보도에는 국제선 체크인 카운터가 H 구역이라고 나오지만 지금도 같은지는 확인하지 못했어요.",
+  "공식 국제선 출발 안내는 출발 2시간 전 도착을 권하고, 체크인은 출발 35분 전에 마감한다고 적어 두었어요.",
+  "05:00~06:30에 먹을 수 있는 곳: 보안검색 전 구역의 취안스 푸산 다몐(权氏福山大面, 1번 문 근처)과 산둥 메이스후이(山东美食汇, A 체크인 구역 중간층)가 05:30에 연다고 공식 사이트에 적혀 있어요. 5번 문 국제선 코너의 KFC는 06:00 또는 06:30, 민딩 반판과 웨이즈창 라멘은 06:30에 열어요.",
+  "출국심사를 지난 뒤 국제선 구역에서 확인되는 식당은 웨이이러우 카페이(味一楼·咖啡, 266번 탑승구 옆) 한 곳이고 07:00에 열어요. 06시대 출발편이라면 보안검색 전에 먹거나 먹을 것을 사서 들어가는 편이 안전해요.",
+  "인천에서 도착하는 날에는 1층에서 짐을 찾은 뒤 3층 출발층으로 올라가면 위 보안검색 전 식당들을 이용할 수 있어요.",
+  "루이싱 커피, 싼허위안 수이자오, 천샹구이처럼 2xx번(201~234) 탑승구 옆에 있는 가게는 국내선 보안검색 후 구역이라 국제선 승객은 들어가기 어려워요."
+ ],
+ "unclear_ko": [
+  "공식 사이트의 영업시간에는 게시 날짜가 없어요. 2027년 1월(겨울철)에도 같은 시간에 여는지는 확인하지 못했어요.",
+  "KFC 두 매장 중 어느 쪽이 06:00에 여는지 공식 사이트에 구분이 없어요.",
+  "1번 문(취안스 푸산 다몐)과 5번 문(국제선 체크인) 사이의 거리, 각 문이 몇 층인지는 자료에 없어요. 체크인 홀이 3층이라는 보도로 미루어 3층으로 보았어요.",
+  "산둥 메이스후이, 스타벅스, DQ, 장위 1892 체험점, 옌타이 즈자오, 인웨 궈위안, 핑궈 짜오우쥐는 보안검색 전인지 후인지 자료에 직접 적혀 있지 않아요.",
+  "국제선 구역의 면세점: 씨트립 공항 페이지에 'cdf免税店'이 주변 쇼핑으로 나오지만 위치와 영업시간은 확인하지 못했어요. 국제선 구역 안에서 장위 와인이나 특산품을 파는지도 확인하지 못했어요.",
+  "국제선 라운지(头等舱休息室6（T2国际), 3층, 출국심사 후 B 탑승동 쪽)는 드래곤패스에 올라 있지만 영업시간과 음식 내용은 나오지 않았어요.",
+  "편의점은 공식 사이트 목록에서 찾지 못했어요. 맥도날드도 목록에 없어요.",
+  "개장 보도에 나온 식당 반다오 밍쉬안(半岛名轩)은 현재 공식 사이트 목록에 없어서 넣지 않았어요.",
+  "공식 사이트의 다른 식당 목록(cate=21: 德克士, 伊示雅简餐, 凤凰小馆, 途食汇自选餐厅 등)은 탑승구 번호가 8~20번으로 옛 T1 기준이라 넣지 않았어요.",
+  "공항에서 택시로 가까운 식당은 출처에서 확인하지 못했어요. 씨트립 공항 페이지의 '주변 맛집'은 가장 가까운 곳도 직선 19~20km(호텔 식당)였어요. 공항 옆 300m에 烟台机场国际酒店(24시간)이 있지만 식당 정보는 없어요.",
+  "가격, 평점, 좌표는 어느 출처에도 없어서 비워 두었어요(드래곤패스의 별 4개 표시는 모든 가게에 똑같이 붙어 있어 평점으로 쓰지 않았어요).",
+  "zh는 공식 사이트에 적힌 이름 그대로예요. 지도 앱에 등록된 지점명(예: ○○(烟台蓬莱国际机场T2店))은 확인하지 못해서 zh_query에 '烟台蓬莱国际机场 + 이름' 검색어를 따로 넣었어요."
+ ]
+}
