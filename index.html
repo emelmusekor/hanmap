@@ -150,6 +150,7 @@ body{color:var(--ink);font:16px/1.5 system-ui,"Malgun Gothic","Apple SD Gothic N
 .pb{background:#fff}#panel{background:#fff}
 .scb{background:#fff;border-radius:19px}
 .xn{margin:10px 0 0;padding:9px 11px;border-radius:8px;background:#fff4f5;font-size:14px;line-height:1.5}.xn b{color:#c9243f;margin-right:4px}.xn span{color:var(--mute);font-size:13px}
+.tk{margin:10px 0 0;padding:9px 11px;border-radius:8px;background:#f1f6ff;font-size:13.5px;line-height:1.5}.tk b{color:#1b63d6}.tk p{margin:4px 0 0}.tk i{font-style:normal;font-weight:700;margin-right:4px}
 </style>
 </head>
 <body>
@@ -276,7 +277,7 @@ function sheetHtml(p) {
   const menu = (p.menu || []).length ? '<ul class="menu">' + p.menu.map(m => `<li><b class="zh">${esc(m.zh)}</b>${m.rd ? ` <span class="rd">${esc(m.rd)}</span>` : ''} · ${esc(m.ko)}${m.price ? ' · ' + esc(m.price) : ''}</li>`).join('') + '</ul>' : '';
   return `<div class="hd"><div><span class="ko">${esc(p.ko)} <small class="kc">${p.tmp ? p.kn : c[1]}</small></span><span class="zh">${esc(p.zh)}${p.rd ? ` <span class="rd">${esc(p.rd)}</span>` : ''}</span></div>${p.tmp ? '' : `<button class="ib fav" type="button" aria-pressed="${fav.has(p.id)}" aria-label="별표">★</button>`}<button class="ib x" type="button" aria-label="닫기">✕</button></div>
 <div class="tags">${tags.join('')}</div>
-${p.desc ? `<p class="desc">${esc(p.desc)}</p>` : ''}${p.xn ? `<p class="xn"><b>샤오훙수 평</b> ${esc(p.xn)}${p.xc ? `<br><span>주의: ${esc(p.xc)}</span>` : ''}</p>` : ''}${menu}
+${p.desc ? `<p class="desc">${esc(p.desc)}</p>` : ''}${[['입장권', p.tk], ['섬 안내', p.isl]].map(([h, a]) => a ? `<div class="tk"><b>${h}</b>${a.filter(r => r[1]).map(r => `<p><i>${r[0]}</i> ${esc(r[1])}</p>`).join('')}</div>` : '').join('')}${p.xn ? `<p class="xn"><b>샤오훙수 평</b> ${esc(p.xn)}${p.xc ? `<br><span>주의: ${esc(p.xc)}</span>` : ''}</p>` : ''}${menu}
 ${p.addr ? `<p class="addr zh">${esc(p.addr)}${p.phone ? ' · ' + esc(p.phone) : ''}${p.hours ? ' · ' + esc(p.hours) : ''}</p>` : ''}
 ${p.note ? `<p class="note">${esc(p.note)}</p>` : ''}
 ${st.sc && !p.tmp ? '<button class="scb scback" type="button">‹ ' + esc(SC().t) + ' 순서 보기</button>' : ''}

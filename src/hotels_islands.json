@@ -1,0 +1,673 @@
+{
+  "meta": {
+    "checked": "2026-12-22",
+    "notes_ko": [
+      "평점과 후기 수는 2026-12-22에 kr.trip.com 호텔 상세 페이지와 m.ctrip.com 상세 페이지에서 본 값이에요.",
+      "price의 '평균 최저가'는 kr.trip.com 상세 페이지에 적힌 참고 가격(2026-12-23~12-29 기준)이에요. 2027년 1월 중순 날짜로 검색한 가격이 아니에요.",
+      "어느 페이지에도 좌표가 적혀 있지 않아서 lnglat은 모두 null이에요.",
+      "외국인 투숙 가능 여부는 kr.trip.com 상세 페이지의 '모든 국가/지역의 투숙객이 이용 가능한 숙소입니다' 문구를 근거로 적었어요."
+    ]
+  },
+  "hotels": [
+    {
+      "zh": "张裕解百纳1892酒店(烟台山景区朝阳步行街店)",
+      "ko": "장위 카베르네 1892 호텔 (옌타이산·차오양제)",
+      "en": "Changyu Cabernet 1892 Hotel (Yantai Mountain Scenic Area Chaoyang Pedestrian Street)",
+      "area": "zhifu_old",
+      "addr": "芝罘区海岸街18号",
+      "rating": 9.4,
+      "ratingSrc": "트립닷컴 9.4/10 (후기 3,255건) · 씨트립 4.7/5",
+      "price": "평균 최저가 KRW 84,898 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인) / 목록 페이지 1박 최저 KRW 31,437",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-100981873/changyu-cabernet-1892-hotel/",
+      "why": "트립닷컴 표기로 옌타이산 관광지에서 약 100m, 차오양제 보행가에서 460m 거리예요. 2022년에 문을 열었고 바다 전망 스위트와 테라스 객실이 있어요.",
+      "caution": "후기 요약에 침구 청결과 소음을 지적한 내용이 있어요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-100981873/changyu-cabernet-1892-hotel/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/100981873.html",
+        "https://kr.trip.com/hotels/yantai-hotels-list-533/"
+      ]
+    },
+    {
+      "zh": "烟台金海湾酒店",
+      "ko": "옌타이 진하이완(골든 걸프) 호텔 (옌타이산 앞 해변)",
+      "en": "Yantai Golden Gulf Hotel",
+      "area": "zhifu_old",
+      "addr": "芝罘区海岸路34号",
+      "rating": 9.6,
+      "ratingSrc": "트립닷컴 9.6/10 (후기 4,126건) · 씨트립 4.8/5",
+      "price": "평균 최저가 KRW 130,044 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인)",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-440352/yantai-golden-gulf-hotel/",
+      "why": "트립닷컴 표기로 옌타이산 관광지에서 약 200m 거리이고 해변에 붙어 있어요. 후기는 바다 전망과 일출을 좋게 말해요.",
+      "caution": "1997년에 지었고 2017년에 고친 건물이라 낡았다는 후기가 있어요. 택시가 들어오기까지 시간이 걸린다는 후기도 있어요. 트립닷컴 한국어 페이지에는 이름이 '옌타이 마운틴 호텔'로 나와요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-440352/yantai-golden-gulf-hotel/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/440352.html"
+      ]
+    },
+    {
+      "zh": "烟台滨海广场城际酒店",
+      "ko": "인터시티호텔 옌타이 (빈하이광장)",
+      "en": "IntercityHotel Yantai Coast",
+      "area": "zhifu_old",
+      "addr": "芝罘区市府街74号",
+      "rating": 9.7,
+      "ratingSrc": "트립닷컴 9.7/10 (후기 2,325건) · 씨트립 4.8/5",
+      "price": "평균 최저가 KRW 101,079 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인) / 다른 페이지 표시 1박 최저 KRW 58,235",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-121011306/intercityhotel-yantai-coast/",
+      "why": "트립닷컴 표기로 차오양제에서 480m 거리이고, 호텔 소개에는 해변까지 걸어서 10분쯤이라고 적혀 있어요. 2024년에 문을 열었고 후기는 새 시설과 위치를 좋게 말해요.",
+      "caution": "방음은 후기마다 평가가 달라요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-121011306/intercityhotel-yantai-coast/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/121011306.html"
+      ]
+    },
+    {
+      "zh": "烟台世茂希尔顿酒店",
+      "ko": "힐튼 옌타이 (빈하이광장·다마루)",
+      "en": "Hilton Yantai",
+      "area": "zhifu_old",
+      "addr": "芝罘区大马路53号",
+      "rating": 9.3,
+      "ratingSrc": "트립닷컴 9.3/10 (후기 5,199건) · 씨트립 4.6/5",
+      "price": "평균 최저가 KRW 284,858 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인) / 목록 페이지 1박 KRW 84,162",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-8899814/hilton-yantai/",
+      "why": "트립닷컴 표기로 차오양제에서 610m, 옌타이산 관광지에서 1.6km 거리예요. 로비가 26층에 있고 후기는 높은 층의 바다·시내 전망을 좋게 말해요.",
+      "caution": "참고 가격이 다른 호텔보다 높아요. 두 가격 표시의 차이가 커서 날짜를 넣고 다시 확인해야 해요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-8899814/hilton-yantai/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/8899814.html",
+        "https://kr.trip.com/hotels/yantai-hotels-list-533/"
+      ]
+    },
+    {
+      "zh": "烟台滨海广场所城里大街亚朵见野酒店",
+      "ko": "아투어 오리진(야둬 젠예) 호텔 (쒀청리)",
+      "en": "Yantai Binhai Square Atour Origin Hotel",
+      "area": "zhifu_old",
+      "addr": "芝罘区南大街261号附7号",
+      "rating": 9.8,
+      "ratingSrc": "트립닷컴 9.8/10 (후기 853건) · 씨트립 4.9/5",
+      "price": "평균 최저가 KRW 101,079 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인)",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-133144472/yantai-binhai-square-atour-origin-hotel/",
+      "why": "트립닷컴 표기로 쒀청리에서 약 260m 거리예요. 2025년에 문을 열었고 후기는 쒀청리·차오양제와 가까운 위치, 로봇 배달, 택배 서비스를 좋게 말해요.",
+      "caution": "아침에 시끄러웠다는 후기가 있어요. 이미 지도에 있는 '亚朵酒店(烟台滨海广场第一海水浴场海景店)'과는 다른 호텔이에요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-133144472/yantai-binhai-square-atour-origin-hotel/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/133144472.html"
+      ]
+    },
+    {
+      "zh": "烟台朵悦酒店(烟台站滨海广场店)",
+      "ko": "둬웨 호텔 (쒀청리·난다제)",
+      "en": "Yantai Duoyue Hotel (Yantai Station Binhai Square)",
+      "area": "zhifu_old",
+      "addr": "芝罘区南大街9号附1号",
+      "rating": 9.4,
+      "ratingSrc": "트립닷컴 9.4/10 (후기 4,514건) · 씨트립 4.7/5",
+      "price": "평균 최저가 KRW 54,934 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인) / 목록 페이지 1박 KRW 23,478",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-130790539/yantai-duoyue-hotel/",
+      "why": "트립닷컴 표기로 쒀청리에서 280m, 차오양제에서 1.1km, 옌타이산 관광지에서 1.8km 거리예요. 2025년에 문을 열었고 후기는 걸어서 관광지에 갈 수 있는 점과 24시간 세탁실을 좋게 말해요.",
+      "caution": "방음과 청결을 지적한 후기가 있어요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-130790539/yantai-duoyue-hotel/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/130790539.html",
+        "https://kr.trip.com/hotels/yantai-hotels-list-533/"
+      ]
+    },
+    {
+      "zh": "烟台芝罘福朋喜来登酒店",
+      "ko": "포 포인츠 바이 쉐라톤 옌타이 즈푸 (다웨청 근처)",
+      "en": "Four Points by Sheraton Yantai Zhifu",
+      "area": "zhifu_mall",
+      "addr": "芝罘区海港路32号",
+      "rating": 9.5,
+      "ratingSrc": "트립닷컴 9.5/10 (후기 3,149건) · 씨트립 4.7/5",
+      "price": "평균 최저가 KRW 109,469 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인) / 목록 페이지 1박 KRW 58,297",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-131707572/yan-tai-zhi-fu-fu-peng-xi-lai-deng-jiu-dian/",
+      "why": "트립닷컴 표기로 다웨청(조이시티)에서 780m 거리예요. 2025년에 문을 연 107실 호텔이고 24시간 헬스장이 있어요.",
+      "caution": "옌타이역까지의 거리가 페이지 안에서 1.04km와 1.5km로 다르게 적혀 있어요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-131707572/yan-tai-zhi-fu-fu-peng-xi-lai-deng-jiu-dian/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/131707572.html"
+      ]
+    },
+    {
+      "zh": "烟台站万达广场漫亭酒店",
+      "ko": "만팅 호텔 (옌타이역·완다광장)",
+      "en": "Manting Hotel Yantai Station Wanda Plaza",
+      "area": "zhifu_mall",
+      "addr": "芝罘区南大街186号",
+      "rating": 9.6,
+      "ratingSrc": "트립닷컴 9.6/10 (후기 2,605건) · 씨트립 4.8/5",
+      "price": "평균 최저가 KRW 62,525 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인) / us.trip.com 목록 최저 USD 23",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-70645371/manting-hotel-yantai-station-wanda-plaza/",
+      "why": "난다제에 있는 93실 호텔이에요. 후기는 다웨청과 완다광장이 가깝다고 말하고, 트립닷컴 표기로 다웨청까지 1.6km예요.",
+      "caution": "2020년에 문을 연 3성급이에요. 완다광장까지의 정확한 거리는 페이지에 적혀 있지 않아요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-70645371/manting-hotel-yantai-station-wanda-plaza/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/70645371.html",
+        "https://us.trip.com/hotels/landmark/cn/zhifu.1.html"
+      ]
+    },
+    {
+      "zh": "烟台站南大街亚朵酒店",
+      "ko": "아투어(야둬) 호텔 옌타이역 난다제",
+      "en": "Atour Hotel Yantai Zhan South Avenue",
+      "area": "zhifu_mall",
+      "addr": "芝罘区南大街132号",
+      "rating": 9.8,
+      "ratingSrc": "트립닷컴 9.8/10 (후기 1,678건) · 씨트립 4.9/5",
+      "price": "평균 최저가 KRW 89,493 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인) / us.trip.com 표시 최저 USD 38",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-121999698/atour-hotel-yantai-zhan-south-avenue/",
+      "why": "난다제에 있고 2024년에 문을 연 98실 호텔이에요. 후기는 밤에 무료로 주는 죽을 좋게 말하고, 트립닷컴 표기로 다웨청까지 1.7km예요.",
+      "caution": "체크인은 만 18~99세 투숙객으로 적혀 있어요. 옛 시가지 관광지까지의 거리는 페이지에 적혀 있지 않아요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-121999698/atour-hotel-yantai-zhan-south-avenue/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/121999698.html"
+      ]
+    },
+    {
+      "zh": "烟台莱山渔人码头海景亚朵见野酒店",
+      "ko": "아투어(야둬 젠예) 호텔 (라이산 어인부두·제2해수욕장)",
+      "en": "Atour Hotel Yantai Fisherman's Wharf No.2 Bathing Beach",
+      "area": "laishan",
+      "addr": "莱山区黄海路街道渔人码头路4号",
+      "rating": 9.7,
+      "ratingSrc": "트립닷컴 9.7/10 (후기 1,485건) · 씨트립 4.8/5",
+      "price": "평균 최저가 KRW 152,217 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인) / 다른 페이지 표시 1박 최저 KRW 55,633",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-127829316/atour-hotel-yantai-fisherman-s-wharf-no2-bathing-beach/",
+      "why": "트립닷컴 표기로 어인부두 관광지에서 130m, 하이창 고래상어 해양공원에서 240m 거리예요. 2025년에 문을 열었고 바다가 보이는 식당이 있어요.",
+      "caution": "옌타이산·차오양제가 있는 옛 시가지와는 떨어진 라이산구에 있어요. 체크인은 만 18~90세로 적혀 있어요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-127829316/atour-hotel-yantai-fisherman-s-wharf-no2-bathing-beach/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/127829316.html"
+      ]
+    },
+    {
+      "zh": "烟台黄海宾馆(第二海水浴场渔人码头店)",
+      "ko": "황하이 빈관 (제2해수욕장·어인부두)",
+      "en": "Yantai Huanghai Inn (No.2 Bathing Beach Fisherman's Wharf)",
+      "area": "laishan",
+      "addr": "莱山区滨海中路7号",
+      "rating": 9.5,
+      "ratingSrc": "트립닷컴 9.5/10 (후기 1,286건) · 씨트립 4.7/5",
+      "price": "평균 최저가 KRW 278,666 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인) / 목록 페이지 1박 KRW 70,434",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-124191116/",
+      "why": "트립닷컴 표기로 제2해수욕장에서 0.48km 거리예요. 2024년에 문을 연 5성급이고 바다 전망 객실이 있어요.",
+      "caution": "옛 시가지와는 떨어져 있어요. 두 가격 표시의 차이가 커서 날짜를 넣고 다시 확인해야 해요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-124191116/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/124191116.html",
+        "https://kr.trip.com/hotels/yantai-hotels-list-533/"
+      ]
+    },
+    {
+      "zh": "烟台金沙滩喜来登度假酒店",
+      "ko": "쉐라톤 옌타이 골든 비치 리조트 (진사탄)",
+      "en": "Sheraton Yantai Golden Beach Resort",
+      "area": "kaifaqu",
+      "addr": "福山区海滨路88号",
+      "rating": 9.5,
+      "ratingSrc": "트립닷컴 9.5/10 (후기 9,755건) · 씨트립 4.7/5",
+      "price": "최저 KRW 59,916부터 (kr.trip.com 소개 문구, 날짜 표시 없음, 2026-12-22 확인)",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-429700/",
+      "why": "후기에 호텔 바로 앞이 진사탄 해변이라는 말이 있어요. 350실 규모이고 2012년에 지어 2016년에 고쳤어요.",
+      "caution": "개발구에 있어서 옌타이산·차오양제까지는 차로 이동해야 해요. 거리는 페이지에 적혀 있지 않아요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-429700/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/429700.html"
+      ]
+    },
+    {
+      "zh": "烟台金海岸希尔顿酒店",
+      "ko": "힐튼 옌타이 골든 코스트 (진사탄)",
+      "en": "Hilton Yantai Golden Coast",
+      "area": "kaifaqu",
+      "addr": "福山区宁波路1号",
+      "rating": 9.5,
+      "ratingSrc": "트립닷컴 9.5/10 (후기 5,960건) · 씨트립 4.7/5",
+      "price": "최저 KRW 62,113부터 (kr.trip.com 소개 문구, 날짜 표시 없음, 2026-12-22 확인) / 목록 페이지 1박 KRW 57,899",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-5160368/hilton-yantai-golden-coast/",
+      "why": "2016년에 문을 연 409실 호텔이에요. 트립닷컴 표기로 톈마대교에서 130m 거리예요.",
+      "caution": "후기에 시내에서 멀어서 택시가 필요하다는 말이 있어요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-5160368/hilton-yantai-golden-coast/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/5160368.html",
+        "https://kr.trip.com/hotels/yantai-hotels-list-533/"
+      ]
+    },
+    {
+      "zh": "蓬莱饭店(蓬莱阁景区蓬长客港店)",
+      "ko": "펑라이 판뎬 (펑라이거·펑창 여객항)",
+      "en": "Penglai Hotel (Penglai Pavilion Scenic Area Pengchangke Port Branch)",
+      "area": "penglai",
+      "addr": "蓬莱区蓬港路24号",
+      "rating": 9.6,
+      "ratingSrc": "트립닷컴 9.6/10 (후기 1,249건) · 씨트립 4.8/5",
+      "price": "평균 최저가 KRW 78,106 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인) / 목록 페이지 최저 KRW 34,621",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-1420339/penglai-hotel/",
+      "why": "트립닷컴 표기로 펑라이거에서 약 1.1km, 해양극지세계와 팔선과해에서 각각 약 390m 거리예요. 후기에 창다오행 배를 타는 펑창 여객터미널까지 600m쯤이라는 말이 있어요.",
+      "caution": "2014년에 문을 연 호텔이에요. 펑라이거까지의 거리가 목록 페이지에는 0.66km로도 나와요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-1420339/penglai-hotel/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/1420339.html",
+        "https://kr.trip.com/hotels/yantai-penglaige/hotels-c533m4197640/"
+      ]
+    },
+    {
+      "zh": "蓬莱万享嘉轩酒店(蓬莱阁第一海水浴场店)",
+      "ko": "올조이 파빌리온 호텔 (펑라이거·제1해수욕장)",
+      "en": "Alljoy Pavilion Hotel",
+      "area": "penglai",
+      "addr": "蓬莱区仙境路2号—1",
+      "rating": 9.4,
+      "ratingSrc": "트립닷컴 9.4/10 (후기 2,805건) · 씨트립 4.7/5",
+      "price": "평균 최저가 KRW 109,868 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인) / 목록 페이지 최저 KRW 38,823",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-60920363/alljoy-pavilion-hotel/",
+      "why": "트립닷컴 표기로 펑라이 제1해수욕장에서 약 220m, 팔선과해에서 약 950m, 펑라이거에서 차로 1.1km 거리예요. 후기는 해변이 가까운 점과 조식을 좋게 말해요.",
+      "caution": "체크인은 만 18~85세로 적혀 있어요. 2020년에 문을 열었어요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-60920363/alljoy-pavilion-hotel/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/60920363.html",
+        "https://kr.trip.com/hotels/yantai-penglaige/hotels-c533m4197640/"
+      ]
+    },
+    {
+      "zh": "烟台机场国际酒店",
+      "ko": "옌타이 에어포트 인터내셔널 호텔 (펑라이 공항)",
+      "en": "Yantai Airport International Hotel",
+      "area": "airport",
+      "addr": "蓬莱区空港四路烟台蓬莱国际机场",
+      "rating": 8.3,
+      "ratingSrc": "트립닷컴 8.3/10 (후기 1,102건) · 씨트립 4.1/5",
+      "price": "평균 최저가 KRW 77,507 (kr.trip.com 참고가, 2026-12-23~29 기준, 2026-12-22 확인)",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-2617549/",
+      "why": "씨트립 표기로 옌타이 펑라이 국제공항에서 걸어서 610m, 약 10분 거리예요. 무료 공항 셔틀이 있다고 적혀 있어요.",
+      "caution": "평점이 다른 호텔보다 낮아요. 2015년에 문을 열었고 고친 기록이 없어요. 평점이 더 높은 공항 근처 호텔로 澜丰酒店(烟台蓬莱国际机场店)이 있는데(트립닷컴 9.6/10, 후기 563건, 평균 최저가 KRW 36,756), 공항에서 차로 6.9km 떨어져 있고 무료 픽업·샌딩이 있다고 적혀 있어요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-2617549/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/2617549.html",
+        "https://kr.trip.com/hotels/yantai-hotel-detail-122362991/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/122362991.html"
+      ]
+    }
+  ],
+  "existing": [
+    {
+      "zh": "烟台中泽华羿铂尔曼酒店",
+      "zh_ctrip": "烟台中泽华羿雅高铂尔曼酒店",
+      "ko_trip": "풀먼 얀타이 센터",
+      "en": "Pullman Yantai Center",
+      "addr": "芝罘区胜利路139号",
+      "rating": 9.5,
+      "ratingSrc": "트립닷컴 9.5/10 (후기 9,476건) · 씨트립 4.7/5",
+      "price": "평균 최저가 KRW 136,237 (kr.trip.com 참고가, 2026-12-23~29 기준) / 목록 페이지 1박 KRW 78,591",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-1293830/pullman-yantai-center/",
+      "note_ko": "트립닷컴 표기로 쒀청리에서 약 160m 거리예요. 후기에 완다몰과 지하로 이어진다는 말이 있어요. 모든 국가/지역 투숙객 이용 가능으로 적혀 있어요.",
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-1293830/pullman-yantai-center/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/1293830.html"
+      ]
+    },
+    {
+      "zh": "烟台万达格瑞特精品酒店公寓",
+      "ko_trip": "그레이트 부티크 아파트먼트 호텔",
+      "en": "Great Boutique Apartment Hotel",
+      "addr": "芝罘区万达广场 A2座 SOHO公寓 16楼前台",
+      "rating": 9.3,
+      "ratingSrc": "트립닷컴 9.3/10 (후기 1,076건) · 씨트립 4.6/5",
+      "price": "평균 최저가 KRW 36,356 (kr.trip.com 참고가, 2026-12-23~29 기준)",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-12496216/",
+      "note_ko": "2018년에 문을 연 3성급이에요. 모든 국가/지역 투숙객 이용 가능으로 적혀 있어요.",
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-12496216/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/12496216.html"
+      ]
+    },
+    {
+      "zh": "亚朵酒店(烟台滨海广场第一海水浴场海景店)",
+      "zh_ctrip": "烟台滨海广场第一海水浴场海景亚朵酒店",
+      "ko_trip": "옌타이 빈하이 플라자 제1해수욕장 시뷰 아투어 호텔",
+      "en": "Yantai Binhai Plaza No.1 Bathing Beach Seaview Atour Hotel",
+      "addr": "芝罘区大马路52号世茂天际B座14楼亚朵酒店",
+      "rating": 9.6,
+      "ratingSrc": "트립닷컴 9.6/10 (후기 698건) · 씨트립 4.8/5",
+      "price": "평균 최저가 KRW 114,662 (kr.trip.com 참고가, 2026-12-23~29 기준)",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-134394363/",
+      "note_ko": "2026년에 문을 열었어요. 모든 국가/지역 투숙객 이용 가능으로 적혀 있어요.",
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-134394363/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/134394363.html"
+      ]
+    },
+    {
+      "zh": "朝阳街53号酒店",
+      "zh_ctrip": "朝阳街53号酒店(烟台山景区第一海水浴场店)",
+      "ko_trip": "차오양가 53번지 호텔 (옌타이산 차오양가 지점)",
+      "en": "NO. 53 CHAOYANG STREET HOTEL (Yantaishan Chaoyang Street Store)",
+      "addr": "芝罘区朝阳街53号A18-1",
+      "rating": 9.6,
+      "ratingSrc": "트립닷컴 9.6/10 (후기 534건) · 씨트립 4.8/5",
+      "price": "평균 최저가 KRW 147,423 (kr.trip.com 참고가, 2026-12-23~29 기준) / 목록 페이지 1박 KRW 42,977",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-130792522/no-53-chaoyang-street-hotel/",
+      "note_ko": "2025년에 문을 열었어요. 트립닷컴 표기로 옌타이산 관광지에서 약 230m 거리예요. 모든 국가/지역 투숙객 이용 가능으로 적혀 있어요.",
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-130792522/no-53-chaoyang-street-hotel/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/130792522.html"
+      ]
+    },
+    {
+      "zh": "烟台滨海丽呈酒店",
+      "zh_ctrip": "烟台滨海丽呈酒店(烟台山景区第一海水浴场店)",
+      "ko_trip": "옌타이 빈하이 리젠 호텔",
+      "en": "Yantai Binhai Rezen hotel",
+      "addr": "芝罘区市府街45号",
+      "rating": 9.6,
+      "ratingSrc": "트립닷컴 9.6/10 (후기 3,292건) · 씨트립 4.8/5",
+      "price": "평균 최저가 KRW 63,524 (kr.trip.com 참고가, 2026-12-23~29 기준) / 목록 페이지 1박 KRW 34,620",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-669067/yantai-binhai-rezen-hotel/",
+      "note_ko": "2024년에 고쳤어요. 주차 시설이 없다고 적혀 있어요. 모든 국가/지역 투숙객 이용 가능으로 적혀 있어요.",
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-669067/yantai-binhai-rezen-hotel/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/669067.html"
+      ]
+    },
+    {
+      "zh": "烟台百纳瑞汀酒店",
+      "zh_ctrip": "烟台百纳瑞汀酒店(烟台站第一海水浴场店)",
+      "ko_trip": "브라이 래디언스 호텔 얀타이",
+      "en": "Brigh Radiance Hotel",
+      "addr": "芝罘区大马路3-1-2号",
+      "rating": 9.6,
+      "ratingSrc": "트립닷컴 9.6/10 (후기 7,764건) · 씨트립 4.8/5",
+      "price": "평균 최저가 KRW 138,234 (kr.trip.com 참고가, 2026-12-23~29 기준) / us.trip.com 표시 최저 USD 44",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-482840/brigh-radiance-hotel/",
+      "note_ko": "2012년에 지어 2018년에 고쳤어요. 트립닷컴 표기로 제1해수욕장에서 약 260m 거리이고 실내 수영장이 있어요. 모든 국가/지역 투숙객 이용 가능으로 적혀 있어요.",
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-482840/brigh-radiance-hotel/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/482840.html"
+      ]
+    },
+    {
+      "zh": "烟台金沙滩英迪格酒店",
+      "ko_trip": "호텔 인디고 얀타이 골든 코스트",
+      "en": "Hotel Indigo Yantai Golden Coast",
+      "addr": "福山区海滨路26号",
+      "rating": 9.6,
+      "ratingSrc": "트립닷컴 9.6/10 (후기 5,347건) · 씨트립 4.8/5",
+      "price": "목록 페이지 1박 KRW 78,193 / 상세 페이지 소개 문구 KRW 78,490부터 / 상세 페이지 평균 최저가 KRW 436,077 (세 값이 서로 달라요)",
+      "tripUrl": "https://kr.trip.com/hotels/yantai-hotel-detail-120876043/hotel-indigo-yantai-golden-coast/",
+      "note_ko": "2024년에 문을 열었어요. 옌타이역에서 13.06km로 적혀 있어요. 모든 국가/지역 투숙객 이용 가능으로 적혀 있어요.",
+      "src": [
+        "https://kr.trip.com/hotels/yantai-hotel-detail-120876043/hotel-indigo-yantai-golden-coast/",
+        "https://m.ctrip.com/html5/hotel/hoteldetail/120876043.html",
+        "https://kr.trip.com/hotels/yantai-hotels-list-533/"
+      ]
+    },
+    {
+      "zh": "烟台金沙滩逸衡酒店",
+      "ko_trip": null,
+      "en": "EVEN Hotel Yantai Golden Coast (IHG 공식 사이트 표기)",
+      "addr": "经济技术开发区海河路1号 (IHG 공식 사이트)",
+      "rating": null,
+      "ratingSrc": null,
+      "price": null,
+      "tripUrl": null,
+      "note_ko": "트립닷컴·씨트립 상세 페이지를 찾지 못해서 평점과 가격을 확인하지 못했어요. IHG 공식 사이트에는 237실, 진사탄 해변공원에서 약 0.9km로 적혀 있어요.",
+      "src": [
+        "https://www.ihg.com/evenhotels/hotels/cn/zh/yantai/yntev/hoteldetail/directions",
+        "https://www.ihg.com/evenhotels/hotels/us/en/yantai/yntev/hoteldetail/local-area-guide"
+      ]
+    }
+  ],
+  "islands": [
+    {
+      "zh": "养马岛",
+      "ko": "양마다오 (양마도)",
+      "how": "무핑구에 있고 다리로 이어져 있어서 배를 타지 않아요. 여행 글들은 옌타이 시내에서 택시로 약 40분, 요금 약 60위안이라고 적었어요. 버스는 617번을 타라는 글이 여럿인데 내리는 정류장이 글마다 달라요. 고속철 무핑역에서는 약 6km, 택시로 10분쯤이라는 글이 있어요. 펑라이에서 가는 방법을 적은 자료는 찾지 못했어요. 섬 안에서는 순환 셔틀(25위안, 8:30~17:30)이나 전동차 대여(하루 50~80위안)를 쓴다고 적혀 있어요.",
+      "winter": "1월을 따로 다룬 자료는 찾지 못했어요. 여행 글들은 가장 좋은 때를 5~10월로 적었고, 겨울에는 바닷바람이 세고 추워서 물놀이는 할 수 없다고 했어요. 2026년 성수기부터 뒤쪽 해안(后海)에 전동차와 자가용이 못 들어간다는 글이 있는데, 1월에도 그런지는 확인하지 못했어요. 셔틀과 전동차 대여점이 1월에 운영하는지도 확인하지 못했어요.",
+      "see": "톈마광장(天马广场, 섬 입구), 장다오(獐岛, 절벽과 흰 등대, 일출 자리), 뒤쪽 해안 암초 해변, 진황 경마장(秦皇赛马场)",
+      "time": "한 이용자 후기는 3~4시간이면 충분하고 사진을 찍으면 반나절이라고 적었어요. 시내에서 오가는 시간까지 더하면 반나절에서 하루예요.",
+      "tickets": "씨트립에는 무료로 나와요. 취날 글도 톈마광장과 장다오가 무료라고 적었어요. 취날 페이지 머리에 '门票今日最低价 ¥69 起'가 보이는데 무엇의 값인지는 확인하지 못했어요. 트립닷컴에서 파는 표는 찾지 못했어요.",
+      "verdict_src": "여행 글은 '大晴天'에 가라고 권했어요. 겨울 방문이 좋은지 직접 말한 자료는 찾지 못했어요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://travelnews.qunar.com/qa_strategy/yantai-yangmadao-travel-guide-5",
+        "https://touch.travel.qunar.com/poi/711599",
+        "https://www.sohu.com/a/903132388_121963540",
+        "https://www.sina.cn/gc/article/nimxvun5786329.html",
+        "https://m.ctrip.com/webapp/you/sight/yantai170/107390.html"
+      ]
+    },
+    {
+      "zh": "长岛 (南长山岛·北长山岛, 九丈崖, 月牙湾)",
+      "ko": "창다오 (난창산다오·베이창산다오, 주장야, 웨야완)",
+      "how": "펑라이의 펑창 여객항(蓬长客港)에서 배를 타요. 창다오 공식 계정의 2024년 4월 글은 6:30~17:30에 약 30분 간격으로 배가 뜨고, 약 45분 걸리며, 요금은 1인 45위안이라고 적었어요. 2026년 7월 블로그 글은 일반 배 45위안·약 45분, 쾌속선 60~80위안·약 30분이라고 적었어요. 표는 위챗 공식 계정 '长岛船票'에서 실명으로 사고, 2024년 글은 신분증·호구부·여권 등을 유효 증명으로 들었어요. 펑라이 시내에서는 5번 버스를 타고 해양극지세계 정류장에서 내리거나 택시를 타요. 즈푸 옛 시가지에서는 먼저 펑라이까지 가야 하는데, 그 구간의 시간과 요금은 이번에 찾은 자료에 없어요. 공항에서 항구까지는 택시로 약 40분이라는 블로그 글이 있어요. 외지 차량은 섬에 들어갈 수 없어요. 섬 안에서는 관광버스 일일권 20위안, 부두에서 주장야까지 택시 약 20위안이라는 글이 있어요.",
+      "winter": "2026년 7월 블로그 글은 바람이 7급 이상이거나 안개가 끼면 배가 멈춘다고 적었어요. 공식 계정 글도 날씨에 따라 배 시간이 바뀔 수 있고 항구의 임시 공고를 따른다고 했어요. 한 여행기는 겨울(11월 5일부터) 막배가 17:00이라고 적었어요. 1월의 실제 시간표와 결항 공고는 찾지 못했어요. 씨트립 배표 페이지는 2026-12-23 배편이 모두 매진이라고 표시했는데 이유는 적혀 있지 않았어요. 점박이물범은 자료가 서로 달라요. 한 글은 11월에 와서 봄까지 약 5개월 머문다고 했고, 다른 글은 다음 해 3월에 도착해 4~6월에 보기 좋다고 했어요. 웨야완의 물범원(海豹苑)은 기르는 물범을 보여 주는 곳인데 겨울 운영 여부는 확인하지 못했어요. 한 글은 바다가 얼지 않는다고 적었어요.",
+      "see": "주장야(九丈崖, 해식 절벽과 절벽 산책로), 웨야완(月牙湾, 둥근 돌 해변과 물범원), 펑산(烽山)과 린하이(林海), 황해·발해 경계선",
+      "time": "2026년 7월 블로그 글은 1박 2일을 권했어요. 배가 편도 약 45분이라 펑라이에서 당일로 다녀오면 하루를 다 써요.",
+      "tickets": "2026년 7월 블로그 글은 전 구간 통합권 135위안(3일 유효), 남쪽 또는 북쪽 노선 단일권 80위안이라고 적었어요. 다른 글들은 주장야+웨야완 80위안, 전 구간 150~180위안으로 값이 달라요. 씨트립 주장야 페이지는 '具体价格需咨询景区官方'이라고만 적고 값을 표시하지 않았어요. 트립닷컴에 Changdao 항목이 있다는 검색 결과는 있었지만 판매 페이지를 직접 확인하지 못했어요.",
+      "verdict_src": "2026년 7월 블로그 글은 11월~4월을 조용하고 바람이 센 때로 적고 '不适合亲子'라고 했어요. 다른 글은 여행철을 4~10월로 적고 겨울도 갈 수는 있다고 했어요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://news.qq.com/rain/a/20240415A089B700",
+        "https://www.15386.cn/post/176438.html",
+        "https://m.ctrip.com/html5/ship/penglai-changdao",
+        "https://m.ctrip.com/webapp/you/sight/yantai170/17622.html",
+        "https://www.cdzhly.com/scenicArea?id=2",
+        "https://cdzhly.com/landscapes",
+        "https://you.ctrip.com/travels/170/3966601.html",
+        "https://www.meet99.com/jingdian-yywgy-66557.html",
+        "https://www.yingxiahome.com/lvyougonglue/1548.html"
+      ]
+    },
+    {
+      "zh": "崆峒岛 (崆峒胜境)",
+      "ko": "쿵퉁다오 (쿵퉁성징)",
+      "how": "배로만 들어가요. 2026년 7월 30일 기사는 '崆峒胜境'이 2026년 7월 28일에 문을 열었고, 즈푸완광장 YT 주부두(芝罘湾广场YT主码头)에서 배가 떠나며 약 20~30분 걸린다고 적었어요. 예약제이고 예약하지 않으면 배를 탈 수 없다고 했어요. 예전 자료에 나오는 '旅游大世界北门' 부두(大马路128号)는 옛 정보예요. 펑라이에서 바로 가는 배는 자료에 없어요.",
+      "winter": "1월에 배가 다니는지 확인하지 못했어요. 2026년 7월 기사의 운영 시간(14:30~20:30)과 요금은 시범 운영 기간의 값이에요. 예전 자료에는 4월 1일에 운항을 시작하고 20명이 차야 출발한다는 내용이 있어서 겨울에는 쉬었던 것으로 보여요. 추울 때는 맞지 않는다는 이용자 후기가 있어요.",
+      "see": "기사에 당일 코스와 섬 안 호텔(崆峒仙居酒店)에 묵는 1박 코스가 나와요. 섬 안의 볼거리를 하나씩 적은 자료는 찾지 못했어요.",
+      "time": "배가 편도 20~30분이에요. 섬에 머무는 시간을 적은 자료는 찾지 못했어요.",
+      "tickets": "시범 운영 기간 성인 199위안(왕복 배와 첫 입장 포함), 얼리버드 179위안이라고 기사에 적혀 있어요. 씨트립에는 '崆峒胜境 门票¥189起'로 나와요. 트립닷컴 한국어 사이트에는 섬 안 호텔(쿵퉁 셴쥐 호텔, 1박 KRW 157,780)이 보였지만 표 판매는 확인하지 못했어요.",
+      "verdict_src": "이용자 후기에 '不适合冷的时候去'라는 말이 있어요. 겨울 운영을 다룬 자료는 찾지 못했어요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://c.m.163.com/news/a/L330L0US0519FRSC.html",
+        "https://you.ctrip.com/sight/yantai170/10485.html",
+        "https://www.dahepiao.com/lvyounews1/20220801288060.html",
+        "https://m.ctrip.com/webapp/you/sight/yantai170/107390.html",
+        "https://kr.trip.com/hotels/yantai-hotels-list-533/"
+      ]
+    },
+    {
+      "zh": "芝罘岛",
+      "ko": "즈푸다오 (즈푸도)",
+      "how": "모래톱으로 뭍과 이어진 육계도라서 배를 타지 않아요. 여행 글들은 옌타이역 근처에서 11번 버스를 타고 둥커우(东口)에서 내리면 약 30분이라고 적었어요. 택시로 약 30분, 약 40위안이라는 글도 있는데 오래된 정보예요. 펑라이에서 가는 방법을 적은 자료는 찾지 못했어요.",
+      "winter": "겨울을 따로 다룬 믿을 만한 자료는 찾지 못했어요. 한 글은 가장 좋은 때를 4~10월로 적었고 다른 글은 겨울을 비수기라고 했어요. 둥커우·시커우 마을의 식당이 1월에 문을 여는지는 확인하지 못했어요.",
+      "see": "라오예산(老爷山, 섬의 주봉, 해발 298m), 둥커우촌(东口村, 일출), 시커우촌(西口村, 해넘이)",
+      "time": "머무는 시간을 적은 자료는 찾지 못했어요. 시내에서 편도 약 30분이에요.",
+      "tickets": "씨트립에 '全年全天开放'으로 나오고 입장료는 표시되어 있지 않아요. 트립닷컴에서 파는 표는 찾지 못했어요.",
+      "verdict_src": "겨울 방문이 좋은지 직접 말한 자료는 찾지 못했어요.",
+      "lnglat": null,
+      "coordsys": null,
+      "src": [
+        "https://you.ctrip.com/sight/yantai170/10589.html",
+        "https://touch.travel.qunar.com/poi/5740588",
+        "https://baike.baidu.com/item/%E8%8A%9D%E7%BD%98%E5%B2%9B/2225239",
+        "https://www.163.com/dy/article/DNCU0AAH0526VBJ8.html"
+      ]
+    }
+  ],
+  "tickets": [
+    {
+      "zh": "蓬莱阁",
+      "price": "성인 100위안, 우대권(어린이·초중고생) 50위안. 케이블카 편도 40위안, 왕복 60위안. 입장+케이블카 편도 138위안, 입장+왕복 158위안 (2025년 4월 다허퍄오우 글, 씨트립·취날 표시도 성인 100위안)",
+      "hours_winter": "씨트립과 트립닷컴에 2026-12-22 기준 '내일 08:00~17:00, 16:00 입장 마감'으로 나왔어요. 2025년 글들은 연중 08:00~17:00이라고 적었어요.",
+      "passport": "확인하지 못했어요. 옌타이 번디바오 글의 검색 요약에는 온라인 구매 화면에서 홍콩·마카오·대만과 외국인은 증명서 종류를 바꿔 입력한다고 나오지만, 글 본문을 직접 읽지 못했어요. 여권으로 입장하는 방법을 적은 자료도 찾지 못했어요.",
+      "tripUrl": "https://kr.trip.com/travel-guide/attraction/yantai/penglai-pavilion-78030",
+      "note_ko": "tripUrl은 트립닷컴 관광지 안내 페이지예요. 읽은 내용에는 가격과 표 상품이 나오지 않았어요. 영문 트립닷컴 페이지 제목은 'Tickets'이고 검색 결과에는 당일 가격 USD 14.91이 보였지만 판매 여부를 직접 확인하지 못했어요. 공지 제목에 팔선과해 케이블카 점검이 있었는데 내용은 읽지 못했어요. 주소가 자료에 따라 北关路1号와 迎宾路7号로 달라요.",
+      "src": [
+        "https://kr.trip.com/travel-guide/attraction/yantai/penglai-pavilion-78030",
+        "https://m.ctrip.com/webapp/you/sight/yantai170/9838.html",
+        "https://www.dahepiao.com/lvyounews1/20250407508534.html",
+        "https://www.dahepiao.com/lvyounews1/20250407508533.html",
+        "https://touch.piao.qunar.com/touch/detail.htm?id=3827",
+        "https://m.yt.bendibao.com/tour/71551.shtm"
+      ]
+    },
+    {
+      "zh": "三仙山风景区",
+      "price": "정가 성인 120위안으로 나오는 곳이 많아요. 취날은 성인 89위안부터, 학생 45위안이에요. 팔선과해와 묶은 표는 정가 200위안, 판매가 130~145위안으로 나와요.",
+      "hours_winter": "자료가 서로 달라요. 한 페이지는 7:30~15:30과 겨울 8:00~17:00을 함께 적었고, 바이두 백과는 연중 07:30~16:30이라고 적었어요.",
+      "passport": "확인하지 못했어요.",
+      "tripUrl": null,
+      "note_ko": "주소는 蓬莱区蓬莱阁街道仙境路8号예요. 트립닷컴 판매 페이지는 찾지 못했어요. 취날과 씨트립에서는 예약할 수 있어요.",
+      "src": [
+        "https://touch.piao.qunar.com/touch/detail.htm?id=788716914",
+        "https://m.cncn.com/piao/21261",
+        "https://baike.baidu.com/item/%E4%B8%89%E4%BB%99%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA/3370562"
+      ]
+    },
+    {
+      "zh": "八仙过海景区",
+      "price": "취날 성인 70위안부터(표준가 70·80위안), 우대·학생 38~40위안. 씨트립에도 '门票¥70起'로 나와요.",
+      "hours_winter": null,
+      "passport": "확인하지 못했어요. 노인 우대는 중국 국적만 해당한다고 적혀 있어요.",
+      "tripUrl": null,
+      "note_ko": "주소는 蓬莱区蓬莱阁街道仙境路9号예요. 개방 시간은 읽은 페이지에 나오지 않았어요. 트립닷컴에 Eight Immortals Crossing the Sea 항목이 있다는 검색 결과는 있었지만 판매 페이지 주소를 확인하지 못했어요.",
+      "src": [
+        "https://touch.piao.qunar.com/touch/detail.htm?id=9059",
+        "https://m.ctrip.com/webapp/you/sight/yantai170/17622.html"
+      ]
+    },
+    {
+      "zh": "张裕酒文化博物馆",
+      "price": "여러 사이트에 성인 약 80위안으로 나와요(VIP권 158위안). 취날에는 성인 60위안부터로 나오고, 50위안·60위안이라고 적은 옛 글도 있어요.",
+      "hours_winter": "씨트립과 트립닷컴에 연중 08:00~17:00, 16:30 입장 마감으로 나와요. 겨울에 따로 바뀐다는 공고는 찾지 못했어요.",
+      "passport": "확인하지 못했어요. 어린이·노인 우대는 중국 국적만 해당한다고 적혀 있어요.",
+      "tripUrl": "https://kr.trip.com/travel-guide/attraction/yantai/changyu-wine-culture-museum-10558678/",
+      "note_ko": "tripUrl은 트립닷컴 관광지 안내 페이지예요. 읽은 내용에는 가격과 예약 버튼이 나오지 않았어요. 영문 페이지 검색 결과에는 시작 가격 AUD 19.52가 보였지만 직접 확인하지 못했어요. 주소는 芝罘区大马路56号, 표 문의 전화는 0535-6632892예요.",
+      "src": [
+        "https://kr.trip.com/travel-guide/attraction/yantai/changyu-wine-culture-museum-10558678/",
+        "https://you.ctrip.com/sight/yantai170/9873.html",
+        "https://touch.piao.qunar.com/touch/detail.htm?id=4845",
+        "https://www.meet99.com/jingdian-zhangyujiuwenhua.html"
+      ]
+    },
+    {
+      "zh": "烟台山景区 (烟台山灯塔)",
+      "price": "관광지 입장은 무료라고 이용자 후기와 여행 글이 적었어요. 등대는 따로 10위안(전망 엘리베이터)이라는 후기가 있고, 현금만 받는다는 후기도 하나 있어요.",
+      "hours_winter": "자료가 서로 달라요. 씨트립은 관광지 연중 08:00~21:00, 등대 연중 08:00~18:00으로 적었어요. 마펑워 검색 결과에는 등대가 12월 1일~2월 28일에 08:00~17:00이라고 나와요.",
+      "passport": "확인하지 못했어요.",
+      "tripUrl": null,
+      "note_ko": "주소는 芝罘区历新路7号예요. 등대는 관광지 안 빙신기념관 북쪽에 있어요. 전화는 0535-6632897, 0535-6632846이에요. 트립닷컴 판매 페이지는 찾지 못했어요.",
+      "src": [
+        "https://you.ctrip.com/sight/yantai170/9871.html",
+        "https://you.ctrip.com/sight/yantai170/1702821.html",
+        "http://www.mafengwo.cn/poi/33607068.html"
+      ]
+    },
+    {
+      "zh": "蓬莱欧乐堡海洋极地世界",
+      "price": "씨트립과 취날에 성인 149위안부터로 나와요. 취날은 우대권 119위안부터, 학생권 139위안부터예요.",
+      "hours_winter": "씨트립에 2026-12-22 기준 '내일 09:00~16:30, 16:30 입장 마감'으로 나왔어요.",
+      "passport": "확인하지 못했어요.",
+      "tripUrl": null,
+      "note_ko": "주소는 蓬莱区海港路88号예요. 옆의 欧乐堡梦幻世界가 겨울에 여는지는 자료를 찾지 못했어요. 트립닷컴 판매 페이지는 찾지 못했어요.",
+      "src": [
+        "https://m.ctrip.com/webapp/you/sight/yantai170/107390.html",
+        "https://touch.piao.qunar.com/touch/detail.htm?id=9879"
+      ]
+    },
+    {
+      "zh": "养马岛",
+      "price": "씨트립에 무료로 나와요. 섬 안 순환 셔틀은 25위안이라는 글이 있어요.",
+      "hours_winter": "취날에 '全天开放'으로 나와요. 셔틀은 8:30~17:30이라는 글이 있는데 1월에도 그런지는 확인하지 못했어요.",
+      "passport": "입장권이 없어서 해당하지 않아요.",
+      "tripUrl": null,
+      "note_ko": "취날 페이지 머리에 '¥69 起'가 보이지만 무엇의 값인지 확인하지 못했어요.",
+      "src": [
+        "https://m.ctrip.com/webapp/you/sight/yantai170/107390.html",
+        "https://touch.travel.qunar.com/poi/711599",
+        "https://travelnews.qunar.com/qa_strategy/yantai-yangmadao-travel-guide-5"
+      ]
+    },
+    {
+      "zh": "长岛 (九丈崖·月牙湾 등 景区 联票, 蓬莱-长岛 船票)",
+      "price": "배: 1인 편도 45위안(쾌속선 60~80위안). 관광지: 전 구간 통합권 135위안(3일 유효), 남쪽 또는 북쪽 노선 80위안 (2026년 7월 블로그 글). 다른 글에는 전 구간 150~180위안으로도 나와요. 물범원 먹이 20위안.",
+      "hours_winter": "씨트립 주장야 페이지에 2026-12-22 기준 '내일 07:30~18:10'으로 나왔어요. 블로그 글은 성수기 7:00~18:00만 적었어요. 겨울 시간을 따로 적은 공식 자료는 찾지 못했어요.",
+      "passport": "배표는 2024년 공식 계정 글이 신분증·호구부·여권 등으로 실명 구매한다고 적었어요. 위챗 '长岛船票'에서 여권 번호로 살 수 있는지는 확인하지 못했어요. 관광지 표는 확인하지 못했어요.",
+      "tripUrl": null,
+      "note_ko": "씨트립에 펑라이-창다오 배표 검색 페이지(https://m.ctrip.com/html5/ship/penglai-changdao)가 있어요. 2026-12-23 배편은 모두 매진으로 표시됐어요. 트립닷컴 판매 페이지는 확인하지 못했어요.",
+      "src": [
+        "https://www.15386.cn/post/176438.html",
+        "https://news.qq.com/rain/a/20240415A089B700",
+        "https://m.ctrip.com/webapp/you/sight/yantai170/17622.html",
+        "https://m.ctrip.com/html5/ship/penglai-changdao"
+      ]
+    },
+    {
+      "zh": "崆峒胜境 (崆峒岛)",
+      "price": "성인 199위안(왕복 배와 첫 입장 포함, 2026년 7월 시범 운영 기간). 씨트립에는 189위안부터로 나와요.",
+      "hours_winter": null,
+      "passport": "확인하지 못했어요.",
+      "tripUrl": null,
+      "note_ko": "예약제예요. 겨울에 배가 다니는지 확인하지 못했어요.",
+      "src": [
+        "https://c.m.163.com/news/a/L330L0US0519FRSC.html",
+        "https://m.ctrip.com/webapp/you/sight/yantai170/107390.html"
+      ]
+    }
+  ],
+  "unclear_ko": [
+    "좌표는 어느 자료에도 없어서 모든 lnglat이 null이에요. 주소로 따로 찾아야 해요.",
+    "호텔 가격은 2027년 1월 중순 날짜로 검색한 값이 아니에요. kr.trip.com의 '평균 최저가'(2026-12-23~29 기준 참고가)와 목록 페이지의 '1박 최저가'가 호텔에 따라 2~5배 차이 나요. 날짜를 넣고 다시 확인해야 해요.",
+    "외국인 투숙은 kr.trip.com 상세 페이지 문구만 근거로 했어요. 호텔에 직접 물어본 것이 아니에요.",
+    "烟台金沙滩逸衡酒店은 트립닷컴·씨트립 페이지를 찾지 못해서 평점과 가격이 비어 있어요.",
+    "烟台鑫广万豪酒店(옌타이 메리어트)은 라이산이 아니라 개발구(福山区 黄河路365号)에 있어서 라이산 후보에서 뺐어요. 트립닷컴 9.5/10, 후기 8,952건이에요.",
+    "호텔 구역 분류는 주소와 호텔 이름을 보고 제가 나눈 것이에요. 烟台同派酒店(烟台站朝阳街店, 西大街136号, 트립닷컴 9.5/10, 후기 3,496건, 후기에 한국어 하는 직원 언급)은 16곳 한도 때문에 뺐어요.",
+    "펑라이-창다오 배의 1월 시간표, 결항 기준, 막배 시간은 공식 자료로 확인하지 못했어요. 바람 7급 이상에서 멈춘다는 말은 블로그 글에서 나왔어요.",
+    "창다오 점박이물범이 1월에 보이는지는 자료가 서로 달라요. 물범원의 겨울 운영도 확인하지 못했어요.",
+    "쿵퉁다오(崆峒胜境)는 2026년 7월에 다시 문을 열었지만 겨울 운항 여부를 확인하지 못했어요.",
+    "펑라이 앞바다에서 창다오 말고 관광객이 가는 다른 섬은 자료에서 찾지 못했어요. 트립닷컴 호텔 페이지의 주변 명소에 '물개섬'이 약 460m 거리로 나오는데 무엇인지 확인하지 못했어요.",
+    "여권으로 표를 사고 입장하는 방법은 어느 관광지도 확인하지 못했어요. 창다오 배표만 2024년 공식 계정 글에 여권이 유효 증명으로 나와요.",
+    "트립닷컴의 표 판매 상품 주소는 하나도 확인하지 못했어요. 펑라이거와 장위 박물관은 관광지 안내 페이지 주소만 적었어요.",
+    "옌타이 번디바오, 마펑워, 일부 신랑 글은 본문이 열리지 않아서 검색 요약만 썼어요.",
+    "양마다오로 가는 617번 버스의 내리는 정류장이 글마다 달라요. 즈푸 옛 시가지에서 펑라이까지의 이동 시간과 요금은 이번 조사 범위에서 찾지 않았어요."
+  ]
+}

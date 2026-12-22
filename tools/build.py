@@ -292,6 +292,50 @@ for p in out:
     for k in [k for k, v in p.items() if v in ('', None, [], False)]:
         del p[k]
 
+# 숙소·입장권·섬 조사
+HI = load('hotels_islands.json', {})
+HLL = {'张裕解百纳1892酒店(烟台山景区朝阳步行街店)': ([121.4005, 37.5467], 'gcj02'), '烟台金海湾酒店': ([121.39805, 37.54638], 'wgs84'), '烟台滨海广场城际酒店': ([121.4035, 37.5395], 'gcj02'),
+       '烟台世茂希尔顿酒店': ([121.4062, 37.5398], 'gcj02'), '烟台滨海广场所城里大街亚朵见野酒店': ([121.4010, 37.5352], 'gcj02'), '烟台朵悦酒店(烟台站滨海广场店)': ([121.4025, 37.5350], 'gcj02'),
+       '烟台芝罘福朋喜来登酒店': ([121.3835, 37.5400], 'gcj02'), '烟台站万达广场漫亭酒店': ([121.3915, 37.5348], 'gcj02'), '烟台站南大街亚朵酒店': ([121.3870, 37.5343], 'gcj02'),
+       '烟台莱山渔人码头海景亚朵见野酒店': ([121.44789, 37.51799], 'wgs84'), '烟台黄海宾馆(第二海水浴场渔人码头店)': ([121.4500, 37.5230], 'gcj02'), '烟台金沙滩喜来登度假酒店': ([121.2300, 37.5790], 'gcj02'),
+       '烟台金海岸希尔顿酒店': ([121.17985, 37.58182], 'wgs84'), '蓬莱饭店(蓬莱阁景区蓬长客港店)': ([120.7710, 37.8220], 'gcj02'), '蓬莱万享嘉轩酒店(蓬莱阁第一海水浴场店)': ([120.7650, 37.8220], 'gcj02'),
+       '烟台机场国际酒店': ([120.9900, 37.6550], 'gcj02')}
+def hrate(h):
+    m = re.search(r'후기 ([\d,]+)건', h.get('ratingSrc') or '')
+    return str(h['rating']), '트립닷컴 10점 만점' + (' (후기 %s건)' % m.group(1) if m else '')
+def hprice(h):
+    m = re.search(r'KRW ([\d,]+)', h.get('price') or '')
+    return ('트립닷컴 참고가 1박 약 %s원 (2026년 12월 말 기준이고 1월 값은 달라요)' % m.group(1)) if m else ''
+byn = {norm(p['zh']): p for p in out}
+for h in HI.get('existing', []):
+    o = byn.get(norm(h['zh']))
+    if o and h.get('rating'):
+        o['rating'], o['ratingSrc'] = hrate(h)
+        o['turl'] = h.get('tripUrl') or ''
+        o['note'] = ' '.join(x for x in (o.get('note'), hprice(h)) if x)
+for h in HI.get('hotels', []):
+    ll, cs = HLL[h['zh']]
+    ll = to_gcj(ll, cs)
+    r, rs = hrate(h)
+    out.append({'id': 'ht' + hashlib.md5(norm(h['zh']).encode('utf-8')).hexdigest()[:7], 'ko': h['ko'], 'zh': h['zh'], 'area': area_by_ll(ll), 'cat': 'hotel', 'desc': h['why'],
+                'note': ' '.join(x for x in ((h.get('caution') or ''), hprice(h)) if x), 'addr': h['addr'], 'rating': r, 'ratingSrc': rs, 'turl': h.get('tripUrl') or '', 'll': ll, 'approx': cs == 'gcj02'})
+ll = to_gcj([121.3937, 37.6037], 'wgs84')
+out.append({'id': 'is_zhifudao', 'ko': '즈푸다오 (즈푸도)', 'zh': '芝罘岛', 'area': 'zhifu_mall', 'cat': 'sight', 'desc': '모래톱으로 뭍과 이어진 섬이에요. 라오예산(298m), 둥커우촌(일출), 시커우촌(해넘이)이 있어요.', 'll': ll, 'approx': True})
+byn = {norm(p['zh']): p for p in out}
+TKZ = {'蓬莱阁': ['蓬莱阁'], '三仙山风景区': ['三仙山风景区'], '八仙过海景区': ['八仙过海'], '张裕酒文化博物馆': ['张裕酒文化博物馆'], '烟台山景区 (烟台山灯塔)': ['烟台山'],
+       '蓬莱欧乐堡海洋极地世界': ['蓬莱欧乐堡海洋极地世界'], '养马岛': ['养马岛'], '长岛 (九丈崖·月牙湾 등 景区 联票, 蓬莱-长岛 船票)': ['九丈崖', '蓬长客港'], '崆峒胜境 (崆峒岛)': ['崆峒胜境']}
+for t in HI.get('tickets', []):
+    for z in TKZ.get(t['zh'], []):
+        o = byn.get(norm(z))
+        if o:
+            o['tk'] = [['값', t.get('price') or ''], ['겨울 시간', t.get('hours_winter') or '확인하지 못했어요.'], ['여권으로 사기', t.get('passport') or '']]
+ISZ = {'养马岛': ['养马岛'], '长岛 (南长山岛·北长山岛, 九丈崖, 月牙湾)': ['九丈崖', '蓬长客港', '长岛南北长山旅游景区'], '崆峒岛 (崆峒胜境)': ['崆峒胜境'], '芝罘岛': ['芝罘岛']}
+for t in HI.get('islands', []):
+    for z in ISZ.get(t['zh'], []):
+        o = byn.get(norm(z))
+        if o:
+            o['isl'] = [['가는 법', t['how']], ['1월', t['winter']], ['걸리는 시간', t['time']], ['표', t['tickets']]]
+
 # 샤오훙수 조사: 이미 있는 곳에는 평을 붙이고, 두 편 이상에서 추천된 새 곳은 넣는다
 XSAME = {'烟台山景区': '烟台山', '烟台海昌渔人码头': '海昌渔人码头风景区', '八仙过海景区': '八仙过海', '建兴饭店蓬莱小面': '建兴面馆 (东关路店)', '灼壳Fjake': '灼壳',
          'Burno Coffee Pro 部落鸟咖啡(大悦城店)': '部落鸟咖啡 Burno Coffee Pro (大悦城店)', '虹口1920(苹果小镇)': '虹口1920', '金沙滩海滨公园(孤独的鲸)': '金沙滩海滨公园', '广仁路': '广仁路开埠文化旅游区',
