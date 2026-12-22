@@ -1,0 +1,3143 @@
+{
+ "places": [
+  {
+   "ko": "싼허위안 수이자오 얼마루점 (삼치 물만두집)",
+   "zh": "三合园水饺(二马路店)",
+   "addr": "二马路187号-15",
+   "area": "zhifu_old",
+   "cat": "food",
+   "desc": "삼치 물만두(鲅鱼水饺)로 알려진 만두집이에요. 삼선 물만두와 성게 물만두도 있고, 셰청 기준 1인 71위안 정도예요.",
+   "rating": 4.8,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/restaurantlist/yantai170.html",
+    "https://news.qq.com/rain/a/20260408A02P3U00",
+    "https://www.csair.com/h5/cn/tourism_strategy/guonei_lvyougonglve/Yantai2/1c7dnfirbdrcu.shtml"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.418574,
+    37.533424
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "룽샹 하이셴 둥쥐거 차오양제점 (해산물·루차이 식당)",
+   "zh": "荣祥海鲜·鲁菜·音乐餐厅·东聚阁(朝阳街店)",
+   "addr": "朝阳街A37-1号",
+   "area": "zhifu_old",
+   "cat": "food",
+   "desc": "차오양제 안에 있는 해산물·산둥요리 식당이에요. 셰청 기준 1인 111위안 정도이고, 평점은 리뷰 3건 기준이에요.",
+   "rating": 5,
+   "ratingSrc": "携程 (3 reviews)",
+   "src": [
+    "https://you.ctrip.com/restaurantlist/yantai170.html",
+    "https://www.sohu.com/a/668914244_121658511"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.401956,
+    37.544922
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "푸지 거다탕 옌타이산점 (해물 수제비탕·가정식)",
+   "zh": "福记疙瘩汤·海鲜家常菜(烟台山店)",
+   "addr": "海岸街25号",
+   "area": "zhifu_old",
+   "cat": "food",
+   "desc": "옌타이산 아래, 차오양제에서 50m 거리에 있는 해물 가정식집이에요. 거다탕(疙瘩汤)이 대표 메뉴이고 셰청 기준 1인 78위안 정도예요.",
+   "rating": 4,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/restaurantlist/yantai170.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.401128,
+    37.545818
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "바이나 관란 차오양제점 (개불 덮밥)",
+   "zh": "百纳·观澜(朝阳街店)",
+   "addr": "芝罘区朝阳街4-8号",
+   "area": "zhifu_old",
+   "cat": "food",
+   "desc": "옌타이시가 2025년 지역 대표 음식 안내에서 하이창라오판(海肠捞饭, 개불 덮밥) 집으로 꼽은 곳이에요. 과일나무 숯불 스테이크와 비둘기 구이도 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.yantai.gov.cn/art/2025/8/4/art_43277_3282216.html",
+    "https://www.sohu.com/a/668914244_121658511"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "관란 365 하이징 찬팅 (바이나루이팅 호텔 23층 바다 전망 식당)",
+   "zh": "观澜365海景餐厅",
+   "addr": "大马路3-1-2百纳瑞汀酒店23楼",
+   "area": "zhifu_old",
+   "cat": "food",
+   "desc": "빈하이광장 근처 바이나루이팅 호텔(烟台百纳瑞汀酒店) 23층에 있는 식당이에요. 산둥요리와 양식을 적은 양으로 내고, 셰청 기준 1인 126위안 정도예요.",
+   "rating": 5,
+   "ratingSrc": "携程 (10 reviews)",
+   "src": [
+    "https://you.ctrip.com/restaurantlist/yantai170.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.41415,
+    37.536956
+   ],
+   "coordsys": "gcj02?",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "둥성 관장바오 신좡제 본점 (육즙 만두집)",
+   "zh": "东升灌浆包(辛庄街总店)",
+   "addr": "向阳街道辛庄街100号",
+   "area": "zhifu_old",
+   "cat": "food",
+   "desc": "관장바오(灌浆包, 육즙이 든 찐만두)를 파는 집이에요. 영업시간은 08:00-13:30, 16:00-19:30이고 셰청 기준 1인 33위안 정도예요.",
+   "rating": 5,
+   "ratingSrc": "携程 (2 reviews)",
+   "src": [
+    "https://you.ctrip.com/restaurantlist/yantai170.html",
+    "https://news.qq.com/rain/a/20241103A02B6Q00",
+    "https://news.qq.com/rain/a/20260408A02P3U00"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.404874,
+    37.532062
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "왕자오 샤오위춘 얼마루점 (개불 덮밥)",
+   "zh": "旺角小渔村(二马路店)",
+   "addr": "",
+   "area": "zhifu_old",
+   "cat": "food",
+   "desc": "제1해수욕장 근처에 있는 해산물 식당이에요. 하이창라오판(개불 덮밥)과 해물 거다탕을 많이 주문하고, 미리 예약하지 않으면 줄을 서야 한다는 후기가 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://au.trip.com/toplist/tripbest/recommend/yantai/best-must-visit-restaurants/100900014736",
+    "https://theqoo.net/travel/3978928821"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "루펑지 셴자오 차오지 쒀청리점 (고추 닭볶음)",
+   "zh": "鲁凤記·鲜椒炒鸡·鲁菜小炒(所城里店)",
+   "addr": "芝罘区所城里中心大街西头",
+   "area": "zhifu_old",
+   "cat": "food",
+   "desc": "쒀청리 중심 거리 서쪽 끝에 있는 산둥 볶음요리집이에요. 셴자오 차오지(풋고추 닭볶음)가 대표 메뉴이고 영업시간은 11:00-21:00, 셰청 기준 1인 72위안 정도예요.",
+   "rating": 4.6,
+   "ratingSrc": "携程 (7 reviews)",
+   "src": [
+    "https://gs.ctrip.com/html5/you/foods/poiAround/170/5462446-11613335-food.html",
+    "https://news.qq.com/rain/a/20241103A02B6Q00"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "푸산 다몐 푸산 위안쯔 (푸산 수타면)",
+   "zh": "福山大面福山院子",
+   "addr": "芝罘区北门里街23号",
+   "area": "zhifu_old",
+   "cat": "food",
+   "desc": "옌타이시 2025년 안내에 푸산 라몐(福山拉面, 수타면) 집으로 올라 있는 곳이에요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.yantai.gov.cn/art/2025/8/4/art_43277_3282216.html"
+   ],
+   "conf": "1",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "쒀투 카페이 (쒀청리 북카페)",
+   "zh": "所图咖啡",
+   "addr": "芝罘区所城里12号",
+   "area": "zhifu_old",
+   "cat": "cafe",
+   "desc": "쒀청리의 옛 동네 도서관을 고쳐 만든 사합원 북카페예요. 한국 블로그의 2026년 8월 확인 기준으로 09:30-21:00에 열어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.binzhouw.com/detail/455265",
+    "https://travelershigh.co.kr/article/%ED%8A%B8%ED%95%98%EC%9D%98-%EC%97%AC%ED%96%89%EC%9D%BC%EA%B8%B0/8/428/"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.393366,
+    37.536377
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "osm"
+  },
+  {
+   "ko": "하이다오 르지 디이하이수이위창점 (카페·기념품)",
+   "zh": "海岛日记(第一海水浴场店)",
+   "addr": "芝罘区大马路111号虹口1920院内16号楼",
+   "area": "zhifu_old",
+   "cat": "cafe",
+   "desc": "훙커우1920 안, 제1해수욕장 옆에 있는 카페예요. 커피와 디저트 말고도 옌타이 기념품과 스탬프 엽서가 있고, 영업시간은 09:00-21:00이에요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://news.qq.com/rain/a/20241103A02B6Q00",
+    "https://www.sina.cn/news/detail/5063987188204192.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.412948,
+    37.538805
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "줘커 (베이커리 카페)",
+   "zh": "灼壳",
+   "addr": "虹口1920历史文化街区6A号楼一层",
+   "area": "zhifu_old",
+   "cat": "cafe",
+   "desc": "훙커우1920 안에 있는 빵집 겸 카페(Fjaka Bakery & Coffee)예요. 갓 구운 빵을 팔고, 옌타이시 문화관광국 2026년 12월 게시물 기준 영업시간은 10:00-21:00이에요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sina.cn/weibo/detail/5378930269752869.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.412948,
+    37.538805
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "반마 라이브하우스 치젠뎬 (라이브 공연 바)",
+   "zh": "斑马LIVE HOUSE·旗舰店",
+   "addr": "烟台市芝罘区北马路171号-Z1芝罘湾广场",
+   "area": "zhifu_old",
+   "cat": "bar",
+   "desc": "즈푸완 광장에 있는 라이브 공연 바예요. 밴드 공연을 보면서 술을 마실 수 있고, 한 이용 후기에는 양옆 일반 테이블은 최소 주문 금액이 없고 가운데 부스석은 300위안부터라고 적혀 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.maigoo.com/top/437202.html",
+    "https://m.map.360.cn/m/search/detail/pid=9bd7444bc380fb62"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.393252,
+    37.544324
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "이링우 단일 몰트 위스키 클럽 (위스키 바)",
+   "zh": "壹零伍·单一麦芽威士忌俱乐部(烟台店)",
+   "addr": "烟台市芝罘区朝阳街49号",
+   "area": "zhifu_old",
+   "cat": "bar",
+   "desc": "차오양제에 있는 싱글 몰트 위스키 바예요. 옌타이시 문화관광국의 2026년 5월 야간 안내 글에 차오양제의 술집으로 실려 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_bc76c53b606143c985396e5808ffecd9.html",
+    "https://www.thepaper.cn/newsDetail_forward_15517286"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "1892 AI 주쥐 (장위 와인 시음장)",
+   "zh": "1892AI酒局",
+   "addr": "",
+   "area": "zhifu_old",
+   "cat": "bar",
+   "desc": "쒀청리 옛 거리에 있는 장위(张裕) 와인 시음 공간이에요. 손목 밴드를 받아 4.5도 과실 와인부터 고급 와인까지 15가지를 직접 따라 마셔 볼 수 있고, 병 와인은 사서 가져갈 수 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://news.shm.com.cn/2026-11/18/content_5515443.htm",
+    "https://news.shm.com.cn/2026-10/09/content_5509593.htm",
+    "https://news.qq.com/rain/a/20260831A0BLLM00"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "옌타이산 징취 (옌타이산 공원)",
+   "zh": "烟台山景区",
+   "addr": "芝罘区历新路7号",
+   "area": "zhifu_old",
+   "cat": "sight",
+   "desc": "삼면이 바다인 언덕 공원으로, 등대와 옛 영사관 건물들이 있어요. 입장은 무료이고 셰청 기준 08:00-21:00에 열어요. 한국 블로그 기준 등대는 10위안이고 17:30에 닫아요.",
+   "rating": 4.7,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170/9871.html",
+    "https://travelershigh.co.kr/article/%ED%8A%B8%ED%95%98%EC%9D%98-%EC%97%AC%ED%96%89%EC%9D%BC%EA%B8%B0/8/428/"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.402553,
+    37.548613
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "장위 주문화박물관 (장위 와인 박물관)",
+   "zh": "张裕酒文化博物馆",
+   "addr": "芝罘区大马路56号",
+   "area": "zhifu_old",
+   "cat": "sight",
+   "desc": "1892년에 세운 장위 와인 공장 자리에 있는 박물관으로, 지하 저장고를 보고 와인을 시음해요. 셰청 기준 입장권은 60위안부터이고 08:00-17:00(입장 마감 16:30)에 열어요.",
+   "rating": 4.9,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170/9873.html",
+    "https://you.ctrip.com/sight/yantai170.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.405795,
+    37.541873
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "차오양제 (근대 건축 보행 거리)",
+   "zh": "朝阳街",
+   "addr": "芝罘区朝阳街",
+   "area": "zhifu_old",
+   "cat": "sight",
+   "desc": "1872년에 만들어진 길이 400m쯤의 보행 거리로, 근대 서양식 건물에 식당·카페·서점이 들어서 있어요. 무료이고 온종일 열려 있어요. 셰청에는 '朝阳步行街'으로 올라 있어요. 밤에는 건물에 비추는 조명 쇼가 열려요.",
+   "rating": 4.6,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/yantai170/112647083.html?ext-shelfPage=ctrip_shelf_seo",
+    "https://post.smzdm.com/p/a3x93mw5/",
+    "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_bc76c53b606143c985396e5808ffecd9.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.401503,
+    37.542525
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "쒀청리 (명나라 때 성터 옛 동네)",
+   "zh": "所城里",
+   "addr": "",
+   "area": "zhifu_old",
+   "cat": "sight",
+   "desc": "명나라 때 군사 성이 있던 옛 동네로, 골목에 식당·찻집·공예 가게가 모여 있어요. 입장은 무료예요.",
+   "rating": 4.7,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170/s0-p3.html",
+    "https://www.culturechina.cn/m/152911.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.399774,
+    37.536411
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "훙커우 1920 (바닷가 역사문화 거리)",
+   "zh": "虹口1920历史文化街区",
+   "addr": "芝罘区大马路111号",
+   "area": "zhifu_old",
+   "cat": "sight",
+   "desc": "제1해수욕장 옆, 옛 양옥 건물을 살린 거리예요. 카페·식당·문구 가게가 있고 규모가 작아서 잠깐 걷기에 알맞아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://news.qq.com/rain/a/20241103A02B6Q00",
+    "https://www.sina.cn/news/detail/5344897785924380.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.412948,
+    37.538805
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "옌타이 빈하이광장 (바닷가 광장)",
+   "zh": "烟台滨海广场",
+   "addr": "芝罘区大马路与虹口路交叉路口往西北约200米",
+   "area": "zhifu_old",
+   "cat": "sight",
+   "desc": "옌타이산과 제1해수욕장 사이에 있는 바닷가 광장이에요. 무료이고 온종일 열려 있어요. 음악 분수는 2025년 공지 기준 5월 1일~10월 31일 10:00와 19:30에 하고, 경관 조명은 2026년 5월 공지 기준 19:30~22:30에 켜져요.",
+   "rating": 4.7,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/yantai170/133250.html?ext-shelfPage=ctrip_shelf_seo",
+    "https://travelnews.qunar.com/ugc/yantai-day-heritage-seafood",
+    "https://u.shm.com.cn/2026-05/24/content_5488744.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.410481,
+    37.5401
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "광런루 카이부 문화관광구 (개항기 건축 거리)",
+   "zh": "广仁路开埠文化旅游区",
+   "addr": "芝罘区广仁路21号附近",
+   "area": "zhifu_old",
+   "cat": "sight",
+   "desc": "빈하이광장 옆 광런루 일대의 개항기 서양식 건축 거리예요. 무료이고 온종일 열려 있어요.",
+   "rating": 4.8,
+   "ratingSrc": "携程 (32 reviews)",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/yantai170/1703022.html?ext-shelfPage=ctrip_shelf_seo",
+    "https://m-news.artron.net/news/20240505/n1059419.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.407379,
+    37.542017
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "디이 하이수이위창 (제1해수욕장)",
+   "zh": "烟台第一海水浴场",
+   "addr": "",
+   "area": "zhifu_old",
+   "cat": "sight",
+   "desc": "빈하이광장과 훙커우1920 옆에 있는 시내 해수욕장이에요. 모래사장은 길지 않고 시내와 가까워서 사람이 많아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://news.qq.com/rain/a/20241103A02B6Q00",
+    "https://touch.travel.qunar.com/poi/9528896"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.41997,
+    37.536346
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "쿵퉁 성징 (쿵퉁다오 섬 테마 관광지)",
+   "zh": "崆峒胜境",
+   "addr": "",
+   "area": "zhifu_old",
+   "cat": "sight",
+   "desc": "2026년 7월 28일에 문을 연 섬 관광지예요. 즈푸완 광장 YT 주부두에서 배로 20~30분 가고, 예약해야 들어갈 수 있어요. 개장 때 성인 요금은 왕복 배표를 포함해 199위안이었고, 2026년 11월 10일부터는 겨울 시간표(첫 배 10:20, 폐장 17:30)로 운영해요.",
+   "rating": 4.3,
+   "ratingSrc": "携程",
+   "src": [
+    "https://c.m.163.com/news/a/L330L0US0519FRSC.html",
+    "https://www.wingontravel.com/discovery/scenic-kongtong-wonderland-154256553",
+    "https://you.ctrip.com/sight/yantai170.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.392101,
+    37.544002
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip",
+   "coordApprox": true
+  },
+  {
+   "ko": "중수거 (서점·문구)",
+   "zh": "钟书阁",
+   "addr": "芝罘区朝阳街A20-1号",
+   "area": "zhifu_old",
+   "cat": "shop",
+   "desc": "차오양제의 옛 건물에 있는 서점이에요. 책과 함께 옌타이 바다를 소재로 한 문구·기념품을 팔고 커피도 마실 수 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sohu.com/a/668914244_121658511",
+    "https://m.dzplus.dzng.com/share/general/0/NEWS2088984UDAZLDDRQSVRS"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.396679,
+    37.542909
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "osm"
+  },
+  {
+   "ko": "리샹 수뎬 차오양제점 (서점)",
+   "zh": "理想书店(朝阳街店)",
+   "addr": "芝罘区朝阳街12号",
+   "area": "zhifu_old",
+   "cat": "shop",
+   "desc": "책, 커피, 문구류를 함께 파는 서점이에요. 위층 좌석과 작은 마당이 있고 영업시간은 09:30-18:30이에요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://news.qq.com/rain/a/20241103A02B6Q00",
+    "https://u.shm.com.cn/2021-11/30/content_5244289.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.401684,
+    37.543091
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "스쯔제 예스 (야시장)",
+   "zh": "十字街夜市",
+   "addr": "烟台市芝罘区滨海广场十字街",
+   "area": "zhifu_old",
+   "cat": "night",
+   "desc": "빈하이광장 옆 스쯔제 옛 거리에 서는 야시장이에요. 카오렁몐(구운 냉면), 취두부 같은 길거리 음식을 팔고, 버스는 얼마루(二马路)역이나 장위박물관역에서 내리면 돼요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://news.qq.com/rain/a/20260707A0ALQI00",
+    "https://www.yantai.gov.cn/art/2023/9/21/art_41951_3148398.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.403024,
+    37.539666
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "osm"
+  },
+  {
+   "ko": "옌타이산 덩타 (등대 전망)",
+   "zh": "烟台山灯塔",
+   "addr": "烟台市芝罘区历新路7号",
+   "area": "zhifu_old",
+   "cat": "night",
+   "desc": "옌타이산 풍경구 안에 있는 등대예요. 풍경구는 무료이고 8:00~21:00, 등대는 10위안에 8:00~19:30 열어요. 등대에 올라가면 시내와 바다를 한눈에 볼 수 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_bc76c53b606143c985396e5808ffecd9.html",
+    "https://c.m.163.com/news/a/KCAJSVKS0545FEGZ.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.402164,
+    37.548995
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "펑라이춘 즈푸점 (산둥요리 노포)",
+   "zh": "蓬莱春(芝罘店)",
+   "addr": "毓璜顶街道毓璜顶西路13号",
+   "area": "zhifu_mall",
+   "cat": "food",
+   "desc": "난산공원 근처에 있는 산둥요리 식당이에요. 주좐다창(九转大肠), 파 해삼 조림(葱烧海参), 삼선 먼쯔(三鲜焖子)를 많이 주문하고 셰청 기준 1인 102위안 정도예요.",
+   "rating": 4.8,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/restaurantlist/yantai170.html",
+    "https://news.qq.com/rain/a/20260408A02P3U00"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.387538,
+    37.529625
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "이콰이 더우푸 난다제점 (산둥요리·해산물)",
+   "zh": "一块豆腐·鲁菜·海鲜(南大街店)",
+   "addr": "南大街155号",
+   "area": "zhifu_mall",
+   "cat": "food",
+   "desc": "난다제에 있는 산둥요리·해산물 식당이에요. 셰청 기준 1인 89위안 정도예요.",
+   "rating": 4.3,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/restaurantlist/yantai170.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.364537,
+    37.544839
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "바셴 펑라이 샤오몐 성리루점 (펑라이식 생선 국수)",
+   "zh": "8鲜蓬莱小面(胜利路店)",
+   "addr": "胜利路179号",
+   "area": "zhifu_mall",
+   "cat": "food",
+   "desc": "펑라이 샤오몐(蓬莱小面, 생선 육수 국수)을 파는 작은 국숫집이에요. 셰청 기준 1인 20위안 정도예요.",
+   "rating": 5,
+   "ratingSrc": "携程 (37 reviews)",
+   "src": [
+    "https://you.ctrip.com/restaurantlist/yantai170.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.397952,
+    37.540017
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "리스 거다탕 창시점 (해물 수제비탕 본점)",
+   "zh": "李氏疙瘩汤创始店",
+   "addr": "福来里街9号",
+   "area": "zhifu_mall",
+   "cat": "food",
+   "desc": "해물 거다탕(疙瘩汤, 밀가루 알갱이를 넣은 탕)이 대표 메뉴인 식당이에요. 셰청 기준 1인 91위안 정도이고, 한국 여행자 코스에도 올라 있어요.",
+   "rating": 4,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/restaurantlist/yantai170.html",
+    "https://kr.trip.com/moments/detail/yantai-170-141788831/"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.400078,
+    37.53273
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "유리 사궈쥐 (뚝배기 요리·먼쯔)",
+   "zh": "友利砂锅居",
+   "addr": "芝罘区福来里街40号",
+   "area": "zhifu_mall",
+   "cat": "food",
+   "desc": "해물·갈비·완자 뚝배기를 파는 오래된 식당이에요. 옌타이시 2025년 안내에 옌타이 먼쯔(焖子, 전분묵 부침) 집으로 올라 있고 셰청 기준 1인 64위안 정도예요.",
+   "rating": 4.6,
+   "ratingSrc": "携程 (148 reviews)",
+   "src": [
+    "https://gs.ctrip.com/html5/you/foods/poiAround/170/5462446-11613335-food.html",
+    "https://www.yantai.gov.cn/art/2025/8/4/art_43277_3282216.html",
+    "https://news.qq.com/rain/a/20260408A02P3U00"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "왕자오 샤오위춘 환산루점 (개불 덮밥)",
+   "zh": "旺角小渔村(环山路店)",
+   "addr": "芝罘区环山路48号",
+   "area": "zhifu_mall",
+   "cat": "food",
+   "desc": "상쾅 먹자거리 쪽에 있는 해산물 식당이에요. 하이창라오판(개불 덮밥), 해물 거다탕, 옌타이 먼쯔를 많이 주문하고 영업시간은 11:00-14:00, 17:00-21:00이에요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://news.qq.com/rain/a/20241103A02B6Q00",
+    "https://www.sohu.com/a/736187835_121106991"
+   ],
+   "conf": "1",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "샤오징가이얼 밍훠 카오러우 (숯불 고기구이)",
+   "zh": "小井盖儿明火烤肉",
+   "addr": "芝罘区上夼西路98-5号",
+   "area": "zhifu_mall",
+   "cat": "food",
+   "desc": "상쾅시루 먹자거리에 있는 고기구이집이에요. 삼겹살과 소고기 무침을 많이 주문하고 영업시간은 10:30-14:00, 16:30-22:00이에요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sohu.com/a/736187835_121106991",
+    "https://www.sohu.com/a/341213199_120110963"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "이주 사오카오 상쾅점 (꼬치구이)",
+   "zh": "一九烧烤(上夼店)",
+   "addr": "芝罘区上夼西路152号",
+   "area": "zhifu_mall",
+   "cat": "food",
+   "desc": "옌타이에서 오래된 꼬치구이집이에요. 삼겹살 꼬치, 굴 구이, 새우 구이를 많이 주문하고 영업시간은 10:00부터 다음 날 3:00까지예요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sohu.com/a/736187835_121106991",
+    "https://gs.ctrip.com/html5/you/foods/fooddetail/100039/63899.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.398364,
+    37.524409
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "난훙제 (간식 거리)",
+   "zh": "南洪街",
+   "addr": "芝罘区南洪街",
+   "area": "zhifu_mall",
+   "cat": "food",
+   "desc": "난다제 상권 안에 있는 간식 거리예요. 취두부, 닭 무침, 녹두 과자 같은 길거리 음식 가게가 모여 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.csair.com/h5/cn/tourism_strategy/guonei_lvyougonglve/Yantai2/1c7dnfirbdrcu.shtml",
+    "https://www.163.com/dy/article/L58FGDS305424C9C.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.383078,
+    37.539924
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "osm"
+  },
+  {
+   "ko": "PIGGY BANK CAFE (핸드드립 카페)",
+   "zh": "PIGGY BANK CAFE",
+   "addr": "芝罘区上夼西路95-6号",
+   "area": "zhifu_mall",
+   "cat": "cafe",
+   "desc": "옌타이시 문화관광국이 2026년에 소개한 복고풍 카페예요. 핸드드립 커피와 두리안 바스크 치즈케이크가 있고 영업시간은 10:30-18:30이에요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sina.cn/news/detail/5307569426139133.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.393218,
+    37.521933
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "osm"
+  },
+  {
+   "ko": "부뤄냐오 카페이 다웨청점 (Burno Coffee Pro)",
+   "zh": "Burno Coffee Pro 部落鸟咖啡(大悦城店)",
+   "addr": "大悦城6F",
+   "area": "zhifu_mall",
+   "cat": "cafe",
+   "desc": "다웨청 6층에 있는 카페예요. 옌타이산과 옌타이항 부두 쪽이 보여요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sina.cn/news/detail/5063987188204192.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.387291,
+    37.545527
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "일레븐 바 (환산루점, 칵테일·크래프트 맥주)",
+   "zh": "ELEVEN BAR(环山路店)",
+   "addr": "烟台市芝罘区环山路145号",
+   "area": "zhifu_mall",
+   "cat": "bar",
+   "desc": "단독 건물에 있는 조용한 바예요. 실내와 야외 자리가 있고, 정해진 메뉴 없이 취향을 말하면 칵테일을 만들어 주며 크래프트 맥주 종류도 많다고 해요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.maigoo.com/top/437202.html",
+    "https://weibo.com/2/detail/comos:nkcvtyt4515235"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "리취안 주관 1920 (크래프트 맥주)",
+   "zh": "醴泉酒馆1920",
+   "addr": "烟台市芝罘区环山路100号",
+   "area": "zhifu_mall",
+   "cat": "bar",
+   "desc": "옛 리취안 맥주 공장을 주제로 꾸민 맥줏집이에요. 기본 크래프트 맥주, 과일 맥주, 계절 한정 맥주와 안주를 팔아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.maigoo.com/top/437202.html",
+    "https://weibo.com/2/detail/comos:nkcvtyt4515235"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "윈중 라이브하우스 (전문 공연장)",
+   "zh": "云中LIVE HOUSE",
+   "addr": "烟台市芝罘区凤凰台路1-1号",
+   "area": "zhifu_mall",
+   "cat": "bar",
+   "desc": "옌타이 시내 첫 전문 라이브 공연장으로 소개된 곳이에요. 공연이 있는 날에만 표를 사서 들어가는 방식이라 가기 전에 공연 일정을 확인해야 해요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sohu.com/a/897504074_122160491",
+    "https://m.sohu.com/a/869741263_122179264/",
+    "https://www.dahepiao.com/news1/yanchu/20250709520299.html"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "위황딩 공원",
+   "zh": "毓璜顶公园",
+   "addr": "芝罘区焕新路附2号",
+   "area": "zhifu_mall",
+   "cat": "sight",
+   "desc": "시내 언덕에 있는 공원으로 옛 도교 사원 건물들이 있어요. 입장은 무료이고 셰청 기준 06:00-21:00에 열어요.",
+   "rating": 4.6,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/yantai170/9869.html?ext-shelfPage=ctrip_shelf_seo"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.384982,
+    37.535087
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "푸젠 후이관 (옌타이 민속박물관)",
+   "zh": "福建会馆",
+   "addr": "芝罘区南大街257号",
+   "area": "zhifu_mall",
+   "cat": "sight",
+   "desc": "난다제와 성리루가 만나는 곳에 있는 청나라 때 회관 건물로, 옌타이 민속과 마조 문화를 전시해요. 입장은 무료이고 09:00-17:00에 열어요.",
+   "rating": 4.5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/yantai170/10598.html?ext-shelfPage=ctrip_shelf_seo",
+    "https://shandong.chinadaily.com.cn/sdct/2018-09/19/c_520981.htm"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.397235,
+    37.538765
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "옌타이시 박물관",
+   "zh": "烟台市博物馆",
+   "addr": "芝罘区南大街61号",
+   "area": "zhifu_mall",
+   "cat": "sight",
+   "desc": "난다제에 있는 시립 박물관이에요. 입장은 무료이고 미리 예약해야 해요. 셰청 기준 09:00-16:30(입장 마감 16:00)에 열고, 월요일은 쉬어요.",
+   "rating": 4.5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/yantai170/1834896.html?ext-shelfPage=ctrip_shelf_seo",
+    "https://shandong.chinadaily.com.cn/sdct/2018-09/19/c_520981.htm"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.393275,
+    37.537002
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "즈푸완 광장 (항구 옆 바닷가 광장)",
+   "zh": "芝罘湾广场",
+   "addr": "",
+   "area": "zhifu_mall",
+   "cat": "sight",
+   "desc": "차오양제에서 750m쯤 떨어진 바닷가 광장이에요. 입장은 무료이고 카페가 있어요. 1호 부두에서 19:00에 떠나는 야간 유람선(약 70분)이 있고, 2026년 안내 기준 89위안(7~8월 99위안)에 10월 7일까지 운항했어요.",
+   "rating": 4.7,
+   "ratingSrc": "携程 (9 reviews)",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/yantai170/112647083.html?ext-shelfPage=ctrip_shelf_seo",
+    "https://paper.people.com.cn/zgcsb/pc/content/202608/24/content_30176778.html",
+    "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_bc76c53b606143c985396e5808ffecd9.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.393252,
+    37.544324
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "옌타이 다웨청 (조이시티 쇼핑몰)",
+   "zh": "烟台大悦城",
+   "addr": "芝罘区北马路150号",
+   "area": "zhifu_mall",
+   "cat": "shop",
+   "desc": "기차역 동쪽에 있는 쇼핑몰로 브랜드 250여 개와 IMAX 영화관이 있어요. 7층 전망대에서 옌타이산과 즈푸만이 보여요.",
+   "rating": 4.7,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170/9873.html",
+    "https://m.maigoo.com/citiao/110168.html",
+    "https://m.winshang.com/news736300.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.387291,
+    37.545527
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "즈푸 완다광장 (쇼핑몰)",
+   "zh": "芝罘万达广场",
+   "addr": "芝罘区西关南街6号",
+   "area": "zhifu_mall",
+   "cat": "shop",
+   "desc": "쒀청리 남쪽에 있는 쇼핑몰이에요. 영화관이 있고, 옆 보행 거리(金街)에 간식 가게가 모여 있어요. 셰청에는 '万达广场(芝罘店)'으로 올라 있어요.",
+   "rating": 4.3,
+   "ratingSrc": "携程 (21 reviews)",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170/9873.html",
+    "https://m.maigoo.com/news/686289.html",
+    "https://m.winshang.com/news714326.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.394774,
+    37.535517
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "전화 상샤 (백화점)",
+   "zh": "振华商厦",
+   "addr": "芝罘区西大街8号",
+   "area": "zhifu_mall",
+   "cat": "shop",
+   "desc": "1996년에 문을 연 난다제 상권의 백화점이에요. 시계·명품 브랜드 매장이 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.tudorwatch.com/zh-hans/retailers/details/chinesemainland/shandongprovince/yantai/5903-yantaizhenhuazhenhuadepartmentstoreyantai",
+    "https://www.maigoo.com/top/430978.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.383415,
+    37.542056
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "스마오 광장 (쇼핑몰)",
+   "zh": "世茂广场",
+   "addr": "芝罘区解放路156号",
+   "area": "zhifu_mall",
+   "cat": "shop",
+   "desc": "장위 주문화박물관과 빈하이광장 남쪽에 있는 쇼핑몰이에요. 2010년 12월에 문을 열었어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "http://m.winshang.com/xm14481.html",
+    "https://baike.baidu.com/item/%E4%B8%96%E8%8C%82%E5%B9%BF%E5%9C%BA/61218525"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.406613,
+    37.53944
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "훙리 시장 (해산물·건어물 시장)",
+   "zh": "红利市场",
+   "addr": "芝罘区北马路178号",
+   "area": "zhifu_mall",
+   "cat": "shop",
+   "desc": "옌타이에서 오래된 해산물 시장으로 생선, 건어물, 과일·채소를 팔아요. 이른 아침에 열어서 늦어도 정오쯤 끝나는 아침 시장이라는 안내가 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/yantai170/5069498.html?ext-shelfPage=ctrip_shelf_seo",
+    "https://pf.53shop.com/pifashichang/show578.html",
+    "https://www.sohu.com/a/251453100_775147"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.390724,
+    37.544439
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "싱푸 예스 (야시장)",
+   "zh": "幸福夜市",
+   "addr": "烟台市芝罘区幸福中路振华广场西侧",
+   "area": "zhifu_mall",
+   "cat": "night",
+   "desc": "전화광장 서쪽에 서는 야시장이에요. 매운 해산물, 마늘 굴구이, 해파리탕, 과일 컵 등을 팔고 오후 5시쯤부터 사람이 많아져요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_ad34b7a5e35f4ef091acbae99f2fd65e.html",
+    "https://news.qq.com/rain/a/20260707A0ALQI00"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "진야오반 시위 쭈랴오 (목욕·발 마사지)",
+   "zh": "金腰板洗浴足疗",
+   "addr": "烟台市芝罘区南大街205号南大街购物城F1",
+   "area": "zhifu_mall",
+   "cat": "massage",
+   "desc": "난다제에서 시작한 진야오반의 본점 격 매장이에요. 목욕과 한증에 발 마사지, 발 관리를 함께 받을 수 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.maigoo.com/top/436889.html",
+    "https://www.bang.cn/top10/125896.html"
+   ],
+   "conf": "1",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "진웨 란팅 원취안 (온천 호텔)",
+   "zh": "金悦兰亭温泉",
+   "addr": "烟台市芝罘区前进路9号三站国际小商品城C栋",
+   "area": "zhifu_mall",
+   "cat": "massage",
+   "desc": "싼잔 시장 옆에 있는 2만㎡ 넘는 온천 호텔이에요. 여러 종류의 탕과 한증 광장, 어린이 물놀이 구역이 있어요. 숙박하지 않고 온천만 이용할 수 있는지는 가기 전에 확인하는 편이 좋아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.maigoo.com/top/436889.html",
+    "https://ph.trip.com/hotels/yantai-hotel-detail-86130690/yan-tai-jin-yue-lan-ting-wen-quan-du-jia-jiu-dian"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.371916,
+    37.549033
+   ],
+   "coordsys": "gcj02?",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "완성허 위런마터우점 (루차이 식당)",
+   "zh": "万盛合(渔人码头店)",
+   "addr": "滨海中路渔人码头8号",
+   "area": "laishan",
+   "cat": "food",
+   "desc": "위런마터우 안에 있는 루차이(산둥 요리) 식당이에요. 셰청 기준 1인 평균 308위안으로 가격대가 높은 편이에요.",
+   "rating": 4.6,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/restaurantlist/yantai170.html",
+    "https://gs.ctrip.com/html5/you/foods/poiAround/170/145420-10521352-sight.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.450311,
+    37.517542
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "자오둥칭 샤오위춘 라이산 펑황후점 (해산물 식당)",
+   "zh": "胶东情小渔村(莱山凤凰湖店)",
+   "addr": "莱山区初家街道港城东大街1206号",
+   "area": "laishan",
+   "cat": "food",
+   "desc": "펑황후 공원 옆에 있는 자오둥 해산물 식당이에요. 하이창라오판(개불 덮밥)을 주문하는 곳으로 소개돼 있고, 한 글에서는 이 메뉴가 한 접시 128위안이라고 해요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.cnblogs.com/mypinpai/p/23265766"
+   ],
+   "conf": "1",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "왕자오 샤오위춘 밍주하이안점 (해산물 식당)",
+   "zh": "旺角小渔村(明珠海岸店)",
+   "addr": "莱山区滨海中路184号",
+   "area": "laishan",
+   "cat": "food",
+   "desc": "황하이 유러청 쪽 바닷가에 있는 해산물 식당이에요. 옌타이 문화관광국 계정이 옌타이 먼쯔(焖子)를 먹을 곳으로 꼽았어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.sohu.com/a/920888445_121106991/",
+    "http://map.qq.com/m/detail/poi/poid=9448737355206048679"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.446966,
+    37.488866
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "osm"
+  },
+  {
+   "ko": "샤오훙징 하이셴찬팅 전다루점 (해산물 식당)",
+   "zh": "小红鲸·海鲜餐厅(轸大路店)",
+   "addr": "莱山区轸大路36号",
+   "area": "laishan",
+   "cat": "food",
+   "desc": "해산물 식당이에요. 옌타이 문화관광국 계정이 바위수이자오(삼치 물만두)를 먹을 곳으로 꼽았고, 하이창라오판도 추천 메뉴로 나와요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.sohu.com/a/920888445_121106991/",
+    "https://zhuanlan.zhihu.com/p/1931140367836778930"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "샤오하이탄 하이셴 사오카오 다파이당 잉춘다제점 (해산물 꼬치구이)",
+   "zh": "小海滩海鲜烧烤大排档(迎春大街店)",
+   "addr": "莱山区迎春大街158号初家大院进院右侧",
+   "area": "laishan",
+   "cat": "food",
+   "desc": "추자다위안 안에 있는 해산물 꼬치구이 식당이에요. 개불 구이, 새조개 구이, 마늘 굴 구이가 추천 메뉴이고 1인 약 61위안이에요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://news.qq.com/rain/a/20260513A096TB00",
+    "https://www.sohu.com/a/910897056_121106991"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "주스두 사오카오 라이산점 (꼬치구이)",
+   "zh": "9十度烧烤(莱山店)",
+   "addr": "莱山区迎春大街193号益丰大厦5号",
+   "area": "laishan",
+   "cat": "food",
+   "desc": "잉춘다제 서쪽 이펑다샤에 있는 꼬치구이 식당이에요. 양꼬치, 가리비, 닭발 구이가 추천 메뉴이고 1인 약 55위안이에요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sohu.com/a/910897056_121106991",
+    "https://news.qq.com/rain/a/20260513A096TB00"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "왕중왕 사오카오 (꼬치구이)",
+   "zh": "王中王烧烤",
+   "addr": "清泉路19号烟大西门站点路西",
+   "area": "laishan",
+   "cat": "food",
+   "desc": "옌타이대학 서문 쪽 꼬치구이 식당이에요. 양꼬치, 해산물 수제비탕(海鲜疙瘩汤), 바지락 볶음이 추천 메뉴이고 1인 평균 74위안이에요. 영업시간은 08:30~14:00, 16:30~다음 날 03:00로 나와 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://gs.ctrip.com/html5/you/foods/170/16497476.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.453387,
+    37.477173
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "우웨이푸 하이셴찬팅 황하이밍주점 (옌타이 요리·해산물)",
+   "zh": "五味府海鲜餐厅·烟台菜·海肠捞饭(黄海明珠店)",
+   "addr": "观海路烟台装饰大厦",
+   "area": "laishan",
+   "cat": "food",
+   "desc": "옌타이 요리와 해산물을 내는 식당이에요. 상호에 하이창라오판(개불 덮밥)이 들어가 있고, 셰청 기준 1인 평균 90위안이에요.",
+   "rating": 5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/restaurantlist/yantai170.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.441272,
+    37.4945
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "찬두 카페이 라이산 덩타점 (바닷가 전망탑 카페)",
+   "zh": "ChaDu躔度咖啡(莱山灯塔店)",
+   "addr": "莱山区滨海中路黄海游乐城瞭望塔",
+   "area": "laishan",
+   "cat": "cafe",
+   "desc": "황하이밍주 근처 해변의 흰색 전망탑을 고쳐 만든 카페예요. 문을 열면 바로 모래사장이고 창가 자리에서 바다가 보여요. 커피와 디저트를 팔아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sina.cn/news/detail/5063987188204192.html",
+    "https://m.163.com/dy/article/JA1S3FMF0530WJIN.html",
+    "https://m.binzhouw.com/detail/455265"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "바이랑 카페이 위런마터우점 (바다 전망 카페)",
+   "zh": "白浪咖啡(渔人码头店)",
+   "addr": "滨海中路45号渔人码头11号悦港西侧一楼",
+   "area": "laishan",
+   "cat": "cafe",
+   "desc": "위런마터우 안에 있는 통유리창 카페로 바다가 보여요. 셰청 기준 1인 평균 52위안이고, 성수기와 주말에는 사람이 많다고 해요.",
+   "rating": 5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://gs.ctrip.com/html5/you/foods/poiAround/170/145420-10521352-sight.html",
+    "https://www.sina.cn/news/detail/5063987188204192.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.452602,
+    37.519134
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "후리 카페이·융즈 농장 위메이런광장점 (카페)",
+   "zh": "户粒咖啡·永智农场(虞美人广场店)",
+   "addr": "莱山区枫林路24号正东方向200米",
+   "area": "laishan",
+   "cat": "cafe",
+   "desc": "옌타이 현지 카페 브랜드의 바닷가 매장이에요. 사과 커피와 배 커피, 배 디저트를 팔고 영업시간은 9:00~20:00로 나와 있어요. 셰청 기준 1인 평균 50위안이에요.",
+   "rating": 4.3,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.sohu.com/a/982367188_121106991",
+    "https://gs.ctrip.com/html5/you/foods/poiAround/170/145420-10521352-sight.html",
+    "https://news.iqilu.com/shandong/shandonggedi/20250606/5819232.shtml"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.442723,
+    37.510657
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "osm"
+  },
+  {
+   "ko": "커 SHE'll (바닷가 카페)",
+   "zh": "壳SHE'll",
+   "addr": "莱山区黄海路街道黄海明珠",
+   "area": "laishan",
+   "cat": "cafe",
+   "desc": "황하이밍주 잔교 옆에 새로 생긴 가게로, 조개껍데기를 주제로 꾸몄어요. 바다 쪽에 그물 의자 자리가 있고 영업시간은 10:00~18:30로 나와 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_0905e6b0c5624a93a0df9ed8ea3da269.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.455102,
+    37.491586
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "자몐 주바 · MASK 음악현장 (라이브 음악 바)",
+   "zh": "假面酒吧·MASK音乐现场",
+   "addr": "烟台市莱山区银海路462号",
+   "area": "laishan",
+   "cat": "bar",
+   "desc": "2층 규모의 라이브 음악 바예요. 밴드 공연이 있고 온라인으로 노래를 신청할 수 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.maigoo.com/top/437202.html",
+    "https://www.douban.com/group/topic/219223455/"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "하이창 위런마터우 풍경구 (피셔맨스 워프)",
+   "zh": "海昌渔人码头风景区",
+   "addr": "莱山区滨海中路45号",
+   "area": "laishan",
+   "cat": "sight",
+   "desc": "바다로 튀어나온 곶에 유럽풍 건물, 해양공원, 식당과 카페가 모여 있는 곳이에요. 입장료는 없고 종일 열려 있어요. 밤에는 건물에 조명이 켜져요.",
+   "rating": 4.5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/yantai170/145420.html?ext-shelfPage=ctrip_shelf_seo",
+    "https://m.dzplus.dzng.com/share/general/0/NEWS2356152TLBQODZDBSWMH",
+    "https://c.m.163.com/news/a/KCAJSVKS0545FEGZ.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.452602,
+    37.519134
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "옌타이 하이창 징사 해양공원 (고래상어 수족관)",
+   "zh": "烟台海昌鲸鲨海洋公园",
+   "addr": "莱山区滨海中路45号渔人码头",
+   "area": "laishan",
+   "cat": "sight",
+   "desc": "위런마터우 안에 있는 유료 해양공원이에요. 셰청에서 입장권이 155위안부터 팔려요.",
+   "rating": 4.3,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170/s0-p2.html",
+    "https://www.yantai.gov.cn/art/2024/3/1/art_43277_3174800.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.4519,
+    37.519227
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "겅하이 1호·산하이 해양의 별 (해상 플랫폼)",
+   "zh": "耕海1号·山海海洋之星",
+   "addr": "莱山区滨海中路53号",
+   "area": "laishan",
+   "cat": "sight",
+   "desc": "배를 타고 들어가는 해상 플랫폼으로, 바다낚시와 관람을 할 수 있어요. 유료이고 날씨에 따라 배편이 바뀔 수 있어요.",
+   "rating": 4.9,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/yantai170/136599511.html?ext-shelfPage=ctrip_shelf_seo",
+    "https://you.ctrip.com/sight/yantai170/s0-p2.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.449461,
+    37.514298
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "황하이 유러청 (황하이밍주 잔교가 있는 해변 유원지)",
+   "zh": "黄海游乐城",
+   "addr": "莱山区滨海中路184号",
+   "area": "laishan",
+   "cat": "sight",
+   "desc": "해변 유원지예요. 큰 공 모양 구조물 황하이밍주(黄海明珠)와 잔교가 있고, 잔교는 종일 열려 있어요. 옆 모래사장에서 바다 구경을 하기 좋아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.dzplus.dzng.com/share/general/0/NEWS2356152TLBQODZDBSWMH",
+    "https://news.iqilu.com/shandong/shandonggedi/20250606/5819232.shtml"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.45194,
+    37.489977
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "샹룽 상스리 상업가 (보행자 상점가)",
+   "zh": "祥隆·上市里商业街",
+   "addr": "莱山区烟大路7号",
+   "area": "laishan",
+   "cat": "shop",
+   "desc": "옌타이대학 상권에 있는 개방형 상점가로 2018년에 문을 열었어요. 쇼핑, 식당, 오락 시설이 모여 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.maigoo.com/top/431776.html",
+    "https://news.shm.com.cn/2025-02/27/content_5429535.htm",
+    "https://fangjia.fang.com/yt/process/2416771111.htm"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.449171,
+    37.47551
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "샹룽 완샹청 펑칭 보행가 (보행자 상점가)",
+   "zh": "祥隆万象城风情步行街",
+   "addr": "莱山区万象城8区2号楼(烟大市场对面)",
+   "area": "laishan",
+   "cat": "shop",
+   "desc": "옌다 시장 맞은편에 있는 약 350m 길이의 보행자 상점가예요. 식당, 옷, 미용, 안경 가게가 120곳 넘게 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.maigoo.com/top/431776.html",
+    "https://news.shm.com.cn/2025-02/27/content_5429535.htm"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.449633,
+    37.479267
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "옌타이 완샹후이 (쇼핑몰)",
+   "zh": "烟台万象汇",
+   "addr": "莱山区观海路228号",
+   "area": "laishan",
+   "cat": "shop",
+   "desc": "2021년 9월에 문을 연 화룬(华润) 계열 쇼핑몰이에요. 쇼핑, 식당, 오락 시설이 있고 300개 넘는 브랜드가 들어와 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.maigoo.com/top/430978.html",
+    "https://news.shm.com.cn/2025-02/27/content_5429535.htm"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.45097,
+    37.471671
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "융왕(이온) 옌타이 쇼핑센터 (쇼핑몰·마트, 옛 자스코)",
+   "zh": "永旺烟台购物中心",
+   "addr": "莱山区观海路277号",
+   "area": "laishan",
+   "cat": "shop",
+   "desc": "이온(永旺) 마트가 들어 있는 쇼핑센터예요. 근처 버스 정류장 이름은 자스커(佳世客)예요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://fangjia.fang.com/yt/process/2416166775.htm",
+    "https://www.uniqlo.com/cn/shop/shop368.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.447617,
+    37.470184
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "싱쿵 예스 (야시장)",
+   "zh": "星空夜市",
+   "addr": "烟台市莱山区迎春大街26号",
+   "area": "laishan",
+   "cat": "night",
+   "desc": "라이산구 잉춘다제에 있는 야시장이에요. 하이창 덮밥(개불 덮밥), 굴구이, 해산물 찜, 오징어 구이를 팔아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_ad34b7a5e35f4ef091acbae99f2fd65e.html"
+   ],
+   "conf": "1",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "옌다 샤오츠제 (옌타이대학 먹자골목)",
+   "zh": "烟大小吃街",
+   "addr": "烟台市莱山区祥隆万象城8区生活馆1层",
+   "area": "laishan",
+   "cat": "night",
+   "desc": "옌타이대학 북문 근처의 먹자골목이에요. 옌타이 먼쯔(전분 묵 구이), 하이창 덮밥, 굴·가리비 구이를 팔고, 버스는 옌타이대학역에서 내리면 돼요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_ad34b7a5e35f4ef091acbae99f2fd65e.html",
+    "https://news.qq.com/rain/a/20260707A0ALQI00"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.445162,
+    37.478361
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "osm"
+  },
+  {
+   "ko": "하이창 위다이산 원취안 (어인부두 온천)",
+   "zh": "海昌雨岱山温泉",
+   "addr": "烟台市莱山区滨海中路45号",
+   "area": "laishan",
+   "cat": "massage",
+   "desc": "어인부두 풍경구 안에 있는 온천이에요. 정가는 128위안이고 키 1.2m 미만 어린이는 무료예요. 영업시간은 출처에 따라 9:00~24:00 또는 10:00~23:55로 달라요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.meet99.com/jingdian-yantaiyurenmatou-108277.html",
+    "https://m.cncn.com/piao/27234",
+    "https://m.yt.bendibao.com/tour/45849.shtm"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.452602,
+    37.519134
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "진야오반 징란 (라이산점, 대형 목욕·찜질 시설)",
+   "zh": "金腰板境澜(莱山店)",
+   "addr": "烟台市莱山区港城东大街1167号",
+   "area": "laishan",
+   "cat": "massage",
+   "desc": "옌타이 현지 목욕 체인 진야오반의 대형 매장이에요. 남녀 탕과 한증 구역, 독서 공간, 어린이 놀이 구역이 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://gs.ctrip.com/html5/you/sight/yantai170/133541601.html",
+    "https://www.maigoo.com/top/436889.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.44368,
+    37.462445
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "탕차오 원취안 수이후이 (온천 목욕·찜질)",
+   "zh": "汤·朝温泉水会",
+   "addr": "烟台市莱山区滨海路街道观海路316号",
+   "area": "laishan",
+   "cat": "massage",
+   "desc": "약 6,000㎡ 규모의 온천 목욕 시설이에요. 한증·사우나, 어린이 놀이터, 한식당, 3D 영화관, 발 마사지가 있고, 탕 물은 웨이하이에서 가져온 온천수라고 해요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.maigoo.com/top/436889.html",
+    "https://www.bang.cn/top10/125896.html"
+   ],
+   "conf": "1",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "양양훙 하이셴 루차이 창장루점 (해산물·루차이 식당)",
+   "zh": "样样红·海鲜·鲁菜(长江路店)",
+   "addr": "经济技术开发区香山路8号内7号楼1号网点",
+   "area": "kaifaqu",
+   "cat": "food",
+   "desc": "해산물과 루차이(산둥 요리)를 내는 식당이에요. 파기름 키조개 요리(葱油天鹅蛋)가 알려져 있고, 셰청 기준 1인 평균 113위안이에요.",
+   "rating": 4.6,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/restaurantlist/yantai170.html",
+    "https://gs.ctrip.com/html5/you/foods/170/21747329.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.257143,
+    37.562764
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "위자다위안 녠츠 별장점 (옌타이 요리·해산물)",
+   "zh": "渔家大院·烟台菜·本土海鲜(念慈别墅店)",
+   "addr": "",
+   "area": "kaifaqu",
+   "cat": "food",
+   "desc": "옌타이 요리와 현지 해산물을 내는 식당으로 진사탄 풍경구 근처에 있어요. 하이창라오판, 싼셴 먼쯔, 바위수이자오가 대표 메뉴이고 셰청 기준 1인 평균 98위안이에요.",
+   "rating": 5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://gs.ctrip.com/html5/you/foods/170/21747329.html",
+    "https://www.sohu.com/a/1087785520_122930187"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "루위셴 펑라이샤오몐 황산루점 (국수집)",
+   "zh": "鲁毓鲜蓬莱小面(黄山路店)",
+   "addr": "福莱山街道黄山路14-2号",
+   "area": "kaifaqu",
+   "cat": "food",
+   "desc": "펑라이샤오몐(蓬莱小面) 국수집이에요. 굴 국수, 생선 국물 국수, 성게 국수가 추천 메뉴이고 1인 평균 20위안이에요. 영업시간은 06:30~21:00로 나와 있어요.",
+   "rating": 5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://gs.ctrip.com/html5/you/foods/fooddetail/170/16500385.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.263023,
+    37.565678
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "이바이쑤이 뉴웨이탕 샹산루점 (한식 꼬리곰탕)",
+   "zh": "益百岁牛尾汤(香山路店)",
+   "addr": "香山路8号内8号楼3号网点",
+   "area": "kaifaqu",
+   "cat": "food",
+   "desc": "꼬리곰탕을 내는 한식당이에요. 꼬리곰탕 밥, 소갈비탕, 소 혀 구이, 떡볶이가 메뉴에 있고 1인 평균 70위안이에요. 영업시간은 10:00~21:00로 나와 있어요.",
+   "rating": 4.3,
+   "ratingSrc": "携程",
+   "src": [
+    "https://gs.ctrip.com/html5/you/foods/fooddetail/170/5462620.html",
+    "https://www.sina.cn/news/article/nivmyev6780629.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.256444,
+    37.563099
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "한샹푸 카오러우 좡위안 완항광장점 (한식 고기구이)",
+   "zh": "韩香福烤肉庄园(万行广场店)",
+   "addr": "开发区衡山路18号万行广场",
+   "area": "kaifaqu",
+   "cat": "food",
+   "desc": "완항광장(아이친하이 쇼핑공원)에 있는 한국식 고기구이 식당이에요. 한 글에서는 24시간 영업한다고 해요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sina.cn/news/article/nivmyev6780629.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.255805,
+    37.547076
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "다탄하오 카오러우·조선족 요리 카이파취 완다점 (고기구이)",
+   "zh": "大叹号烤肉·朝鲜族料理(开发区万达店)",
+   "addr": "福山区衡山路17号万达广场F3层",
+   "area": "kaifaqu",
+   "cat": "food",
+   "desc": "카이파취 완다광장 3층에 있는 조선족식 고기구이 식당이에요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.map.360.cn/m/search/detail/pid=7f7a4847c81d8fe1"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.253878,
+    37.546515
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "취안자 다냥 몐관 푸산 플래그십점 (푸산다몐 국수집)",
+   "zh": "权家大娘面馆(福山旗舰店)",
+   "addr": "福山区崇文街90-2-3号(崇文中学西侧)",
+   "area": "kaifaqu",
+   "cat": "food",
+   "desc": "푸산다몐(福山大面, 손으로 늘인 국수)을 먹는 곳으로 여러 매체가 꼽은 국수집이에요. 푸산 사오샤오지(닭 요리), 싼부잔 같은 루차이도 팔아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.sohu.com/a/920888445_121106991/",
+    "https://u.shm.com.cn/2021-12/28/content_5249264.html",
+    "https://m.163.com/dy/article/L3AUD0NG0556CWB7.html"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "룽샹 하이셴·위마터우 카이파취 전화점 (해산물·옌타이 요리)",
+   "zh": "荣祥海鲜·渔码头·烟台菜(开发区振华店)",
+   "addr": "长江路160号振华购物中心A区三楼",
+   "area": "kaifaqu",
+   "cat": "food",
+   "desc": "전화 쇼핑센터 3층 식당가에 있는 옌타이 해산물 식당이에요. 하이창라오판을 팔고 영업시간은 10:00~21:30로 나와 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.cnblogs.com/mypinpai/p/23590111",
+    "https://finance.sina.com.cn/jjxw/2024-12-27/doc-ineavwnf2969162.shtml"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.242617,
+    37.56124
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "우야 카페이 수우 (바닷가 북카페)",
+   "zh": "无涯咖啡书屋",
+   "addr": "黄渤海新区海滨路西首海滨步行街内",
+   "area": "kaifaqu",
+   "cat": "cafe",
+   "desc": "진사탄 해안에 있는 북카페로 바다를 보면서 책을 읽을 수 있어요. 영업시간은 매일 9:00~21:00로 나와 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.yantai.gov.cn/art/2024/3/1/art_43277_3174800.html",
+    "https://www.sohu.com/a/773111029_121106991"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "반하이 카페이 (톈마 잔차오 위 카페)",
+   "zh": "伴海咖啡",
+   "addr": "黄渤海新区海滨路48-2号(天马栈桥中段)",
+   "area": "kaifaqu",
+   "cat": "cafe",
+   "desc": "톈마 잔차오 다리 중간에 있는 카페예요. 바다 쪽이 통유리창이라 자리에서 바다가 보여요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sohu.com/a/773111029_121106991",
+    "https://m.thepaper.cn/newsDetail_forward_22896446"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.18132,
+    37.583634
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "커야 카페이 잉디 (캠핑 분위기 카페)",
+   "zh": "柯雅咖啡营地",
+   "addr": "黄渤海新区海滨路26号1层(万泰金沙汇)",
+   "area": "kaifaqu",
+   "cat": "cafe",
+   "desc": "진사탄 해변 쪽에 있는 카페로 캠핑 분위기로 꾸몄어요. 커피 말고 카약, 캠핑 같은 활동도 운영한다고 해요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.thepaper.cn/newsDetail_forward_22896446",
+    "https://w.dzwww.com/p/9247683.html"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "더우만 징냥 주쥐 (크래프트 맥주 체인)",
+   "zh": "斗满精酿酒局",
+   "addr": "烟台市福山区衡山路18号万行广场F1",
+   "area": "kaifaqu",
+   "cat": "bar",
+   "desc": "여러 도시에 매장이 있는 체인 술집이에요. 크래프트 맥주와 칵테일, 양식과 퓨전 안주를 팔아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.maigoo.com/top/437202.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.255805,
+    37.547076
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "진사탄 해변공원 (모래 해변)",
+   "zh": "金沙滩海滨公园",
+   "addr": "黄渤海新区海滨路40号",
+   "area": "kaifaqu",
+   "cat": "sight",
+   "desc": "모래가 고운 긴 해변이 있는 해변공원이에요. 입장료는 없고 종일 열려 있어요. 셰청에는 옌타이 진사탄 관광휴양구(烟台金沙滩旅游度假区)라는 이름으로 올라 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.dzplus.dzng.com/share/general/0/NEWS2356152TLBQODZDBSWMH",
+    "https://you.ctrip.com/sight/yantai170/s0-p3.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.259103,
+    37.573785
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "톈마 잔차오 (바다 위 산책 다리)",
+   "zh": "天马栈桥",
+   "addr": "黄渤海新区海滨路金沙滩公园内",
+   "area": "kaifaqu",
+   "cat": "sight",
+   "desc": "진사탄 해변에서 바다로 뻗은 산책용 다리예요. 입장료는 없고 종일 열려 있어요. 해 질 무렵에 가면 일몰과 다리 조명을 이어서 볼 수 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170/s0-p6.html",
+    "https://m.dzplus.dzng.com/share/general/0/NEWS2356152TLBQODZDBSWMH",
+    "https://www.sohu.com/a/773111029_121106991"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.18132,
+    37.583634
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "구두더징 (고래 조형물)",
+   "zh": "孤独的鲸",
+   "addr": "开发区海滨路9号(金沙滩海滨公园西侧)",
+   "area": "kaifaqu",
+   "cat": "sight",
+   "desc": "진사탄 모래사장에 묻힌 모양으로 세운 큰 고래 조형물이에요. 사진을 찍으러 많이 가는 곳이고, 입장료는 없고 종일 열려 있어요.",
+   "rating": 4.4,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170/s0-p3.html",
+    "https://www.sohu.com/a/773111029_121106991",
+    "https://www.sina.cn/news/detail/5315622602802988.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.229093,
+    37.575086
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "스광타 (바닷가 전망탑)",
+   "zh": "时光塔",
+   "addr": "黄渤海新区海滨路70号扬帆广场",
+   "area": "kaifaqu",
+   "cat": "sight",
+   "desc": "양판광장에 있는 높이 50m 탑이에요. 셰청에서 입장권이 49위안부터 팔리는데, 무료라고 적은 글도 있어서 가기 전에 확인이 필요해요.",
+   "rating": 4.4,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170/s0-p3.html",
+    "https://m.dzplus.dzng.com/share/general/0/NEWS2356152TLBQODZDBSWMH",
+    "https://m.yt.bendibao.com/tour/69905.shtm"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.221991,
+    37.575502
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "장위 카스터 주좡 (와이너리)",
+   "zh": "张裕卡斯特酒庄",
+   "addr": "",
+   "area": "kaifaqu",
+   "cat": "sight",
+   "desc": "장위(张裕) 와인 회사의 와이너리로 견학할 수 있어요. 셰청에서 입장권이 60위안부터 팔려요.",
+   "rating": 4.9,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170/s0-p2.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    121.178584,
+    37.575733
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "옌타이 융왕 멍러청 (이온몰)",
+   "zh": "烟台永旺梦乐城",
+   "addr": "福山区长江路120号",
+   "area": "kaifaqu",
+   "cat": "shop",
+   "desc": "창장루와 베이징난루가 만나는 곳에 있는 이온몰이에요. 카이파취에서 건물 면적이 가장 큰 쇼핑몰이고 식당가도 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.maigoo.com/top/430978.html",
+    "https://m.winshang.com/news699799.html",
+    "https://m.yt.bendibao.com/jieri/70441.shtm"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.1896,
+    37.56771
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "옌타이 카이파취 전화 쇼핑센터 (쇼핑몰·마트)",
+   "zh": "烟台开发区振华购物中心",
+   "addr": "福山区长江路160号星颐广场",
+   "area": "kaifaqu",
+   "cat": "shop",
+   "desc": "싱이광장에 있는 쇼핑몰로 2024년 12월 28일에 넓혀서 다시 열었어요. 1~5층이 매장이고 전화 슈퍼마켓과 3층 식당가가 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://finance.sina.com.cn/jjxw/2024-12-27/doc-ineavwnf2969162.shtml",
+    "https://news.iqilu.com/shandong/shandonggedi/20241227/5761137.shtml",
+    "https://m.map.360.cn/m/search/detail/pid=475ef0015d8ee008"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.242617,
+    37.56124
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "osm"
+  },
+  {
+   "ko": "완다광장 옌타이 카이파취점 (쇼핑몰)",
+   "zh": "万达广场(烟台开发区店)",
+   "addr": "福山区衡山路17号",
+   "area": "kaifaqu",
+   "cat": "shop",
+   "desc": "헝산루에 있는 쇼핑몰이에요. 한국식·조선족식 고기구이 식당이 여러 곳 들어와 있고, 영업시간은 10:00~22:00로 나와 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://yantai.city8.com/shopping/8d5ktz7fbv3zbd9ff8_address",
+    "https://m.map.360.cn/m/search/detail/pid=7f7a4847c81d8fe1"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.253878,
+    37.546515
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "푸산 저우랑 사오지 (푸산 닭구이 전문점)",
+   "zh": "福山周郎烧鸡",
+   "addr": "福山区城里街西首半坡路北(靠近西山路)",
+   "area": "kaifaqu",
+   "cat": "shop",
+   "desc": "푸산 사오지(福山烧鸡, 훈제 닭 요리)를 파는 가게예요. 옌타이 문화관광국 계정이 꼽은 곳이고, 푸하이루의 옌타이 완커광장(烟台万科广场)에도 매장이 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.sohu.com/a/920888445_121106991/"
+   ],
+   "conf": "1",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "차이윈청 예스 (개발구 야시장)",
+   "zh": "彩云城夜市",
+   "addr": "",
+   "area": "kaifaqu",
+   "cat": "night",
+   "desc": "개발구 차이윈청 주변에 서는 야시장이에요. 굴구이, 소라 구이, 궈바오러우(탕수육류), 옌타이 먼쯔를 팔고, 22·26번 버스를 타고 둥싱그룹(东星集团)역에서 내려 걸어가요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://news.qq.com/rain/a/20260707A0ALQI00",
+    "http://www.sd.news.cn/20230704/07104b43a6414da1bda2a596d9c2f0c6/c.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.265957,
+    37.562146
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "톈푸제 예스 (푸산 야시장)",
+   "zh": "天府街夜市",
+   "addr": "烟台市福山区天府街",
+   "area": "kaifaqu",
+   "cat": "night",
+   "desc": "푸산구 톈푸제에 서는 야시장이에요. 가리비·굴 구이, 고기 전병, 취두부를 팔고, 저녁 8시쯤 문을 닫는 노점이 많아서 일찍 가는 편이 좋아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://news.qq.com/rain/a/20260707A0ALQI00",
+    "http://www.sd.news.cn/20230704/07104b43a6414da1bda2a596d9c2f0c6/c.html"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "츠산 원취안 샤오전 (온천 리조트)",
+   "zh": "磁山温泉小镇",
+   "addr": "烟台市开发区长江路西首",
+   "area": "kaifaqu",
+   "cat": "massage",
+   "desc": "실내외 탕이 50개가 넘는 온천 시설이에요. 매일 9:00~21:00 열고, 실내 탕과 개인 탕은 17시 이후에 열며 개인 탕은 미리 예약해야 해요.",
+   "rating": 4.2,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170/134472.html",
+    "https://www.maigoo.com/top/449329.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.077068,
+    37.554446
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "웨러탕 원취안 주뎬 (일본식 온천 호텔)",
+   "zh": "悦乐汤温泉酒店",
+   "addr": "烟台市福山区福莱山街道长江路270号",
+   "area": "kaifaqu",
+   "cat": "massage",
+   "desc": "일본 온천을 주제로 한 가족형 온천 시설이에요. 온천탕, 암반욕, 한증 구역, 영화 관람실, 어린이 구역, 뷔페가 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.maigoo.com/top/436889.html",
+    "https://www.bang.cn/top10/125896.html"
+   ],
+   "conf": "1",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "젠싱 몐관 둥관루점 (펑라이 샤오몐집)",
+   "zh": "建兴面馆(东关路店)",
+   "addr": "蓬莱区东关路与育才街交叉口假日酒店对面",
+   "area": "penglai",
+   "cat": "food",
+   "desc": "아침과 점심에만 여는 펑라이 샤오몐집이에요. 샤오몐, 유탸오, 오리알을 많이 주문해요. 셰청 기준 1인 15위안 정도이고, 영업 시간은 04:30~13:30으로 나와 있어요.",
+   "rating": 4.6,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/food/yantai170/5465068-food.html",
+    "https://www.sohu.com/a/680848813_121124407",
+    "https://news.qq.com/rain/a/20260408A02P3U00"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.764807,
+    37.81084
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "왕푸루 펑라이 샤오몐 (샤오몐집)",
+   "zh": "王福禄蓬莱小面",
+   "addr": "蓬莱区登州街道黄海路69号42-43门市",
+   "area": "penglai",
+   "cat": "food",
+   "desc": "해산물 샤오몐, 성게 면, 가리비 면, 굴 면을 파는 샤오몐집이에요. 셰청 기준 1인 27위안 정도예요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://you.ctrip.com/food/yantai170/121270620.html",
+    "https://www.sohu.com/a/680848813_121124407",
+    "https://news.qq.com/rain/a/20231109A06U5200"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.778655,
+    37.811217
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "궁핑 몐관 (펑라이 샤오몐집)",
+   "zh": "公平面馆",
+   "addr": "蓬莱区黄海路76-73附近",
+   "area": "penglai",
+   "cat": "food",
+   "desc": "펑라이구 문화관광국 자료에 샤오몐집으로 실린 곳이에요. 가격과 영업 시간은 출처에 나오지 않아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sohu.com/a/680848813_121124407"
+   ],
+   "conf": "1",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "모즈커우 터써 차이관 펑라이거점 (해산물, 삼치 만두)",
+   "zh": "抹直口特色菜馆·海肠捞饭·大鲅鱼水饺(蓬莱阁店)",
+   "addr": "蓬莱区紫荆山街道沙浦路水城社区居委会东",
+   "area": "penglai",
+   "cat": "food",
+   "desc": "펑라이거 근처에 있는 해산물 식당이에요. 하이창 덮밥(海肠捞饭), 삼치 만두(鲅鱼水饺), 성게 달걀찜을 많이 주문해요. 셰청 기준 1인 72위안 정도예요.",
+   "rating": 4.7,
+   "ratingSrc": "携程",
+   "src": [
+    "https://gs.ctrip.com/html5/you/foods/168.html",
+    "https://news.qq.com/rain/a/20231109A06U5200",
+    "https://m.sohu.com/a/16230013_142150/"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "빈펑 하이셴 싱하이루점 (해산물, 손만두)",
+   "zh": "宾朋海鲜·特色美食·纯手工鲅鱼水饺(兴海路店)",
+   "addr": "蓬莱区兴海路327号",
+   "area": "penglai",
+   "cat": "food",
+   "desc": "삼치 만두, 성게 달걀찜, 하이창 덮밥을 파는 해산물 식당이에요. 셰청 기준 1인 89위안 정도이고 08:00~23:30에 열어요.",
+   "rating": 5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://gs.ctrip.com/html5/you/foods/fooddetail/170/97172585.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    120.780867,
+    37.820558
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "위마터우 스푸 (성게 만두, 삼치 만두)",
+   "zh": "渔码头食府",
+   "addr": "蓬莱区北关路135号（渤海大酒店北）",
+   "area": "penglai",
+   "cat": "food",
+   "desc": "펑라이구 문화관광국 자료에 성게 만두(海胆水饺)와 삼치 만두집으로 실린 식당이에요. 가격은 출처에 나오지 않아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sohu.com/a/680848813_121124407",
+    "https://news.qq.com/rain/a/20231109A06U5200"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "펑라이 판뎬 (호텔 식당, 삼치 만두)",
+   "zh": "蓬莱饭店",
+   "addr": "蓬莱区蓬莱阁街道蓬港路24号",
+   "area": "penglai",
+   "cat": "food",
+   "desc": "펑라이구 문화관광국 자료에 삼치 만두집으로 실린 호텔 식당이에요. 셰청에는 이 호텔의 해산물 뷔페(蓬莱饭店全季海鲜自助百汇)가 1인 102위안, 평점 4.4로 올라 있어요.",
+   "rating": 4.4,
+   "ratingSrc": "携程 (蓬莱饭店全季海鲜自助百汇)",
+   "src": [
+    "https://www.sohu.com/a/680848813_121124407",
+    "https://gs.ctrip.com/html5/you/foods/168.html",
+    "https://news.qq.com/rain/a/20231109A06U5200"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.746067,
+    37.822628
+   ],
+   "coordsys": "gcj02?",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "청창 카페 (성벽 아래 카페)",
+   "zh": "城墙咖啡",
+   "addr": "蓬莱阁景区西门城墙",
+   "area": "penglai",
+   "cat": "cafe",
+   "desc": "펑라이거 관광지 서문 성벽 쪽에 있는 카페예요. 커피 음료를 팔아요. 가격과 영업 시간은 출처에 나오지 않아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.sohu.com/a/906094626_121119244/",
+    "https://m.sohu.com/a/826074788_121119244/"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.752899,
+    37.825015
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "펑라이거 셴카뎬 (관광지 안 카페)",
+   "zh": "蓬莱阁仙咖殿",
+   "addr": "蓬莱阁景区内",
+   "area": "penglai",
+   "cat": "cafe",
+   "desc": "펑라이거 관광지 안에 있는 카페예요. 커피, 디저트, 기념품을 함께 팔아요. 가격과 영업 시간은 출처에 나오지 않아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://news.qq.com/rain/a/20231109A06U5200",
+    "https://m.sohu.com/a/826074788_121119244/"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.752899,
+    37.825015
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "펑라이거 (봉래각)",
+   "zh": "蓬莱阁",
+   "addr": "烟台市蓬莱区迎宾路59号",
+   "area": "penglai",
+   "cat": "sight",
+   "desc": "단야산 위에 있는 누각과 사당 건물군으로 5A급 관광지예요. 입장권은 100위안이고 08:00~17:00에 열어요. 케이블카는 셰청에 운영 중단으로 표시돼 있어요.",
+   "rating": 4.6,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170.html",
+    "https://www.dahepiao.com/lvyounews1/20250407508573.html",
+    "https://post.smzdm.com/p/a5xxmv9x/"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.752899,
+    37.825015
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "펑라이 수이청 (봉래수성, 명나라 수군 기지)",
+   "zh": "蓬莱水城",
+   "addr": "烟台市蓬莱区迎宾路59号蓬莱阁景区内",
+   "area": "penglai",
+   "cat": "sight",
+   "desc": "펑라이거 관광지 안에 있는 옛 수군 기지예요. 따로 파는 표는 없고 펑라이거 입장권으로 들어가요. 셰청에는 08:00~18:00, 입장 마감 17:00으로 나와 있어요.",
+   "rating": 4.6,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/yantai170/9843.html",
+    "https://news.qq.com/rain/a/20231109A06U5200"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.75436,
+    37.822672
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "싼셴산 풍경구 (삼선산)",
+   "zh": "三仙山风景区",
+   "addr": "烟台市蓬莱区蓬莱阁街道仙境路8号",
+   "area": "penglai",
+   "cat": "sight",
+   "desc": "명·청 양식 누각과 정원을 재현한 관광지예요. 셰청 입장권은 89위안부터예요. 2026년 여름(7월 9일~8월 29일)에는 21:30까지 야간 개장을 했어요.",
+   "rating": 4.6,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170.html",
+    "https://whlyj.yantai.gov.cn/col/col42217/art/2026/art_faf587d143b04beb8304a03fb26bbd62.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.783834,
+    37.821858
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "바셴궈하이 풍경구 (팔선과해)",
+   "zh": "八仙过海景区",
+   "addr": "烟台市蓬莱区海滨路9号",
+   "area": "penglai",
+   "cat": "sight",
+   "desc": "팔선 전설을 주제로 바다 위에 지은 5A급 관광지예요. 입장권은 70위안부터이고 07:30~17:30에 열어요.",
+   "rating": 4.4,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170.html",
+    "https://www.dahepiao.com/lvyounews1/20250609516045.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.775653,
+    37.825391
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "펑라이 어우러바오 해양극지세계 (수족관)",
+   "zh": "蓬莱欧乐堡海洋极地世界",
+   "addr": "烟台市蓬莱区海港路东88号",
+   "area": "penglai",
+   "cat": "sight",
+   "desc": "북극곰, 흰고래, 펭귄이 있는 4A급 수족관이에요. 돌고래·바다사자 공연은 11:30과 15:30에 있어요. 셰청 입장권은 149위안부터이고 09:00~17:00에 열어요.",
+   "rating": 4.5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/penglai2141968.html",
+    "https://www.dahepiao.com/lvyounews1/20250326507677.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.747686,
+    37.826654
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "어우러바오 멍환세계 (놀이공원)",
+   "zh": "欧乐堡梦幻世界",
+   "addr": "烟台市蓬莱区海市西路8号",
+   "area": "penglai",
+   "cat": "sight",
+   "desc": "7개 구역에 놀이기구 40여 종이 있는 놀이공원이에요. 셰청 입장권은 149위안부터예요. 2026년 여름(7월 11일~8월 23일)에는 20:00까지 열었어요.",
+   "rating": 4.4,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170.html",
+    "https://whlyj.yantai.gov.cn/col/col42217/art/2026/art_faf587d143b04beb8304a03fb26bbd62.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.790262,
+    37.815492
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "펑라이 셴다오 (봉래선도)",
+   "zh": "蓬莱仙岛",
+   "addr": "烟台市蓬莱区蓬莱阁街道仙境路8号",
+   "area": "penglai",
+   "cat": "sight",
+   "desc": "싼셴산 풍경구 안에 있는 세 구역 중 하나예요. 따로 표를 사지 않고 싼셴산 입장권으로 들어가요.",
+   "rating": 4.5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170/1702933.html",
+    "http://www.mafengwo.cn/poi/33606440.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.78177,
+    37.821401
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "치지광 구리 (척계광 고향 마을, 패방·사당)",
+   "zh": "戚继光故里",
+   "addr": "烟台市蓬莱区钟楼西路",
+   "area": "penglai",
+   "cat": "sight",
+   "desc": "명나라 장수 척계광의 패방과 사당이 있는 옛 시가지 구역이에요. 09:00~17:00에 열어요. 입장료는 출처마다 25~50위안으로 달라서 현장에서 확인해야 해요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.meet99.com/jingdian-qijiguangguli.html",
+    "https://yantai.cncn.com/jingdian/qijiguangguli/",
+    "https://news.qq.com/rain/a/20231109A06U5200"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.753344,
+    37.810737
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "쥔딩 주좡 (와이너리)",
+   "zh": "君顶酒庄",
+   "addr": "烟台市蓬莱区君顶大道1号",
+   "area": "penglai",
+   "cat": "sight",
+   "desc": "지하 와인 저장고와 시음실이 있는 4A급 와이너리예요. 입장권은 72위안부터이고 08:00~17:00에 열어요.",
+   "rating": 4.3,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/yantai170/135922.html",
+    "https://www.sohu.com/a/985463110_121124407"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.83747,
+    37.748455
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "룽다이 주좡 (라피트 와이너리)",
+   "zh": "瓏岱酒庄",
+   "addr": "",
+   "area": "penglai",
+   "cat": "sight",
+   "desc": "라피트 그룹이 다신뎬진 추산 계곡에서 운영하는 와이너리예요. 예약해야 들어갈 수 있고, 방문 일정에 와인 3종 시음이 들어 있어요. 09:00~12:00, 14:00~17:00에 열어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://lafite.com/?p=1010",
+    "https://news.qq.com/rain/a/20231109A06U5200"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "바오룽 하이상셴제 (상점·먹거리 거리)",
+   "zh": "宝龙海上仙街",
+   "addr": "烟台市蓬莱区海滨路6号",
+   "area": "penglai",
+   "cat": "shop",
+   "desc": "바오룽광장에 있는 상점 거리예요. 지역 간식, 디저트, 수공예품, 의류 매장이 있고 저녁에 야시장이 서요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://whlyj.yantai.gov.cn/col/col42217/art/2026/art_faf587d143b04beb8304a03fb26bbd62.html",
+    "https://news.qq.com/rain/a/20231109A06U5200"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.768892,
+    37.817509
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "하이칭 야시장",
+   "zh": "海情夜市",
+   "addr": "烟台市蓬莱区北关路133号（海情广场南门）",
+   "area": "penglai",
+   "cat": "night",
+   "desc": "하이칭광장 남문 앞에 서는 야시장이에요. 꼬치구이, 해산물, 튀김 꼬치, 디저트, 찬 음료를 팔아요. 영업 시간은 출처에 나오지 않아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://whlyj.yantai.gov.cn/col/col42217/art/2026/art_faf587d143b04beb8304a03fb26bbd62.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    120.761154,
+    37.817991
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "mall",
+   "coordApprox": true
+  },
+  {
+   "ko": "펑라이 바셴궈하이 국제관광리조트 (야경 산책)",
+   "zh": "蓬莱八仙过海国际旅游度假区",
+   "addr": "",
+   "area": "penglai",
+   "cat": "night",
+   "desc": "바셴궈하이 풍경구 주변 해안 구역이에요. 입장료가 없고, 셰청의 옌타이 야간 관광 순위 1위에 올라 있어요.",
+   "rating": 4.6,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/yantai170.html"
+   ],
+   "conf": "1",
+   "lnglat": [
+    120.775653,
+    37.825391
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "신양 판좡 (양마다오 해산물 식당)",
+   "zh": "鑫阳饭庄",
+   "addr": "",
+   "area": "muping_ymd",
+   "cat": "food",
+   "desc": "양마다오에서 현지 사람이 자주 간다고 소개된 해산물 식당이에요. 삼치 물만두와 하이창 덮밥(개불 덮밥)을 많이 시키고, 한 글에는 1인당 약 80위안이라고 적혀 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sohu.com/a/1007307665_122716239",
+    "https://www.sohu.com/a/903131464_122066679"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "양마다오 (섬 관광지)",
+   "zh": "养马岛",
+   "addr": "烟台市牟平区天马路",
+   "area": "muping_ymd",
+   "cat": "sight",
+   "desc": "무핑구 앞바다의 섬으로 다리로 이어져 있고 입장료가 없어요. 약 18km 순환 도로를 따라 광장, 암초 해안, 해수욕장을 돌아봐요. 옌타이역에서 617번 버스로 약 1시간 걸려요.",
+   "rating": 4.3,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/170/10465.html",
+    "https://www.sohu.com/a/1007307665_122716239"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.619353,
+    37.466232
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "톈마광장 (양마다오 입구 광장)",
+   "zh": "天马广场",
+   "addr": "",
+   "area": "muping_ymd",
+   "cat": "sight",
+   "desc": "양마다오 입구에 있는 광장이에요. 높이 30m 말 조각상과 진시황 동순 부조가 있고, 해안 자전거 길이 여기서 시작돼요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sohu.com/a/1007307665_122716239",
+    "https://www.sohu.com/a/903131464_122066679",
+    "https://www.163.com/dy/article/K6HCC55T05565JWF.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.612775,
+    37.454007
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "장다오 (양마다오 뒷바다 작은 섬)",
+   "zh": "獐岛",
+   "addr": "",
+   "area": "muping_ymd",
+   "cat": "sight",
+   "desc": "양마다오 북쪽 허우하이에 있는 작은 섬으로 붉은 나무 다리로 본섬과 이어져요. 암초 해안을 걸으며 구경하고, 물이 빠지면 바다 동굴이 보이며 조개를 주울 수 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sohu.com/a/1007307665_122716239",
+    "https://www.sohu.com/a/903131464_122066679",
+    "https://m.ctrip.com/webapp/you/sight/170/10465.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.653581,
+    37.484094
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "친펑야 (양마다오 절벽 전망대)",
+   "zh": "秦风崖",
+   "addr": "",
+   "area": "muping_ymd",
+   "cat": "sight",
+   "desc": "진시황 석상과 말 조각이 있는 절벽이에요. 일출을 보기 좋은 자리로 소개돼 있고, 2025년에 전망 산책로가 새로 생겼어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.sohu.com/a/1007307665_122716239",
+    "https://www.163.com/dy/article/K6HCC55T05565JWF.html",
+    "https://www.sohu.com/a/903131464_122066679"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.60691,
+    37.465939
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "쿤위산 국가삼림공원 (산·숲 관광지)",
+   "zh": "昆嵛山国家森林公园",
+   "addr": "烟台市牟平区东南20公里处昆嵛山林场",
+   "area": "muping_ymd",
+   "cat": "sight",
+   "desc": "무핑구 동남쪽의 산과 숲 관광지예요. 우란쓰, 주룽츠, 옌샤둥, 타이보딩을 차례로 돌아봐요. 해마다 12월~2월은 산을 닫는 기간이라 옌샤둥 구역만 열어요.",
+   "rating": 4.3,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/yantai170/9858.html",
+    "https://weibo.com/2/detail/comos:nkevari8002137",
+    "https://m.yt.bendibao.com/tour/51668.shtm"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.736067,
+    37.258514
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "우란쓰 (쿤위산 절터 계곡)",
+   "zh": "无染寺",
+   "addr": "",
+   "area": "muping_ymd",
+   "cat": "sight",
+   "desc": "쿤위산 안에 있는 옛 절 구역이에요. 현지 안내 글과 방문 후기에 입장료 50위안으로 적혀 있고, 12월~2월에는 문을 닫아요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.yt.bendibao.com/tour/51668.shtm",
+    "https://m.ctrip.com/webapp/you/sight/yantai170/9858.html",
+    "https://weibo.com/2/detail/comos:nkevari8002137"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.771662,
+    37.221871
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "osm"
+  },
+  {
+   "ko": "옌샤둥 (쿤위산 도교 유적)",
+   "zh": "烟霞洞",
+   "addr": "",
+   "area": "muping_ymd",
+   "cat": "sight",
+   "desc": "쿤위산에 있는 도교 전진교 유적이에요. 겨울에 산을 닫는 기간에도 열고, 그때 운영 시간은 8:00~16:30(입장 마감 15:30)이에요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://weibo.com/2/detail/comos:nkevari8002137",
+    "https://m.yt.bendibao.com/tour/51668.shtm"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.729781,
+    37.291519
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "룽후 푸티 상예제 (바닷가 상점가)",
+   "zh": "龙湖葡醍商业街",
+   "addr": "烟台市牟平区滨海东路653号",
+   "area": "muping_ymd",
+   "cat": "shop",
+   "desc": "룽후 푸티하이완 단지에 딸린 바닷가 상점가예요. 무핑식 꼬치구이집, 훠궈집, 카페가 모여 있어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_ad34b7a5e35f4ef091acbae99f2fd65e.html",
+    "https://m.city8.com/yantai/cater/8dcv3t7f9g12b97ee5"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.596871,
+    37.433387
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "시관 예스 (무핑 야시장)",
+   "zh": "西关夜市",
+   "addr": "烟台市牟平区政府大街755号",
+   "area": "muping_ymd",
+   "cat": "night",
+   "desc": "무핑구 시내의 야시장이에요. 마늘 당면 가리비, 해파리탕, 옌타이 먼쯔, 무핑식 꼬치구이를 팔고, 오후 5시 이후에 노점이 차례로 문을 열어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_ad34b7a5e35f4ef091acbae99f2fd65e.html",
+    "https://news.qq.com/rain/a/20260707A0ALQI00"
+   ],
+   "conf": "2+",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "쿤룽 원취안 (온천·물놀이 시설)",
+   "zh": "崑龙温泉",
+   "addr": "烟台市牟平区龙泉镇汉河东路8号",
+   "area": "muping_ymd",
+   "cat": "massage",
+   "desc": "무핑구 룽취안진에 있는 온천으로 실내외 탕 40여 개와 어린이 물놀이 시설이 있어요. 표 판매 사이트에는 9:00~20:00 운영으로 적혀 있고, 2024년 10월 가격표의 온천+물놀이 성인 요금은 135위안이었어요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.maigoo.com/top/449329.html",
+    "https://www.dahepiao.com/lvyounews1/20241016492014.html",
+    "https://touch.piao.qunar.com/touch/detail.htm?id=475754"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.776945,
+    37.329484
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "라오판 위자러 (어촌 해산물 식당)",
+   "zh": "老范渔家乐",
+   "addr": "南长岛镇乐园村484号(长山路公安局向下走50米)",
+   "area": "changdao",
+   "cat": "food",
+   "desc": "난창산다오에 있는 어촌 해산물 식당이에요. 찐 게와 찐 새우를 많이 주문해요. 셰청 기준 1인 105위안 정도예요.",
+   "rating": 5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/restaurantlist/penglai2141968.html",
+    "https://gs.ctrip.com/html5/you/foods/2141968.html"
+   ],
+   "conf": "1",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
+  },
+  {
+   "ko": "창다오 난베이창산 관광지 (장도 통합 입장권 구역)",
+   "zh": "长岛南北长山旅游景区",
+   "addr": "",
+   "area": "changdao",
+   "cat": "sight",
+   "desc": "주장야, 웨야완, 린하이, 펑산, 셴징위안, 왕푸자오를 한 장의 표로 도는 5A급 관광지예요. 셰청 입장권은 129위안부터예요.",
+   "rating": 4.5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/penglai2141968.html",
+    "https://touch.piao.qunar.com/touch/detail_1479098707.html",
+    "https://you.ctrip.com/travels/china110000/4168404.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.738282,
+    37.944603
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "주장야 (구장애, 해식 절벽)",
+   "zh": "九丈崖",
+   "addr": "",
+   "area": "changdao",
+   "cat": "sight",
+   "desc": "베이창산다오 북쪽에 있는 높이 약 69.7m의 해식 절벽이에요. 웨야완에서 셔틀로 9분, 걸어서 약 30분 걸리고 셔틀 요금은 20위안이에요.",
+   "rating": 4.7,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/penglai2141968.html",
+    "https://you.ctrip.com/travels/china110000/4168404.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.690256,
+    37.989491
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "웨야완 공원 (월아만, 조약돌 해변)",
+   "zh": "月牙湾公园",
+   "addr": "",
+   "area": "changdao",
+   "cat": "sight",
+   "desc": "베이창산다오 북쪽 끝에 있는 길이 약 1km의 조약돌 해변이에요. 안에 물범 체험관이 있고 먹이 한 봉지는 20위안이에요.",
+   "rating": 4.5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/penglai2141968.html",
+    "https://you.ctrip.com/travels/china110000/4168404.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.716402,
+    37.985951
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "펑산 린하이 (봉산·임해, 황해·보하이 경계선)",
+   "zh": "烽山林海",
+   "addr": "长岛长元路464号",
+   "area": "changdao",
+   "cat": "sight",
+   "desc": "난창산다오 남쪽에 있는 펑산과 린하이 두 공원이에요. 린하이 남쪽 끝 창산웨이에서 황해와 보하이의 경계선을 볼 수 있어요. 구내 셔틀 왕복은 20위안이에요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://gs.ctrip.com/html5/you/sight/170/17627.html",
+    "https://you.ctrip.com/travels/china110000/4168404.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.753164,
+    37.903564
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "다헤이산다오 (대흑산도)",
+   "zh": "大黑山岛",
+   "addr": "",
+   "area": "changdao",
+   "cat": "sight",
+   "desc": "창다오에서 배로 가는 4A급 섬이에요. 섬 북쪽 끝 룽좌산에 절벽이 1km 넘게 이어져요.",
+   "rating": 4.6,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/penglai2141968.html",
+    "https://www.yjldp.com/article-mobile-do-detail-id-16589.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.617892,
+    37.964933
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "펑창 커강 (창다오행 여객선 터미널)",
+   "zh": "蓬长客港",
+   "addr": "烟台市蓬莱区海港路11号",
+   "area": "changdao",
+   "cat": "sight",
+   "desc": "펑라이에서 창다오로 가는 배를 타는 터미널이에요. 일반 배는 45위안, 고급 배는 60위안이고 약 45분 걸려요. 첫 배는 06:30, 마지막 배는 18:30이에요. 표를 살 때와 탈 때 신분증이 필요해요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://you.ctrip.com/travels/china110000/4168404.html",
+    "https://www.yjldp.com/article-mobile-do-detail-id-16589.html",
+    "https://bus.ctrip.com/ship/penglai-changdao"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.74038,
+    37.83139
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "osm"
+  },
+  {
+   "ko": "룽커우 난산 관광지구 (대불·사찰)",
+   "zh": "龙口南山旅游景区",
+   "addr": "烟台市龙口市东江街道南山村",
+   "area": "far",
+   "cat": "sight",
+   "desc": "룽커우에 있는 5A급 관광지로 난산 대불이 있어요. 입장권은 120위안부터이고, 평일 7:30~17:00(입장 마감 16:00), 주말 7:30~16:30(입장 마감 15:30)에 열어요.",
+   "rating": 4.4,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/longkou1567/10596.html",
+    "https://you.ctrip.com/sight/yantai170/s0-p2.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.476198,
+    37.563779
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "머우스 좡위안 (옛 지주 저택)",
+   "zh": "牟氏庄园",
+   "addr": "烟台市栖霞市庄园路",
+   "area": "far",
+   "cat": "sight",
+   "desc": "치샤에 있는 청나라 때 지주 집안의 대저택이에요. 입장권은 60위안부터이고 8:00부터 17:00~17:30까지 열어요(계절에 따라 다름).",
+   "rating": 4.4,
+   "ratingSrc": "携程",
+   "src": [
+    "https://gs.ctrip.com/html5/you/sight/qixia1445082/9872.html",
+    "https://www.dahepiao.com/lvyounews1/20220418266768.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.833355,
+    37.319014
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "타이쉬궁 (도교 사원)",
+   "zh": "太虚宫",
+   "addr": "烟台市栖霞市迎宾路33号",
+   "area": "far",
+   "cat": "sight",
+   "desc": "치샤 시내에 있는 4A급 도교 사원이에요. 현지 안내 글에는 7:30~17:30 운영으로 적혀 있고, 입장료는 출처마다 달라서 가기 전에 확인해야 해요.",
+   "rating": 4.5,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.yt.bendibao.com/tour/43849.shtm",
+    "https://gs.ctrip.com/html5/you/place/1445082.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.836518,
+    37.342586
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "자오위안 황금박물관",
+   "zh": "招远黄金博物馆",
+   "addr": "烟台市招远市玲珑镇欧家夼村东",
+   "area": "far",
+   "cat": "sight",
+   "desc": "금 산지 자오위안에 있는 금 채굴·제련 박물관이에요. 입장권은 48위안부터이고 9:30~16:30(입장 마감 15:30)에 열어요.",
+   "rating": 4.4,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.ctrip.com/webapp/you/sight/zhaoyuan1352/1412126.html",
+    "https://m.yt.bendibao.com/tour/51733.shtm"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.48102,
+    37.442886
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "타오진 샤오전 (사금 채취 체험 마을)",
+   "zh": "淘金小镇",
+   "addr": "烟台市招远市玲珑镇欧家夼村东",
+   "area": "far",
+   "cat": "sight",
+   "desc": "황금박물관 바로 북쪽에 붙어 있는 금 채취 주제 마을이에요. 박물관과 함께 묶어서 돌아보는 곳이에요.",
+   "rating": 4.2,
+   "ratingSrc": "携程",
+   "src": [
+    "https://m.yt.bendibao.com/tour/51733.shtm",
+    "https://m.ctrip.com/webapp/you/sight/zhaoyuan1352/140835.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.47432,
+    37.446934
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "osm"
+  },
+  {
+   "ko": "뤄산 국가삼림공원",
+   "zh": "罗山国家森林公园",
+   "addr": "烟台市招远市玲珑镇欧家夼村北",
+   "area": "far",
+   "cat": "sight",
+   "desc": "자오위안 타오진 샤오전 북쪽에 있는 산림 공원이에요. 셰청 기준 입장권은 46위안부터예요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://m.yt.bendibao.com/tour/51724.shtm",
+    "https://m.ctrip.com/webapp/you/sight/zhaoyuan1352/140835.html"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    120.478318,
+    37.470399
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "하이양 완미 해수욕장 (만 미터 해변)",
+   "zh": "海阳万米海滩浴场",
+   "addr": "烟台市海阳市海景路77号",
+   "area": "far",
+   "cat": "sight",
+   "desc": "하이양에 있는 긴 모래 해변이에요. 셰청에는 연중 온종일 열려 있다고 적혀 있고, 이용 후기에는 무료라고 나와요.",
+   "rating": 4.7,
+   "ratingSrc": "携程",
+   "src": [
+    "https://you.ctrip.com/sight/haiyang1188/9852.html",
+    "https://m.sohu.com/a/1032966200_121106991/"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.194606,
+    36.686796
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  },
+  {
+   "ko": "롄리다오 (하이양 인공 섬)",
+   "zh": "连理岛",
+   "addr": "烟台市海阳市旅游度假区阳瑞路1号",
+   "area": "far",
+   "cat": "sight",
+   "desc": "하이양 관광 휴양구 앞바다에 있는 섬 관광지예요. 표 판매 사이트에는 30위안부터, 8:00~17:00 운영으로 적혀 있고, 겨울(12월~4월)에는 열지 않는다는 안내도 있어서 가기 전에 확인해야 해요.",
+   "rating": null,
+   "ratingSrc": "",
+   "src": [
+    "https://www.dahepiao.com/lvyounews1/20250108501346.html",
+    "http://yt.bendibao.com/tour/2021311/51767.shtm",
+    "https://www.tuniu.com/menpiao/2102100"
+   ],
+   "conf": "2+",
+   "lnglat": [
+    121.195699,
+    36.661915
+   ],
+   "coordsys": "gcj02",
+   "coordSrc": "ctrip"
+  }
+ ]
+}

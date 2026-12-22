@@ -67,7 +67,7 @@ def to_gcj(ll, sys_):
         lng, lat = wgs2gcj(lng, lat)
     elif s.startswith('bd'):
         lng, lat = bd2gcj(lng, lat)
-    if not (120.5 < lng < 121.8 and 36.5 < lat < 38.1):
+    if not (119.5 < lng < 122.0 and 36.0 < lat < 38.6):
         return None
     return [round(lng, 5), round(lat, 5)]
 
@@ -130,6 +130,14 @@ def add(p):
     k = norm(p['zh'])
     if not k:
         return
+    if k not in seen and '·' in p['zh']:
+        # 긴 이름의 첫 마디(+지점명)가 이미 있는 곳이면 같은 곳으로 본다
+        first = p['zh'].split('·')[0].strip()
+        m = re.search(r'\(([^()]*)\)\s*$', p['zh'])
+        for alt in ([norm(first + m.group(1))] if m else []) + [norm(first)]:
+            if alt in seen and (alt != norm(first) or '(' not in seen[alt]['zh']):
+                k = alt
+                break
     if k in seen:
         o = seen[k]
         for f in ('rating', 'ratingSrc', 'addr', 'phone', 'hours', 'll'):
@@ -171,12 +179,20 @@ for p in load('plan_extra.json', []):
     add(p)
 
 # 3) 지역별 조사
+GEO = load('geo_cache.json', {})
 for p in load('area_places.json', {'places': []})['places']:
     zh = clean_zh(p.get('zh'))
-    ll = to_gcj(p.get('lnglat'), p.get('coordsys'))
-    add({'ko': p['ko'], 'zh': zh, 'addr': p.get('addr') or '', 'area': p.get('area') or (area_by_ll(ll) if ll else ''), 'cat': p.get('cat') or 'other',
+    ll, approx = to_gcj(p.get('lnglat'), p.get('coordsys')), bool(p.get('coordApprox'))
+    g = GEO.get(p.get('zh'))
+    if not ll and g:
+        ll, approx = to_gcj(g[:2], 'wgs84'), bool(g[3])
+    kw = ''
+    if zh.count('·') >= 2:  # 여행 사이트식 긴 이름은 첫 마디와 지점명만 검색어로 쓴다
+        m = re.search(r'\(([^()]*)\)\s*$', zh)
+        kw = zh.split('·')[0].strip() + (' ' + m.group(1) if m else '')
+    add({'kw': kw, 'ko': p['ko'], 'zh': zh, 'addr': p.get('addr') or '', 'area': p.get('area') or (area_by_ll(ll) if ll else ''), 'cat': p.get('cat') or 'other',
          'desc': p.get('desc') or '', 'note': '' if p.get('conf') == '2+' else '소개한 곳이 하나뿐이에요. 가기 전에 영업을 확인해요.',
-         'rating': p.get('rating'), 'ratingSrc': p.get('ratingSrc') or '', 'll': ll, 'approx': bool(p.get('coordApprox'))})
+         'rating': p.get('rating'), 'ratingSrc': p.get('ratingSrc') or '', 'll': ll, 'approx': approx})
 
 # 4) 약국·병원
 # 좌표(WGS84): 병원은 OSM에서 찾은 값, 약국은 주소의 거리·번지로 잡은 대략 위치

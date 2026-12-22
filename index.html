@@ -123,7 +123,7 @@ const st = Object.assign({cat: 'all', q: ''}, ls('yp-st') || {});
 const BYID = Object.fromEntries(PLACES.map(p => [p.id, p]));
 
 // 검색어: 괄호를 띄어쓰기로 바꿔 가게 이름과 지점명을 함께 넣어요
-const kw = p => p.zh.replace(/[()（）]/g, ' ').replace(/\s+/g, ' ').trim();
+const kw = p => (p.kw || p.zh).replace(/[()（）]/g, ' ').replace(/\s+/g, ' ').trim();
 const amapUrl = p => 'https://uri.amap.com/search?keyword=' + encodeURIComponent(kw(p)) + '&city=370600&src=yantai-map&callnative=1';
 const dpWeb = p => 'https://m.dianping.com/shoplist/148/search?from=m_search&keyword=' + encodeURIComponent(kw(p));
 const dpApp = p => 'dianping://searchshoplist?keyword=' + encodeURIComponent(kw(p));

@@ -97,7 +97,11 @@
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf",
     "https://yantai.city8.com/healthcare/8d8jex7fbmv5b75747",
     "https://www.chahaoba.com/0535-6263078"
-   ]
+   ],
+   "area": "zhifu_mall",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "옌타이 궈야오 대약방 (国药 계열 약국)",
@@ -112,7 +116,11 @@
     "https://u.shm.com.cn/2023-12/27/content_5372546.html",
     "https://u.shm.com.cn/2023-02/28/content_5321977.html",
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "zhifu_mall",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "옌시탕 칭산제점 (燕喜堂 약국, 위황딩병원 옆 거리)",
@@ -127,7 +135,11 @@
     "https://u.shm.com.cn/2023-12/27/content_5372546.html",
     "https://u.shm.com.cn/2023-02/28/content_5321977.html",
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "zhifu_mall",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "옌타이 룬야오 대약방 (润药 약국)",
@@ -142,7 +154,11 @@
     "https://u.shm.com.cn/2023-12/27/content_5372546.html",
     "https://u.shm.com.cn/2023-02/28/content_5321977.html",
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "zhifu_mall",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "더신항 후이유 대약방 (德信行惠友 약국)",
@@ -156,7 +172,11 @@
    "src": [
     "https://u.shm.com.cn/2023-12/27/content_5372546.html",
     "https://u.shm.com.cn/2023-02/28/content_5321977.html"
-   ]
+   ],
+   "area": "zhifu_mall",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "중이스자 위황딩점 (中医世家 약국, 위황딩병원 옆 거리)",
@@ -169,7 +189,11 @@
    "desc": "위황딩병원 옆 庆善街에 있는 체인 약국이에요. 穆峰达 취급 자료는 없어서 물어봐야 해요. 주소는 옌타이시 정부 사이트에 있는 소매약국 목록(2021년 4월 작성 PDF)에서 가져왔어요. 이전하거나 폐업했을 수 있어요.",
    "src": [
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "zhifu_mall",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "리젠 약국 베이다제점 (立健 약국, 위황딩병원 옆 거리)",
@@ -182,7 +206,11 @@
    "desc": "庆善街에 있는 산둥 체인 立健의 지점이에요. 穆峰达 취급 자료는 없어서 물어봐야 해요. 주소는 옌타이시 정부 사이트에 있는 소매약국 목록(2021년 4월 작성 PDF)에서 가져왔어요. 이전하거나 폐업했을 수 있어요.",
    "src": [
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "zhifu_mall",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "수위핑민 대약방 제팡루점 (漱玉平民 약국, 옌타이산병원이 있는 거리)",
@@ -195,7 +223,11 @@
    "desc": "옌타이산병원(解放路91号)과 같은 解放路에 있는 체인 지점이에요. 穆峰达 취급 자료는 없어서 물어봐야 해요. 주소는 옌타이시 정부 사이트에 있는 소매약국 목록(2021년 4월 작성 PDF)에서 가져왔어요. 이전하거나 폐업했을 수 있어요.",
    "src": [
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "zhifu_old",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "옌시탕 제팡루점 (燕喜堂 약국, 解放路)",
@@ -208,7 +240,11 @@
    "desc": "解放路에 있는 옌타이 체인 지점이에요. 穆峰达 취급 자료는 없어서 물어봐야 해요. 주소는 옌타이시 정부 사이트에 있는 소매약국 목록(2021년 4월 작성 PDF)에서 가져왔어요. 이전하거나 폐업했을 수 있어요.",
    "src": [
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "zhifu_old",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "리젠 약국 바이야오탕점 (立健 약국, 解放路)",
@@ -221,7 +257,11 @@
    "desc": "解放路에 있는 立健 지점이에요. 穆峰达 취급 자료는 없어서 물어봐야 해요. 주소는 옌타이시 정부 사이트에 있는 소매약국 목록(2021년 4월 작성 PDF)에서 가져왔어요. 이전하거나 폐업했을 수 있어요.",
    "src": [
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "zhifu_old",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "중이스자 난다제 중심점 (中医世家 약국, 南大街)",
@@ -234,7 +274,11 @@
    "desc": "시내 중심 도로 南大街에 있는 체인 지점이에요. 穆峰达 취급 자료는 없어서 물어봐야 해요. 주소는 옌타이시 정부 사이트에 있는 소매약국 목록(2021년 4월 작성 PDF)에서 가져왔어요. 이전하거나 폐업했을 수 있어요.",
    "src": [
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "zhifu_mall",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "리젠 약국 베이마루점 (立健 약국, 北马路)",
@@ -247,7 +291,11 @@
    "desc": "北马路에 있는 立健 지점이에요. 穆峰达 취급 자료는 없어서 물어봐야 해요. 주소는 옌타이시 정부 사이트에 있는 소매약국 목록(2021년 4월 작성 PDF)에서 가져왔어요. 이전하거나 폐업했을 수 있어요.",
    "src": [
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "zhifu_old",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "옌시탕 베이마루 지점 (燕喜堂 약국, 北马路)",
@@ -260,7 +308,11 @@
    "desc": "등록명은 烟台燕喜堂医药连锁有限公司二百三十一店이에요. 지도 앱에 나오는 지점명은 다를 수 있어요. 穆峰达 취급 자료는 없어요. 주소는 옌타이시 정부 사이트에 있는 소매약국 목록(2021년 4월 작성 PDF)에서 가져왔어요. 이전하거나 폐업했을 수 있어요.",
    "src": [
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "zhifu_old",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "수위핑민 대약방 푸첸점 (漱玉平民 약국, 라이산구)",
@@ -273,7 +325,11 @@
    "desc": "라이산구에 있는 체인 지점이에요. 穆峰达 취급 자료는 없어서 물어봐야 해요. 주소는 옌타이시 정부 사이트에 있는 소매약국 목록(2021년 4월 작성 PDF)에서 가져왔어요. 이전하거나 폐업했을 수 있어요.",
    "src": [
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "laishan",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "리젠 약국 라이산 완샹청 1점 (立健 약국, 라이산구)",
@@ -286,7 +342,11 @@
    "desc": "라이산구에 있는 立健 지점이에요. 穆峰达 취급 자료는 없어서 물어봐야 해요. 주소는 옌타이시 정부 사이트에 있는 소매약국 목록(2021년 4월 작성 PDF)에서 가져왔어요. 이전하거나 폐업했을 수 있어요.",
    "src": [
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "laishan",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "수위핑민 대약방 창장루점 (漱玉平民 약국, 개발구)",
@@ -299,7 +359,11 @@
    "desc": "개발구 长江路에 있는 체인 지점이에요. 穆峰达 취급 자료는 없어서 물어봐야 해요. 주소는 옌타이시 정부 사이트에 있는 소매약국 목록(2021년 4월 작성 PDF)에서 가져왔어요. 이전하거나 폐업했을 수 있어요.",
    "src": [
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "kaifaqu",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "리젠 약국 개발구 타이산루 매장 (立健 약국, 개발구)",
@@ -312,7 +376,11 @@
    "desc": "정부 목록에 지점명 없이 山东立健药店连锁有限公司로 올라 있는 개발구 매장이에요. 穆峰达 취급 자료는 없어요. 주소는 옌타이시 정부 사이트에 있는 소매약국 목록(2021년 4월 작성 PDF)에서 가져왔어요. 이전하거나 폐업했을 수 있어요.",
    "src": [
     "https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/717b85984937444799370bf5b23b3db6.pdf?fileName=717b85984937444799370bf5b23b3db6.pdf"
-   ]
+   ],
+   "area": "kaifaqu",
+   "lnglat": null,
+   "coordsys": null,
+   "coordSrc": null
   },
   {
    "ko": "옌타이 위황딩병원 (옌타이에서 가장 큰 종합병원, 내분비과)",
@@ -325,8 +393,16 @@
    "desc": "병원이에요. 처방전을 받는 경로예요. 지역 언론이 '双通道' 지정 의료기관으로 이름을 들었어요. 이 병원이 穆峰达를 처방하는지, 여권만 가진 외국인이 접수할 수 있는지는 확인하지 못했어요. 주소와 전화는 2019~2020년 영문 자료 기준이에요.",
    "src": [
     "https://u.shm.com.cn/2023-12/27/content_5372546.html",
-    "https://regional.chinadaily.com.cn/shandong/2020-02/19/c_452822_5.htm"
-   ]
+    "https://regional.chinadaily.com.cn/shandong/2020-02/19/c_452822_5.htm",
+    "https://www.openstreetmap.org/way/550229901"
+   ],
+   "area": "zhifu_mall",
+   "lnglat": [
+    121.384322,
+    37.5344176
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "OpenStreetMap Nominatim, https://www.openstreetmap.org/way/550229901"
   },
   {
    "ko": "옌타이산병원 (종합병원, 解放路)",
@@ -339,21 +415,37 @@
    "desc": "병원이에요. 지역 언론이 '双通道' 지정 의료기관으로 이름을 들었어요. 穆峰达 처방 여부와 외국인 접수 절차는 확인하지 못했어요. 주소와 전화는 2018년 자료 기준이에요.",
    "src": [
     "https://u.shm.com.cn/2023-12/27/content_5372546.html",
-    "https://govt.chinadaily.com.cn/s/201803/30/WS5cb58ebf498e079e6801dbc5/yantaishan-hospital.html"
-   ]
+    "https://govt.chinadaily.com.cn/s/201803/30/WS5cb58ebf498e079e6801dbc5/yantaishan-hospital.html",
+    "https://www.openstreetmap.org/way/1120789380"
+   ],
+   "area": "zhifu_old",
+   "lnglat": [
+    121.399218,
+    37.54243
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "OpenStreetMap Nominatim, https://www.openstreetmap.org/way/1120789380"
   },
   {
    "ko": "위황딩병원 라이산 원구 (체중관리센터가 있는 분원)",
    "zh": "烟台毓璜顶医院莱山院区",
-   "addr": "",
+   "addr": "烟台市莱山区凤凰西路",
    "phone": "",
    "hours": "",
    "kind": "hospital",
    "level": "ask",
-   "desc": "병원이에요. 2026년 8월 기사에 이 원구의 '健康体重管理中心'(건강체중관리센터)에 내분비과 의사가 참여한다고 나와요. 기사에 주소, 진료 시간, 약 이름은 없어요.",
+   "desc": "병원이에요. 2026년 8월 기사에 이 원구의 '健康体重管理中心'(건강체중관리센터)에 내분비과 의사가 참여한다고 나와요. 기사에 주소, 진료 시간, 약 이름은 없어요. 도로명(凤凰西路)과 좌표는 OpenStreetMap에서 가져왔고 번지는 없어요.",
    "src": [
-    "https://www.163.com/dy/article/L3IFPQSN0514TTO1.html"
-   ]
+    "https://www.163.com/dy/article/L3IFPQSN0514TTO1.html",
+    "https://www.openstreetmap.org/way/1087228618"
+   ],
+   "area": "laishan",
+   "lnglat": [
+    121.4142081,
+    37.4553975
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "OpenStreetMap Nominatim, https://www.openstreetmap.org/way/1087228618"
   },
   {
    "ko": "옌타이시 중의병원 (한방 중심 공립병원)",
@@ -365,8 +457,16 @@
    "level": "ask",
    "desc": "병원이에요. 내분비 진료와 穆峰达 처방 여부는 확인하지 못했어요. 주소와 전화는 2018년 자료 기준이에요.",
    "src": [
-    "https://govt.chinadaily.com.cn/s/201803/30/WS5cb58ebe498e079e6801dbc3/yantai-traditional-chinese-medicine-hospital.html"
-   ]
+    "https://govt.chinadaily.com.cn/s/201803/30/WS5cb58ebe498e079e6801dbc3/yantai-traditional-chinese-medicine-hospital.html",
+    "https://www.openstreetmap.org/way/1039266661"
+   ],
+   "area": "zhifu_mall",
+   "lnglat": [
+    121.3530906,
+    37.568637
+   ],
+   "coordsys": "wgs84",
+   "coordSrc": "OpenStreetMap Nominatim, https://www.openstreetmap.org/way/1039266661"
   }
  ],
  "storage_ko": [
@@ -478,7 +578,8 @@
   "보도마다 허용 수량을 '12개' 또는 '12~13개'로 다르게 적었어요. 정부 자료는 12개예요.",
   "설명서의 실온 보관 한도가 자료마다 달라요. 중국 설명서 문구는 21일, 영국 제조사 안내의 다회용 펜은 30일이에요. 산 제품의 상자 안 설명서를 확인해요.",
   "중국 세관이 출국할 때 일반 처방약에 적용하는 구체적 수량 기준은 찾지 못했어요.",
-  "한국의 휴대 반입 기준은 2026년 11월에 시행됐고 정부가 보완책을 검토 중이라고 했어요. 2027년 1월 출국 전에 관세청 안내를 다시 확인해야 해요."
+  "한국의 휴대 반입 기준은 2026년 11월에 시행됐고 정부가 보완책을 검토 중이라고 했어요. 2027년 1월 출국 전에 관세청 안내를 다시 확인해야 해요.",
+  "지도 좌표는 병원 4곳만 OpenStreetMap에서 찾았어요. 약국 17곳은 OpenStreetMap에 등록돼 있지 않아 좌표가 없어요. 약국 핀은 지도 앱에서 이름이나 주소로 찾아야 해요."
  ],
  "sources": [
   "https://finance.eastmoney.com/a/202601133617356158.html",
