@@ -154,7 +154,15 @@ if (view) map.setView(view.c, view.z); else map.setView([37.5405, 121.398], 14);
 const zc = () => { const z = map.getZoom(), c = $('#map').classList; c.toggle('z16', z >= 16); c.toggle('z17', z >= 17); };
 map.on('zoomend', zc); zc();
 map.on('moveend', () => { const c = map.getCenter(); ls('yp-view', {c: [c.lat, c.lng], z: map.getZoom()}); });
-map.on('click', () => closeSheet());
+map.on('click', e => {
+  // 한글 이름표를 누르면 그 장소의 정보창을 열어요
+  const c = e.containerPoint, d = DRAWN.find(r => c.x >= r[0] && c.x <= r[2] && c.y >= r[1] && c.y <= r[3]);
+  if (!d) return closeSheet();
+  const it = d[4], zh = LB.zh[it[5]];
+  BYID._lb = {id: '_lb', tmp: true, ko: LB.names[it[2]], zh, cat: 'other', kn: KN[it[4]] || '', ll: [it[0] / 1e5, it[1] / 1e5]};
+  openSheet('_lb');
+});
+const DRAWN = [], KN = {p: '지명', m: '의료', s: '학교', g: '공원·명소', w: '물', t: '교통', c: '가게', o: '시설'};
 
 const MK = {}; let cur = null;
 const short = p => p.ko.replace(/\s*\(.*$/, '');
@@ -183,14 +191,14 @@ function refresh() { chips(); draw(); if (typeof drawLabels === 'function' && LB
 
 // ---- 아래 정보 ----
 function sheetHtml(p) {
-  const c = CI[p.cat] || CI.other, tags = [`<span class="tag">${c[2]} ${c[1]}</span>`, `<span class="tag">${AN[p.area] || ''}</span>`];
+  const c = CI[p.cat] || CI.other, tags = p.tmp ? [`<span class="tag">${p.kn}</span>`] : [`<span class="tag">${c[2]} ${c[1]}</span>`, `<span class="tag">${AN[p.area] || ''}</span>`];
   if (p.rating) tags.push(`<span class="tag rt">★ ${esc(p.rating)}${p.ratingSrc ? ' · ' + esc(p.ratingSrc) : ''}</span>`);
   if (p.level) tags.push(`<span class="tag lv-${p.level}">${LV[p.level]}</span>`);
   if (p.kind === 'hospital') tags.push('<span class="tag">병원 · 처방</span>');
   if (p.plan) tags.push(`<span class="tag pl">내 일정${p.day ? ' ' + p.day + '일차' : ''}</span>`);
   if (!p.ll) tags.push('<span class="tag">지도 위치 없음</span>'); else if (p.approx) tags.push('<span class="tag">위치 대략</span>');
   const menu = (p.menu || []).length ? '<ul class="menu">' + p.menu.map(m => `<li><b class="zh">${esc(m.zh)}</b> ${esc(m.ko)}${m.price ? ' · ' + esc(m.price) : ''}</li>`).join('') + '</ul>' : '';
-  return `<div class="hd"><div><span class="ko">${esc(p.ko)}</span><span class="zh">${esc(p.zh)}</span></div><button class="ib fav" type="button" aria-pressed="${fav.has(p.id)}" aria-label="별표">★</button><button class="ib x" type="button" aria-label="닫기">✕</button></div>
+  return `<div class="hd"><div><span class="ko">${esc(p.ko)}</span><span class="zh">${esc(p.zh)}</span></div>${p.tmp ? '' : `<button class="ib fav" type="button" aria-pressed="${fav.has(p.id)}" aria-label="별표">★</button>`}<button class="ib x" type="button" aria-label="닫기">✕</button></div>
 <div class="tags">${tags.join('')}</div>
 ${p.desc ? `<p class="desc">${esc(p.desc)}</p>` : ''}${menu}
 ${p.addr ? `<p class="addr zh">${esc(p.addr)}${p.phone ? ' · ' + esc(p.phone) : ''}${p.hours ? ' · ' + esc(p.hours) : ''}</p>` : ''}
@@ -202,7 +210,7 @@ function openSheet(id, fly) {
   const p = BYID[id]; if (!p) return;
   const prev = cur; cur = id;
   if (prev && MK[prev] && BYID[prev]) MK[prev].setIcon(icon(BYID[prev]));
-  if (p.ll) {
+  if (p.ll && !p.tmp) {
     if (!layer.hasLayer(MK[id] || {})) { st.cat = 'all'; st.q = ''; $('#q').value = ''; refresh(); }
     MK[id].setIcon(icon(p)); MK[id].setZIndexOffset(2000);
     if (fly) map.setView([p.ll[1], p.ll[0]], Math.max(map.getZoom(), 16));
@@ -294,7 +302,7 @@ function drawLabels() {
   const sz = map.getSize(), PAD = 120, W = sz.x + PAD * 2, H = sz.y + PAD * 2, dpr = Math.min(devicePixelRatio || 1, 2);
   if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.style.width = W + 'px'; cv.style.height = H + 'px'; }
   L.DomUtil.setPosition(cv, map.containerPointToLayerPoint([-PAD, -PAD]));
-  cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.clearRect(0, 0, W, H);
+  cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.clearRect(0, 0, W, H); DRAWN.length = 0;
   if (!LB || !koOn) return;
   const z = map.getZoom(), o = map.getPixelOrigin(), pp = map.getPixelBounds().min;
   const proj = (x, y) => { const p = map.project([y / 1e5, x / 1e5], z); return [p.x - pp.x + PAD, p.y - pp.y + PAD]; };
@@ -324,7 +332,7 @@ function drawLabels() {
       let t = name; if (t.length > 16) t = t.slice(0, 15) + '…';
       const w = tw(font, t) / 2 + 3, h = big / 2 + 3;
       if (hit(x - w, y - h, x + w, y + h)) continue;
-      take(x - w, y - h, x + w, y + h);
+      take(x - w, y - h, x + w, y + h); DRAWN.push([x - w - PAD - 4, y - h - PAD - 6, x + w - PAD + 4, y + h - PAD + 6, it]);
       cx.font = font; cx.lineWidth = 3.5; cx.strokeText(t, x, y); cx.fillStyle = KC[k] || KC.o; cx.fillText(t, x, y); n++;
     } else {
       const font = '600 ' + (it[3] <= 12 ? 12 : 11) + 'px ' + FONT, w = tw(font, name), len = it[5] * 10 / mpp;

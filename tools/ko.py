@@ -149,6 +149,8 @@ def _one(s):
                 break
     parts, i = [], 0
     for m in TOK.finditer(s):
+        if s[m.end():m.end() + 1] in ('路', '街', '巷') and m.group(0) not in dict(BRAND):
+            continue  # 机场路, 学院路 같은 길 이름은 소리대로 적는다
         if m.start() > i:
             parts.append(translit(s[i:m.start()]))
         v = DICT[m.group(0)]

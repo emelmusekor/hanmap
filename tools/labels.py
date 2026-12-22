@@ -73,6 +73,16 @@ def nid(s):
     return nidx[s]
 
 
+znames, zidx = [], {}
+
+
+def zid(s):
+    if s not in zidx:
+        zidx[s] = len(znames)
+        znames.append(s)
+    return zidx[s]
+
+
 def q(lng, lat):
     g = wgs2gcj(lng, lat)
     return round(g[0] * 1e5), round(g[1] * 1e5)
@@ -176,7 +186,7 @@ for el in load('pois.json'):
     if key in seen:
         continue
     seen.add(key)
-    pts.append([x, y, nid(ko), z, k])
+    pts.append([x, y, nid(ko), z, k, zid(zh)])
     if t.get('amenity') in ('pharmacy', 'hospital') and HAN.search(zh):
         pharm.append({'zh': zh, 'ko': ko, 'kind': 'hospital' if t['amenity'] == 'hospital' else 'pharmacy', 'lnglat': [round(x / 1e5, 5), round(y / 1e5, 5)], 'coordsys': 'gcj02',
                       'addr': t.get('addr:full') or ((t.get('addr:street') or '') + (t.get('addr:housenumber') or '')), 'phone': t.get('phone') or t.get('contact:phone') or '', 'hours': t.get('opening_hours') or ''})
@@ -228,7 +238,7 @@ for el in load('roads.json'):
 
 pts.sort(key=lambda p: p[3])
 roads.sort(key=lambda p: (p[3], -p[5]))
-out = {'names': names, 'pts': pts, 'roads': roads}
+out = {'names': names, 'zh': znames, 'pts': pts, 'roads': roads}
 with open(os.path.join(ROOT, 'labels.json'), 'w', encoding='utf-8', newline='\n') as f:
     json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
 with open(os.path.join(ROOT, 'src', 'osm_pharm.json'), 'w', encoding='utf-8', newline='\n') as f:
