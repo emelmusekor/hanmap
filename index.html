@@ -97,7 +97,7 @@ body{color:var(--ink);font:16px/1.5 system-ui,"Malgun Gothic","Apple SD Gothic N
   <div class="row" id="cats"></div>
   <div class="row" id="areas"></div>
 </div>
-<div id="side"><button id="lang" type="button" aria-label="지도 글자">中/EN</button><button id="loc" type="button" aria-label="내 위치">내 위치</button></div>
+<div id="side"><button id="lang" type="button" aria-label="지도 글자">한글</button><button id="loc" type="button" aria-label="내 위치">내 위치</button></div>
 <section id="sheet" aria-live="polite"></section>
 <section id="panel"><div class="ph"><b id="ptitle">목록</b><button class="rb" id="pclose" type="button" style="box-shadow:none;background:var(--bg)">지도</button></div><div class="pb" id="plist"></div></section>
 <div id="big" role="dialog" aria-modal="true"><b class="zh" id="big-zh"></b><span id="big-ko"></span><button type="button" id="big-x">닫기</button></div>
@@ -139,12 +139,14 @@ function match(p) {
 }
 
 // ---- 지도 (고덕지도 타일, 좌표는 GCJ-02 그대로) ----
-const map = L.map('map', {zoomControl: false, attributionControl: true, minZoom: 9, maxZoom: 18, maxBounds: [[36.4, 119.6], [38.6, 122.6]]});
-map.attributionControl.setPrefix('').addAttribution('© 高德地图 AutoNavi');
-let lang = ls('yp-lang') || 'zh_cn', tiles;
+const map = L.map('map', {zoomControl: false, attributionControl: true, minZoom: 8, maxZoom: 18, maxBounds: [[35.8, 119.2], [38.9, 122.4]]});
+map.attributionControl.setPrefix('').addAttribution('© 高德地图 AutoNavi · 이름 © OpenStreetMap');
+// 한글 모드: 글자 없는 바탕(scl=2) 위에 한글 이름표를 직접 그려요. 원문 모드: 고덕지도의 중국어 글자 그대로
+let koOn = ls('yp-ko') !== false, tiles;
 function setTiles() {
   if (tiles) tiles.remove();
-  tiles = L.tileLayer('https://wprd0{s}.is.autonavi.com/appmaptile?lang=' + lang + '&size=1&scl=1&style=7&x={x}&y={y}&z={z}', {subdomains: '1234', maxZoom: 18, referrerPolicy: 'no-referrer'}).addTo(map);
+  tiles = L.tileLayer('https://wprd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scl=' + (koOn ? 2 : 1) + '&style=7&x={x}&y={y}&z={z}', {subdomains: '1234', maxZoom: 18, referrerPolicy: 'no-referrer'}).addTo(map);
+  $('#lang').textContent = koOn ? '한글' : '中文';
 }
 setTiles();
 const view = ls('yp-view');
@@ -177,7 +179,7 @@ function chips() {
     .map(([c, k]) => `<button class="chip" type="button" data-c="${c[0]}" aria-pressed="${st.cat === c[0]}">${c[2] ? c[2] + ' ' : ''}${c[1]}<small>${k}</small></button>`).join('');
   $('#areas').innerHTML = AREAS.filter(a => PLACES.some(p => p.area === a[0] && p.ll)).map(a => `<button class="chip ar" type="button" data-a="${a[0]}">${a[1]}</button>`).join('');
 }
-function refresh() { chips(); draw(); if ($('#panel').classList.contains('on')) list(); }
+function refresh() { chips(); draw(); if (typeof drawLabels === 'function' && LB) drawLabels(); if ($('#panel').classList.contains('on')) list(); }
 
 // ---- 아래 정보 ----
 function sheetHtml(p) {
@@ -274,7 +276,68 @@ $('#areas').onclick = e => {
 };
 $('#q').value = st.q; $('#q').oninput = e => { st.q = e.target.value.trim(); closeSheet(); refresh(); };
 $('#q').onkeydown = e => { if (e.key === 'Enter') { e.target.blur(); const pts = PLACES.filter(p => p.ll && match(p)); if (pts.length === 1) openSheet(pts[0].id, true); else if (pts.length) map.fitBounds(L.latLngBounds(pts.map(p => [p.ll[1], p.ll[0]])).pad(0.15), {maxZoom: 16, paddingTopLeft: [0, 110]}); else toast('찾는 곳이 없어요'); } };
-$('#lang').onclick = () => { lang = lang === 'zh_cn' ? 'en' : 'zh_cn'; ls('yp-lang', lang); setTiles(); toast(lang === 'en' ? '지도 글자: 영어' : '지도 글자: 중국어'); };
+$('#lang').onclick = () => { koOn = !koOn; ls('yp-ko', koOn); setTiles(); drawLabels(); toast(koOn ? '지도 글자: 한글' : '지도 글자: 중국어 원문'); };
+
+// ---- 한글 이름표 (지명·도로·시설) ----
+let LB = null; const CELL = 2000, GRID = new Map();
+const cv = L.DomUtil.create('canvas', 'leaflet-zoom-hide', map.getPanes().overlayPane), cx = cv.getContext('2d');
+cv.style.pointerEvents = 'none';
+const KC = {p: '#1f2329', m: '#c0392b', s: '#7a5a2b', g: '#27734a', w: '#2563a8', t: '#4a4a8a', c: '#8a4f7d', o: '#555b66'};
+const FONT = '"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif', WC = new Map();
+function tw(font, t) { const k = font + t; let w = WC.get(k); if (w === undefined) { cx.font = font; w = cx.measureText(t).width; WC.set(k, w); } return w; }
+fetch('labels.json').then(r => r.json()).then(d => {
+  LB = d;
+  const put = (a, kind) => a.forEach((it, i) => { const k = Math.floor(it[0] / CELL) + ',' + Math.floor(it[1] / CELL); let c = GRID.get(k); if (!c) GRID.set(k, c = [[], []]); c[kind].push(i); });
+  put(d.pts, 0); put(d.roads, 1); drawLabels();
+}).catch(() => {});
+function drawLabels() {
+  const sz = map.getSize(), PAD = 120, W = sz.x + PAD * 2, H = sz.y + PAD * 2, dpr = Math.min(devicePixelRatio || 1, 2);
+  if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.style.width = W + 'px'; cv.style.height = H + 'px'; }
+  L.DomUtil.setPosition(cv, map.containerPointToLayerPoint([-PAD, -PAD]));
+  cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.clearRect(0, 0, W, H);
+  if (!LB || !koOn) return;
+  const z = map.getZoom(), o = map.getPixelOrigin(), pp = map.getPixelBounds().min;
+  const proj = (x, y) => { const p = map.project([y / 1e5, x / 1e5], z); return [p.x - pp.x + PAD, p.y - pp.y + PAD]; };
+  const nw = map.containerPointToLatLng([-PAD, -PAD]), se = map.containerPointToLatLng([sz.x + PAD, sz.y + PAD]);
+  const x0 = Math.floor(nw.lng * 1e5 / CELL), x1 = Math.floor(se.lng * 1e5 / CELL), y0 = Math.floor(se.lat * 1e5 / CELL), y1 = Math.floor(nw.lat * 1e5 / CELL);
+  const cand = [];
+  for (let gx = x0; gx <= x1; gx++) for (let gy = y0; gy <= y1; gy++) {
+    const c = GRID.get(gx + ',' + gy); if (!c) continue;
+    for (const i of c[0]) { const it = LB.pts[i]; if (it[3] > z) break; cand.push([it[3] * 2, 0, it]); }
+    for (const i of c[1]) { const it = LB.roads[i]; if (it[3] > z) break; cand.push([it[3] * 2 + 1, 1, it]); }
+  }
+  cand.sort((a, b) => a[0] - b[0]);
+  // 겹침 검사: 64px 칸마다 놓인 상자를 적어 둬요
+  const occ = new Map(), near = new Map();
+  const hit = (a, b, c, d) => { for (let gx = Math.floor(a / 64); gx <= Math.floor(c / 64); gx++) for (let gy = Math.floor(b / 64); gy <= Math.floor(d / 64); gy++) { const l = occ.get(gx * 4096 + gy); if (l) for (const r of l) if (a < r[2] && c > r[0] && b < r[3] && d > r[1]) return true; } return false; };
+  const take = (a, b, c, d) => { const r = [a, b, c, d]; for (let gx = Math.floor(a / 64); gx <= Math.floor(c / 64); gx++) for (let gy = Math.floor(b / 64); gy <= Math.floor(d / 64); gy++) { const k = gx * 4096 + gy; let l = occ.get(k); if (!l) occ.set(k, l = []); l.push(r); } };
+  layer.eachLayer(m => { const p = map.latLngToContainerPoint(m.getLatLng()); take(p.x + PAD - 15, p.y + PAD - 15, p.x + PAD + 15, p.y + PAD + (z >= 16 ? 30 : 15)); });
+  const mpp = 40075016 * Math.cos(37.5 * Math.PI / 180) / (256 * 2 ** z);
+  cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.lineJoin = 'round'; cx.strokeStyle = 'rgba(255,255,255,.92)';
+  let n = 0;
+  for (const [, kind, it] of cand) {
+    if (n > 700) break;
+    const [x, y] = proj(it[0], it[1]); if (x < -40 || y < -20 || x > W + 40 || y > H + 20) continue;
+    const name = LB.names[it[2]];
+    if (kind === 0) {
+      const k = it[4], big = k === 'p' ? (it[3] <= 9 ? 16 : it[3] <= 12 ? 14 : 12.5) : 11.5, font = (k === 'p' ? '700 ' : '600 ') + big + 'px ' + FONT;
+      let t = name; if (t.length > 16) t = t.slice(0, 15) + '…';
+      const w = tw(font, t) / 2 + 3, h = big / 2 + 3;
+      if (hit(x - w, y - h, x + w, y + h)) continue;
+      take(x - w, y - h, x + w, y + h);
+      cx.font = font; cx.lineWidth = 3.5; cx.strokeText(t, x, y); cx.fillStyle = KC[k] || KC.o; cx.fillText(t, x, y); n++;
+    } else {
+      const font = '600 ' + (it[3] <= 12 ? 12 : 11) + 'px ' + FONT, w = tw(font, name), len = it[5] * 10 / mpp;
+      if (len < w * 0.8 && z < 17) continue;
+      const pv = near.get(it[2]); if (pv && pv.some(q => Math.abs(q[0] - x) + Math.abs(q[1] - y) < 320)) continue;
+      const a = it[4] * Math.PI / 180, ca = Math.abs(Math.cos(a)), sa = Math.abs(Math.sin(a)), bw = (w * ca + 12 * sa) / 2 + 2, bh = (w * sa + 12 * ca) / 2 + 2;
+      if (hit(x - bw, y - bh, x + bw, y + bh)) continue;
+      take(x - bw, y - bh, x + bw, y + bh); if (pv) pv.push([x, y]); else near.set(it[2], [[x, y]]);
+      cx.save(); cx.translate(x, y); cx.rotate(a); cx.font = font; cx.lineWidth = 3; cx.strokeText(name, 0, 0); cx.fillStyle = '#5c6370'; cx.fillText(name, 0, 0); cx.restore(); n++;
+    }
+  }
+}
+map.on('moveend zoomend resize', drawLabels);
 
 // ---- 내 위치 (GPS의 WGS-84를 GCJ-02로 바꿔 찍어요) ----
 function wgs2gcj(lng, lat) {

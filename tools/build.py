@@ -200,6 +200,16 @@ for i, p in enumerate(ph.get('places', [])):
          'area': p.get('area') or (area_by_ll(ll) if ll else 'zhifu_mall'), 'cat': 'pharm', 'desc': p.get('desc') or '',
          'level': p.get('level') or 'ask', 'kind': p.get('kind') or 'pharmacy', 'll': ll, 'approx': approx})
 
+# 5) 지도 자료(OpenStreetMap)에 올라 있는 약국·병원 전부
+for i, p in enumerate(load('osm_pharm.json', [])):
+    ll = to_gcj(p.get('lnglat'), 'gcj02')
+    if not ll:
+        continue
+    hosp = p['kind'] == 'hospital'
+    add({'id': 'ox%03d' % (i + 1), 'ko': p['ko'], 'zh': clean_zh(p['zh']), 'addr': p.get('addr') or '', 'phone': p.get('phone') or '', 'hours': p.get('hours') or '',
+         'area': area_by_ll(ll), 'cat': 'pharm', 'kind': p['kind'], 'level': 'ask', 'll': ll,
+         'desc': '지도 자료에 올라 있는 병원이에요. 처방을 받으려면 내분비과(内分泌科)를 찾아요.' if hosp else '지도 자료에 올라 있는 약국이에요. 穆峰达가 있는지는 가서 물어봐야 해요.'})
+
 # 같은 자리에 겹친 핀은 조금씩 벌린다 (약 25m 간격의 원)
 groups = {}
 for p in out:

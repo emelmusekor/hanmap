@@ -1,0 +1,1211 @@
+[
+{
+"zh": "大药房",
+"ko": "약국",
+"kind": "pharmacy",
+"lnglat": [
+121.54793,
+37.34329
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "诊所",
+"ko": "의원",
+"kind": "pharmacy",
+"lnglat": [
+121.54711,
+37.34383
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "陡崖子卫生室",
+"ko": "더우야쯔 보건소",
+"kind": "pharmacy",
+"lnglat": [
+121.54634,
+37.34469
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "机场医院",
+"ko": "공항 병원",
+"kind": "hospital",
+"lnglat": [
+120.99468,
+37.65864
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "莱州市爱尔眼科医院",
+"ko": "라이저우시 아이얼 안과병원",
+"kind": "hospital",
+"lnglat": [
+119.94102,
+37.19007
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台顺达口腔医院",
+"ko": "옌타이 순다 치과병원",
+"kind": "hospital",
+"lnglat": [
+121.40401,
+37.53155
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "久安堂大药房",
+"ko": "주안탕 약국",
+"kind": "pharmacy",
+"lnglat": [
+120.74255,
+37.91472
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台工人疗养院",
+"ko": "옌타이 궁런 요양원",
+"kind": "hospital",
+"lnglat": [
+121.41461,
+37.53664
+],
+"coordsys": "gcj02",
+"addr": "大马路附3号",
+"phone": "+865356222275",
+"hours": "Mo-Su 08:00-17:30"
+},
+{
+"zh": "桃村镇卫生院",
+"ko": "타오춘전 보건원",
+"kind": "hospital",
+"lnglat": [
+121.14636,
+37.18547
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "莱山区第二人民医院",
+"ko": "라이산구 제2 인민 병원",
+"kind": "hospital",
+"lnglat": [
+121.38059,
+37.39381
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台毓璜顶医院",
+"ko": "옌타이 위황딩 병원",
+"kind": "hospital",
+"lnglat": [
+121.39022,
+37.53597
+],
+"coordsys": "gcj02",
+"addr": "毓璜顶东路20号",
+"phone": "+86 535 669 1999",
+"hours": ""
+},
+{
+"zh": "莱州市中医医院",
+"ko": "라이저우시 중의병원",
+"kind": "hospital",
+"lnglat": [
+119.96031,
+37.18186
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市口腔医院莱山分院",
+"ko": "옌타이시 치과병원 라이산 분원",
+"kind": "hospital",
+"lnglat": [
+121.44186,
+37.51508
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "滨州医学院附属烟台光华医院",
+"ko": "빈저우 의과대학 부속 옌타이광화 병원",
+"kind": "hospital",
+"lnglat": [
+121.44469,
+37.46708
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "山东省文登整骨烟台医院",
+"ko": "산둥성 원덩정구옌타이 병원",
+"kind": "hospital",
+"lnglat": [
+121.40113,
+37.44243
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "莱州市人民医院",
+"ko": "라이저우시 인민 병원",
+"kind": "hospital",
+"lnglat": [
+119.97957,
+37.17766
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "莱州市慢性病防治院",
+"ko": "라이저우시 만싱빙 예방치료원",
+"kind": "hospital",
+"lnglat": [
+119.95874,
+37.18209
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "莱州市妇幼保健院",
+"ko": "라이저우시 모자보건병원",
+"kind": "hospital",
+"lnglat": [
+119.94574,
+37.18225
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "莱州市市立医院",
+"ko": "라이저우시 시립 병원",
+"kind": "hospital",
+"lnglat": [
+119.94267,
+37.17094
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市烟台山医院（东院区）",
+"ko": "옌타이시 옌타이산 병원 (동원구)",
+"kind": "hospital",
+"lnglat": [
+121.46861,
+37.44893
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市预防医学研究院",
+"ko": "옌타이시 위팡이쉐 연구원",
+"kind": "hospital",
+"lnglat": [
+121.45155,
+37.46556
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "山东工商学院医院",
+"ko": "산둥 궁상 대학 병원",
+"kind": "hospital",
+"lnglat": [
+121.44513,
+37.48156
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "莱州和平医院",
+"ko": "라이저우 허핑 병원",
+"kind": "hospital",
+"lnglat": [
+119.93241,
+37.17091
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "金矿医院",
+"ko": "진쾅 병원",
+"kind": "hospital",
+"lnglat": [
+119.96673,
+37.4064
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市烟台山医院南院",
+"ko": "옌타이시 옌타이산 병원 남원",
+"kind": "hospital",
+"lnglat": [
+121.36263,
+37.50734
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "芝罘区妇幼保健院新院",
+"ko": "즈푸구 모자보건병원 신원",
+"kind": "hospital",
+"lnglat": [
+121.37787,
+37.49412
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台凤凰山医院",
+"ko": "옌타이 펑황산 병원",
+"kind": "hospital",
+"lnglat": [
+121.39489,
+37.44432
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台成友中医院",
+"ko": "옌타이 청유 중의병원",
+"kind": "hospital",
+"lnglat": [
+121.39684,
+37.52105
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台肺科医院",
+"ko": "옌타이 폐과병원",
+"kind": "hospital",
+"lnglat": [
+121.40897,
+37.52594
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市奇山医院",
+"ko": "옌타이시 치산 병원",
+"kind": "hospital",
+"lnglat": [
+121.40835,
+37.52817
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市芝罘区疾病预防控制中心",
+"ko": "옌타이시 즈푸구 질병예방통제센터",
+"kind": "hospital",
+"lnglat": [
+121.40981,
+37.52881
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市市直机关医院",
+"ko": "옌타이시 스즈지관 병원",
+"kind": "hospital",
+"lnglat": [
+121.38524,
+37.52835
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台家美妇产医院",
+"ko": "옌타이 자메이 산부인과병원",
+"kind": "hospital",
+"lnglat": [
+121.38946,
+37.53198
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市口腔医院",
+"ko": "옌타이시치과병원",
+"kind": "hospital",
+"lnglat": [
+121.39542,
+37.54265
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台海港医院",
+"ko": "옌타이 하이강 병원",
+"kind": "hospital",
+"lnglat": [
+121.35959,
+37.57632
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市中医医院",
+"ko": "옌타이시 중의병원",
+"kind": "hospital",
+"lnglat": [
+121.35791,
+37.56958
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "解放军第九七〇医院",
+"ko": "제팡쥔디주치〇 병원",
+"kind": "hospital",
+"lnglat": [
+121.31467,
+37.53159
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "山东省立医院 鲁东医院",
+"ko": "산둥성 리 병원 루둥 병원",
+"kind": "hospital",
+"lnglat": [
+121.23182,
+37.47238
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台凤凰台医院",
+"ko": "옌타이 펑황타이 병원",
+"kind": "hospital",
+"lnglat": [
+121.33084,
+37.53946
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "王忠诚脑科医院(烟台)",
+"ko": "왕중청나오커 병원 (옌타이)",
+"kind": "hospital",
+"lnglat": [
+121.23211,
+37.55696
+],
+"coordsys": "gcj02",
+"addr": "骊山路1",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市昆仑山医院",
+"ko": "옌타이시 쿤룬산 병원",
+"kind": "hospital",
+"lnglat": [
+121.22926,
+37.55739
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "开发区古现医院",
+"ko": "개발구 구셴 병원",
+"kind": "hospital",
+"lnglat": [
+121.13669,
+37.57187
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "西由医院",
+"ko": "시유 병원",
+"kind": "hospital",
+"lnglat": [
+120.00266,
+37.36012
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "招远市中医医院",
+"ko": "자오위안시 중의병원",
+"kind": "hospital",
+"lnglat": [
+120.45189,
+37.36054
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "栖霞市中医医院",
+"ko": "치샤시 중의병원",
+"kind": "hospital",
+"lnglat": [
+120.81696,
+37.3084
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台毓璜顶医院莱山院区",
+"ko": "옌타이 위황딩 병원 라이산 원구",
+"kind": "hospital",
+"lnglat": [
+121.41953,
+37.45615
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台中大肛肠医院",
+"ko": "옌타이 중다강창 병원",
+"kind": "hospital",
+"lnglat": [
+121.39776,
+37.52114
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市莱山区第三人民医院",
+"ko": "옌타이시 라이산구 제3 인민 병원",
+"kind": "hospital",
+"lnglat": [
+121.49756,
+37.39112
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "长岛县卫生防疫检疫站",
+"ko": "창다오현 웨이성팡이젠이역",
+"kind": "hospital",
+"lnglat": [
+120.74629,
+37.91719
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市公共卫生临床中心",
+"ko": "옌타이시 궁궁웨이성린촹 센터",
+"kind": "hospital",
+"lnglat": [
+121.47397,
+37.42697
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "滨州医学院烟台附属医院南院（牟平人民医院）",
+"ko": "빈저우 의과대학 옌타이 부속병원 남원 (무핑 인민 병원)",
+"kind": "hospital",
+"lnglat": [
+121.59951,
+37.38266
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "山东医药大学烟台附属医院",
+"ko": "산둥 이야오 대학교 옌타이 부속병원",
+"kind": "hospital",
+"lnglat": [
+121.58688,
+37.41213
+],
+"coordsys": "gcj02",
+"addr": "金埠大街717",
+"phone": "+86 535 2123456",
+"hours": ""
+},
+{
+"zh": "庙后镇卫生院",
+"ko": "먀오허우전 보건원",
+"kind": "hospital",
+"lnglat": [
+121.09457,
+37.37133
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市烟台山医院(北院区)",
+"ko": "옌타이시 옌타이산 병원 (북원구)",
+"kind": "hospital",
+"lnglat": [
+121.40442,
+37.54359
+],
+"coordsys": "gcj02",
+"addr": "解放路91",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台芝罘医院(北院区)",
+"ko": "옌타이 즈푸 병원 (북원구)",
+"kind": "hospital",
+"lnglat": [
+121.37244,
+37.54035
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台芝罘医院",
+"ko": "옌타이 즈푸 병원",
+"kind": "hospital",
+"lnglat": [
+121.37218,
+37.53965
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台家睦医院/烟台华夏医院",
+"ko": "옌타이 자무 병원 /옌타이화샤 병원",
+"kind": "hospital",
+"lnglat": [
+121.35237,
+37.54501
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "广济医院",
+"ko": "광지 병원",
+"kind": "hospital",
+"lnglat": [
+121.41576,
+37.53338
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "栖霞开发区卫生院",
+"ko": "치샤 개발구 보건원",
+"kind": "hospital",
+"lnglat": [
+121.02679,
+37.47693
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "福山区人民医院",
+"ko": "푸산구 인민 병원",
+"kind": "hospital",
+"lnglat": [
+121.26426,
+37.48903
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台业达医院",
+"ko": "옌타이 예다 병원",
+"kind": "hospital",
+"lnglat": [
+121.27125,
+37.56903
+],
+"coordsys": "gcj02",
+"addr": "黄河路23-1",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台潜水病医院",
+"ko": "옌타이 첸수이빙 병원",
+"kind": "hospital",
+"lnglat": [
+121.39727,
+37.60205
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "芝罘岛医院",
+"ko": "즈푸 다오 병원",
+"kind": "hospital",
+"lnglat": [
+121.38197,
+37.60714
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市口腔医院(东院区)",
+"ko": "옌타이시 치과병원 (동원구)",
+"kind": "hospital",
+"lnglat": [
+121.46635,
+37.45041
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "+86 535 6228080",
+"hours": ""
+},
+{
+"zh": "烟台泰山中医院",
+"ko": "옌타이 타이산 중의병원",
+"kind": "hospital",
+"lnglat": [
+121.27293,
+37.56493
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台开发区妇幼保健院（烟台开发区疾病预防控制中心）",
+"ko": "옌타이 개발구 모자보건병원 (옌타이 개발구 질병예방통제센터)",
+"kind": "hospital",
+"lnglat": [
+121.13628,
+37.5569
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "牟平区方舱医院(庐山健康服务中心)",
+"ko": "무핑구 팡창 병원 (루산젠캉푸우 센터)",
+"kind": "hospital",
+"lnglat": [
+121.67914,
+37.44644
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "清洋街道卫生服务中心",
+"ko": "칭양제다오 보건센터",
+"kind": "hospital",
+"lnglat": [
+121.27643,
+37.5192
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "海阳市人民医院南院",
+"ko": "하이양시 인민 병원 남원",
+"kind": "hospital",
+"lnglat": [
+121.22612,
+36.70764
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "海阳黄海骨科医院（山东中医大学附属医院）",
+"ko": "하이양 황하이 정형외과병원 (산둥 중이 대학교 부속병원)",
+"kind": "hospital",
+"lnglat": [
+121.18553,
+36.74097
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "海阳市中医医院",
+"ko": "하이양시 중의병원",
+"kind": "hospital",
+"lnglat": [
+121.17314,
+36.78292
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "海阳市人民医院",
+"ko": "하이양시 인민 병원",
+"kind": "hospital",
+"lnglat": [
+121.16843,
+36.78023
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "蓬莱人民医院",
+"ko": "펑라이 인민 병원",
+"kind": "hospital",
+"lnglat": [
+120.7679,
+37.81294
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "蓬莱同步骨科医院",
+"ko": "펑라이 퉁부 정형외과병원",
+"kind": "hospital",
+"lnglat": [
+120.83957,
+37.80574
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台医大胃肠医院",
+"ko": "옌타이 이다웨이창 병원",
+"kind": "hospital",
+"lnglat": [
+121.3701,
+37.54277
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台白石肛肠医院",
+"ko": "옌타이 바이스강창 병원",
+"kind": "hospital",
+"lnglat": [
+121.35893,
+37.54321
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "龙口市人民医院",
+"ko": "룽커우시 인민 병원",
+"kind": "hospital",
+"lnglat": [
+120.45688,
+37.65354
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "龙口市第二人民医院",
+"ko": "룽커우시 제2 인민 병원",
+"kind": "hospital",
+"lnglat": [
+120.33523,
+37.65992
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "龙口荣军医院",
+"ko": "룽커우 룽쥔 병원",
+"kind": "hospital",
+"lnglat": [
+120.33519,
+37.6611
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "龙口矿业梁家医院",
+"ko": "룽커우 쾅예량자 병원",
+"kind": "hospital",
+"lnglat": [
+120.33121,
+37.66767
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "胜利石油管理局龙口基地管理中心医院",
+"ko": "성리스유관리쥐룽커우지디관리 센터 병원",
+"kind": "hospital",
+"lnglat": [
+120.26315,
+37.67964
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "玲珑英诚国际医院",
+"ko": "링룽잉청 국제 병원",
+"kind": "hospital",
+"lnglat": [
+121.16972,
+37.55803
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "莱阳市人民医院",
+"ko": "라이양시 인민 병원",
+"kind": "hospital",
+"lnglat": [
+120.6891,
+36.94403
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "大季家医院",
+"ko": "다지자 병원",
+"kind": "hospital",
+"lnglat": [
+121.04817,
+37.66825
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "牟平区中医医院",
+"ko": "무핑구 중의병원",
+"kind": "hospital",
+"lnglat": [
+121.61759,
+37.38741
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "牟平区妇幼保健院",
+"ko": "무핑구 모자보건병원",
+"kind": "hospital",
+"lnglat": [
+121.63406,
+37.40457
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台高新区医院",
+"ko": "옌타이 고신구 병원",
+"kind": "hospital",
+"lnglat": [
+121.52679,
+37.42239
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "南山医院",
+"ko": "난산 병원",
+"kind": "hospital",
+"lnglat": [
+120.48658,
+37.60266
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "栖霞市人民医院",
+"ko": "치샤시 인민 병원",
+"kind": "hospital",
+"lnglat": [
+120.8361,
+37.30541
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台市疾病预防控制中心",
+"ko": "옌타이시 질병예방통제센터",
+"kind": "hospital",
+"lnglat": [
+121.47355,
+37.42986
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "烟台大学校医院",
+"ko": "옌타이 대학교 샤오 병원",
+"kind": "hospital",
+"lnglat": [
+121.45388,
+37.48088
+],
+"coordsys": "gcj02",
+"addr": "清泉路30",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "大柳行卫生院",
+"ko": "다류항 보건원",
+"kind": "hospital",
+"lnglat": [
+121.04519,
+37.61125
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+},
+{
+"zh": "福新街道社区卫生服务中心",
+"ko": "푸신제다오 서취 보건센터",
+"kind": "hospital",
+"lnglat": [
+121.19861,
+37.52983
+],
+"coordsys": "gcj02",
+"addr": "",
+"phone": "",
+"hours": ""
+}
+]

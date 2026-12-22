@@ -1,1 +1,4 @@
 __pycache__/
+osm/*.pbf
+osm/roads.json
+osm/pois.json
