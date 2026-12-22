@@ -72,6 +72,7 @@ def to_gcj(ll, sys_):
     return [round(lng, 5), round(lat, 5)]
 
 
+HAN_RE = re.compile(r'[\u4e00-\u9fff]')
 HANGUL = re.compile(r'[\uac00-\ud7a3]')
 
 
@@ -179,7 +180,16 @@ for p in load('plan_extra.json', []):
     p['plan'], p['ll'], p['approx'] = True, pin(key), p['id'] in EXTRA_APPROX
     add(p)
 
+# 2-1) 역·터미널
+for p in load('transit.json', []):
+    ll = to_gcj(p['lnglat'], 'wgs84')
+    add({'id': p['id'], 'ko': p['ko'], 'zh': p['zh'], 'area': area_by_ll(ll), 'cat': 'transit', 'desc': p['desc'], 'll': ll, 'approx': bool(p.get('approx')), 'trip': p.get('trip') or ''})
+
 # 3) 지역별 조사
+# 일정에 이미 있는 곳과 이름만 다른 것은 일정 쪽에 별점만 옮긴다
+SAME = {'烟台山景区': '烟台山', '烟台滨海广场': '滨海广场', '虹口1920历史文化街区': '虹口1920', '八仙过海景区': '八仙过海', '芝罘万达广场': '万达广场', '世茂广场': '烟台世茂广场',
+        '蓬莱春(芝罘店)': '蓬莱春', '百纳·观澜(朝阳街店)': '百纳·观澜', '旺角小渔村(二马路店)': '旺角小渔村', 'Burno Coffee Pro 部落鸟咖啡(大悦城店)': '部落鸟咖啡 Burno Coffee Pro (大悦城店)', '友利砂锅居': '友利砂锅居'}
+SAME = {norm(k): norm(v) for k, v in SAME.items()}
 GEO = load('geo_cache.json', {})
 for p in load('area_places.json', {'places': []})['places']:
     zh = clean_zh(p.get('zh'))
@@ -191,6 +201,13 @@ for p in load('area_places.json', {'places': []})['places']:
     if zh.count('·') >= 2:  # 여행 사이트식 긴 이름은 첫 마디와 지점명만 검색어로 쓴다
         m = re.search(r'\(([^()]*)\)\s*$', zh)
         kw = zh.split('·')[0].strip() + (' ' + m.group(1) if m else '')
+    if norm(zh) in SAME and SAME[norm(zh)] in seen:
+        o = seen[SAME[norm(zh)]]
+        if p.get('rating') and not o.get('rating'):
+            o['rating'], o['ratingSrc'] = p['rating'], (p.get('ratingSrc') or '').replace('携程', '씨트립')
+        continue
+    if not ll and not p.get('rating'):
+        continue  # 지도에 찍을 수 없고 평점도 없는 곳은 뺀다
     add({'kw': kw, 'ko': p['ko'], 'zh': zh, 'addr': p.get('addr') or '', 'area': p.get('area') or (area_by_ll(ll) if ll else ''), 'cat': p.get('cat') or 'other',
          'desc': p.get('desc') or '', 'note': '' if p.get('conf') == '2+' else '소개한 곳이 하나뿐이에요. 가기 전에 영업을 확인해요.',
          'rating': p.get('rating'), 'ratingSrc': re.sub(r'\((\d+) reviews?\)', r'(후기 \1건)', (p.get('ratingSrc') or '').replace('携程', '씨트립')), 'll': ll, 'approx': approx})
@@ -223,6 +240,11 @@ for i, p in enumerate(load('osm_pharm.json', [])):
     if not ll:
         continue
     hosp = p['kind'] == 'hospital'
+    # 시내(즈푸·라이산·개발구)의 약국과 종합병원만 남긴다
+    if area_by_ll(ll) not in ('zhifu_old', 'zhifu_mall', 'laishan', 'kaifaqu') or not HAN_RE.search(p['zh']) or len(p['zh']) < 4:
+        continue
+    if re.search(r'卫生室|卫生院|卫生服务|诊所|门诊|口腔|眼科|妇产|妇幼|整骨|骨科|肺科|精神|疗养|预防|防治|疾病|美容|宠物|兽', p['zh']):
+        continue
     add({'id': 'ox%03d' % (i + 1), 'ko': p['ko'], 'zh': clean_zh(p['zh']), 'addr': p.get('addr') or '', 'phone': p.get('phone') or '', 'hours': p.get('hours') or '',
          'area': area_by_ll(ll), 'cat': 'pharm', 'kind': p['kind'], 'level': 'ask', 'll': ll,
          'desc': '지도 자료에 올라 있는 병원이에요. 처방을 받으려면 내분비과(内分泌科)를 찾아요.' if hosp else '지도 자료에 올라 있는 약국이에요. 穆峰达가 있는지는 가서 물어봐야 해요.'})
@@ -251,15 +273,34 @@ for p in out:
 for x in ph.get('phrases', []):
     x['rd'] = reading(x['zh'])
 
+for p in out:
+    if p['zh'] in ('烟台蓬莱国际机场', '蓬长客港'):
+        p['cat'] = 'transit'
 ORDER = {'confirmed': 0, 'likely': 1, 'ask': 2}
 out.sort(key=lambda p: (0 if p.get('plan') else 1, ORDER.get(p.get('level'), 0), -(p.get('rating') or 0)))
 for p in out:
     for k in [k for k, v in p.items() if v in ('', None, [], False)]:
         del p[k]
 
+byzh = {norm(p['zh']): p['id'] for p in out}
+scen, PICK = [], set()
+for sc in load('scenarios.json', []):
+    ids = []
+    for z in sc['zh']:
+        if norm(z) in byzh:
+            ids.append(byzh[norm(z)])
+        else:
+            print('!! scenario', sc['k'], 'missing', z)
+    for i in ids:
+        PICK.add(i)
+    scen.append({'k': sc['k'], 'e': sc['e'], 't': sc['t'], 'tips': sc['tips'], 'ids': ids})
+for p in out:
+    if p['id'] in PICK:
+        p['pick'] = 1
 pharm = {k: ph.get(k, []) for k in ('summary_ko', 'prices', 'phrases', 'storage_ko', 'customs_ko', 'unclear_ko')}
 with open(os.path.join(ROOT, 'data.js'), 'w', encoding='utf-8', newline='\n') as f:
     f.write('const PLACES = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
+    f.write('const SCEN = ' + json.dumps(scen, ensure_ascii=False, separators=(',', ':')) + ';\n')
     f.write('window.PHARM = ' + json.dumps(pharm, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
 print(len(out), 'places,', sum(1 for p in out if p.get('ll')), 'with coordinates')
