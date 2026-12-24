@@ -222,6 +222,15 @@ for p in load('area_places.json', {'places': []})['places']:
          'desc': p.get('desc') or '', 'note': '' if p.get('conf') == '2+' else '소개한 곳이 하나뿐이에요. 가기 전에 영업을 확인해요.',
          'rating': p.get('rating'), 'ratingSrc': re.sub(r'\((\d+) reviews?\)', r'(후기 \1건)', (p.get('ratingSrc') or '').replace('携程', '씨트립')), 'll': ll, 'approx': approx})
 
+# 3-1) 테마별 맛집: 새로 넣는 가게(좌표는 GCJ-02)와 이미 있는 가게의 고친 내용
+TH = load('themes.json', {'places': [], 'patch': {}, 'themes': []})
+th_menu = lambda a: [{'zh': m[0], 'ko': m[1], 'price': m[2] if len(m) > 2 else ''} for m in a]
+for p in TH['places']:
+    ll = to_gcj(p['lnglat'], 'gcj02')
+    add({**{k: v for k, v in p.items() if k != 'lnglat'}, 'cat': 'food', 'area': area_by_ll(ll), 'll': ll, 'approx': True, 'menu': th_menu(p.get('menu', []))})
+for zh, v in TH['patch'].items():
+    seen[norm(zh)].update({**v, **({'menu': th_menu(v['menu'])} if 'menu' in v else {})})
+
 # 4) 약국·병원
 # 좌표(WGS84): 병원은 OSM에서 찾은 값, 약국은 주소의 거리·번지로 잡은 대략 위치
 HOSP, SWH, JFS, NDJ, BML = (121.38432, 37.53442), (121.38672, 37.53841), (121.40010, 37.53186), (121.38784, 37.53592), (121.3952, 37.5430)
@@ -369,6 +378,19 @@ for sc in load('scenarios.json', []):
     if sc['k'] == 'depart':
         ids += AIR
     scen.append({'k': sc['k'], 'e': sc['e'], 't': sc['t'], 'tips': sc['tips'], 'ids': ids})
+themes, themed = [], set()
+for t in TH['themes']:
+    ids = list(AIR) if t['k'] == 'th_air' else []
+    for z in t['zh']:
+        if norm(z) not in byzh:
+            raise SystemExit('테마 %s에 없는 가게: %s' % (t['k'], z))
+        ids.append(byzh[norm(z)])
+    ids = [i for i in ids if any(p['id'] == i and p['cat'] == 'food' for p in out)]
+    themed |= set(ids)
+    themes.append({'k': t['k'], 'e': t['e'], 't': t['t'], 'tips': t['tips'], 'ids': ids})
+for p in out:
+    if p['cat'] == 'food' and p['id'] not in themed:
+        raise SystemExit('테마가 없는 맛집: ' + p['zh'])
 route = []
 for d in load('route.json', []):
     ids, notes = [], []
@@ -388,6 +410,7 @@ with open(os.path.join(ROOT, 'data.js'), 'w', encoding='utf-8', newline='\n') as
     f.write('const PLACES = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
     f.write('const ROUTE = ' + json.dumps(route, ensure_ascii=False, separators=(',', ':')) + ';\n')
     f.write('const SCEN = ' + json.dumps(scen, ensure_ascii=False, separators=(',', ':')) + ';\n')
+    f.write('const THEMES = ' + json.dumps(themes, ensure_ascii=False, separators=(',', ':')) + ';\n')
     f.write('window.PHARM = ' + json.dumps(pharm, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
 print(len(out), 'places,', sum(1 for p in out if p.get('ll')), 'with coordinates')

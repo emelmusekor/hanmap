@@ -167,7 +167,7 @@ body{color:var(--ink);font:16px/1.5 system-ui,"Malgun Gothic","Apple SD Gothic N
 <div id="big" role="dialog" aria-modal="true"><b class="zh" id="big-zh"></b><span id="big-ko"></span><button type="button" id="big-x">닫기</button></div>
 <div id="toast" role="status"></div>
 <script src="vendor/leaflet.js"></script>
-<script src="data.js"></script>
+<script src="data.js?v=1224"></script>
 <script>
 const AREAS = [
   ['zhifu_old', '구시가·바닷가'], ['zhifu_mall', '즈푸 시내'], ['laishan', '라이산'], ['kaifaqu', '개발구·푸산'],
@@ -194,7 +194,8 @@ const dpApp = p => 'dianping://searchshoplist?keyword=' + encodeURIComponent(kw(
 function toast(t) { const e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove('on'), 2000); }
 async function copy(t) { try { await navigator.clipboard.writeText(t); return true; } catch { return false; } }
 
-const SC = () => (st.trip ? ROUTE : SCEN).find(x => x.k === st.sc);
+const SC = () => (st.trip ? ROUTE : [...SCEN, ...THEMES]).find(x => x.k === st.sc);
+const isTh = () => !st.trip && st.sc.startsWith('th_');  // 테마별 맛집을 고른 상태
 const tripUrl = p => p.turl || (p.trip === 'train' ? 'https://kr.trip.com/trains/china/' : p.cat === 'hotel' ? 'https://kr.trip.com/hotels/list?city=533' : 'https://kr.trip.com/things-to-do/list?keyword=' + encodeURIComponent(kw(p).split(' ')[0]));
 function match(p) {
   if (st.sc) return SC().ids.includes(p.id);  // 상황을 고르면 그 장소들만
@@ -250,11 +251,12 @@ function draw() {
 }
 function chips() {
   ls('yp-st', st);
-  const n = k => { const c = st.cat; st.cat = k; const r = PLACES.filter(match).length; st.cat = c; return r; };
+  const n = k => { const c = st.cat, s = st.sc; st.cat = k; if (isTh()) st.sc = ''; const r = PLACES.filter(match).length; st.cat = c; st.sc = s; return r; };
   $('#cats').innerHTML = [['all', '모두'], ['fav', '★ 별표'], ['plan', '내 일정'], ...CATS].map(c => [c, n(c[0])]).filter(x => x[1] || x[0][0] === 'all' || x[0][0] === 'fav' || x[0][0] === st.cat)
     .map(([c, k]) => `<button class="chip" type="button" data-c="${c[0]}" aria-pressed="${st.cat === c[0]}">${c[2] ? c[2] + ' ' : ''}${c[1]}<small>${k}</small></button>`).join('');
-  $('#scen').innerHTML = (st.trip ? ROUTE : SCEN).filter(x => x.ids.length).map(x => `<button class="chip sc" type="button" data-s="${x.k}" aria-pressed="${st.sc === x.k}">${x.e} ${x.t}</button>`).join('');
-  $('#cats').style.display = st.sc || st.trip ? 'none' : ''; $('#map').classList.toggle('sc', !!st.sc);
+  const food = !st.trip && st.cat === 'food';
+  $('#scen').innerHTML = (st.trip || food ? '' : '<button class="chip sc" type="button" data-s="_food" aria-pressed="false">🍽 테마별 맛집</button>') + (st.trip ? ROUTE : food ? THEMES : SCEN).filter(x => x.ids.length).map(x => `<button class="chip sc" type="button" data-s="${x.k}" aria-pressed="${st.sc === x.k}">${x.e} ${x.t}</button>`).join('');
+  $('#cats').style.display = (st.sc && !isTh()) || st.trip ? 'none' : ''; $('#map').classList.toggle('sc', !!st.sc);
 }
 let rline = null;
 function drawRoute() {
@@ -280,7 +282,7 @@ function sheetHtml(p) {
 ${p.desc ? `<p class="desc">${esc(p.desc)}</p>` : ''}${[['입장권', p.tk], ['섬 안내', p.isl]].map(([h, a]) => a ? `<div class="tk"><b>${h}</b>${a.filter(r => r[1]).map(r => `<p><i>${r[0]}</i> ${esc(r[1])}</p>`).join('')}</div>` : '').join('')}${p.xn ? `<p class="xn"><b>샤오훙수 평</b> ${esc(p.xn)}${p.xc ? `<br><span>주의: ${esc(p.xc)}</span>` : ''}</p>` : ''}${menu}
 ${p.addr ? `<p class="addr zh">${esc(p.addr)}${p.phone ? ' · ' + esc(p.phone) : ''}${p.hours ? ' · ' + esc(p.hours) : ''}</p>` : ''}
 ${p.note ? `<p class="note">${esc(p.note)}</p>` : ''}
-${st.sc && !p.tmp ? '<button class="scb scback" type="button">‹ ' + esc(SC().t) + ' 순서 보기</button>' : ''}
+${st.sc && !p.tmp ? '<button class="scb scback" type="button">‹ ' + esc(SC().t) + (isTh() ? ' 목록 보기</button>' : ' 순서 보기</button>') : ''}
 ${p.trip === 'train' || ['hotel', 'sight'].includes(p.cat) ? `<a class="b-trip" href="${tripUrl(p)}" target="_blank" rel="noopener">${p.trip === 'train' ? '트립닷컴에서 기차표 예매' : p.cat === 'hotel' ? (p.turl ? '트립닷컴에서 이 숙소 예약' : '트립닷컴 옌타이 숙소 목록') : '트립닷컴에서 입장권 찾기'}</a>` : ''}
 ${p.cat === 'pharm' ? '<button class="phr rxg" type="button"><b style="font-size:15px">마운자로 사는 순서·값·보관·입국 안내</b></button>' : ''}
 <div class="btns"><a class="b-amap" href="${amapUrl(p)}" target="_blank" rel="noopener">고덕지도에서 보기</a><a class="b-dp" href="${dpWeb(p)}" target="_blank" rel="noopener">다중뎬핑에서 보기</a><button class="b-cp" type="button">이름 복사</button></div>`;
@@ -343,9 +345,11 @@ function list() {
   const hit = PLACES.filter(match);
   $('#ptitle').textContent = '목록 ' + hit.length + '곳';
   let h = `<div class="ptool"><button type="button" id="favplan">내 일정 ${PLACES.filter(p => p.plan).length}곳 모두 별표</button><button type="button" id="favlink">별표 ${fav.size}곳 링크 복사</button>${fav.size ? '<button type="button" id="favclear">별표 모두 지우기</button>' : ''}</div>` + (st.cat === 'pharm' ? pharmInfo() : '');
-  for (const a of [...AREAS, ['', '그 밖']]) {
-    const g = hit.filter(p => (AN[p.area] ? p.area : '') === a[0]); if (!g.length) continue;
-    h += `<h2>${a[1]}</h2>` + g.map(p => { const c = CI[p.cat] || CI.other; return `<div class="it" role="button" tabindex="0" data-id="${esc(p.id)}"><em style="--k:${c[3]}">${c[2]}</em><span><b>${esc(p.ko)}</b><small class="zh">${esc(p.zh)}${p.rd ? ` <span class="rd">${esc(p.rd)}</span>` : ''}</small></span>${p.rating ? `<u>${esc(p.rating)}</u>` : ''}<button class="sb" type="button" aria-pressed="${fav.has(p.id)}" aria-label="별표">★</button></div>`; }).join('');
+  const groups = st.cat === 'food' && !(st.sc && !isTh()) ? THEMES.map(t => [t.e + ' ' + t.t, t.ids.map(id => BYID[id]).filter(p => hit.includes(p))]).filter(g => !isTh() || g[0].endsWith(SC().t))
+    : [...AREAS, ['', '그 밖']].map(a => [a[1], hit.filter(p => (AN[p.area] ? p.area : '') === a[0])]);
+  for (const [title, g] of groups) {
+    if (!g.length) continue;
+    h += `<h2>${title}</h2>` + g.map(p => { const c = CI[p.cat] || CI.other; return `<div class="it" role="button" tabindex="0" data-id="${esc(p.id)}"><em style="--k:${c[3]}">${c[2]}</em><span><b>${esc(p.ko)}</b><small class="zh">${esc(p.zh)}${p.rd ? ` <span class="rd">${esc(p.rd)}</span>` : ''}</small></span>${p.rating ? `<u>★ ${esc(p.rating)}</u>` : ''}<button class="sb" type="button" aria-pressed="${fav.has(p.id)}" aria-label="별표">★</button></div>`; }).join('');
   }
   $('#plist').innerHTML = h || '<p class="empty">찾는 곳이 없어요.</p>';
 }
@@ -371,12 +375,13 @@ $('#cats').onclick = e => { const b = e.target.closest('[data-c]'); if (!b) retu
 const fitTo = pts => { if (pts.length) map.fitBounds(L.latLngBounds(pts.map(p => [p.ll[1], p.ll[0]])).pad(0.2), {maxZoom: 16, paddingTopLeft: [0, 110], paddingBottomRight: [0, Math.min(innerHeight * 0.45, 360)]}); };
 function scSheet() {
   const x = SC(); if (!x) return; cur = null;
-  const rows = x.ids.map((id, i) => { const p = BYID[id], c = CI[p.cat] || CI.other; return `<div class="it" role="button" tabindex="0" data-id="${esc(id)}"><em class="no" style="--k:${c[3]}">${i + 1}</em><span><b>${esc(p.ko)}</b><small${x.notes ? '' : ' class="zh"'}>${esc(x.notes ? x.notes[i] : p.zh)}</small></span></div>`; }).join('');
-  const s = $('#sheet'); s.innerHTML = `<div class="hd"><div><span class="ko">${x.e} ${esc(x.t)}</span></div><button class="ib x scx" type="button" aria-label="닫기">✕</button></div><ul class="sct">${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>${rows}<button class="scb scfav" type="button">이 ${x.ids.length}곳 모두 별표</button> <button class="scb scoff" type="button">${st.trip ? '여행모드 끄기' : '상황 끄기'}</button>`;
+  const rows = x.ids.map((id, i) => { const p = BYID[id], c = CI[p.cat] || CI.other; return `<div class="it" role="button" tabindex="0" data-id="${esc(id)}"><em class="no" style="--k:${c[3]}">${i + 1}</em><span><b>${esc(p.ko)}</b><small${x.notes ? '' : ' class="zh"'}>${esc(x.notes ? x.notes[i] : p.zh)}</small></span>${isTh() && p.rating ? `<u>★ ${esc(p.rating)}</u>` : ''}</div>`; }).join('');
+  const s = $('#sheet'); s.innerHTML = `<div class="hd"><div><span class="ko">${x.e} ${esc(x.t)}</span></div><button class="ib x scx" type="button" aria-label="닫기">✕</button></div><ul class="sct">${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>${rows}<button class="scb scfav" type="button">이 ${x.ids.length}곳 모두 별표</button> <button class="scb scoff" type="button">${st.trip ? '여행모드 끄기' : isTh() ? '맛집 모두 보기' : '상황 끄기'}</button>`;
   s.scrollTop = 0; s.classList.add('on', 'scs');
 }
 $('#scen').onclick = e => {
   const b = e.target.closest('[data-s]'); if (!b) return;
+  if (b.dataset.s === '_food') { st.cat = 'food'; st.sc = ''; st.fv = false; st.q = ''; $('#q').value = ''; tripUi(); closeSheet(); refresh(); $('#scen').scrollLeft = 0; return toast('먹고 싶은 음식을 골라요'); }
   st.sc = st.sc === b.dataset.s && !st.trip ? '' : b.dataset.s; st.fv = false; closeSheet(); refresh();
   if (st.trip) ls('yp-day', st.sc);
   if (st.sc) { fitTo(PLACES.filter(p => p.ll && match(p))); scSheet(); }

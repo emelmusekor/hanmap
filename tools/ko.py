@@ -9,7 +9,7 @@ from pypinyin import lazy_pinyin, Style, load_phrases_dict
 load_phrases_dict({'朝阳': [['cháo'], ['yáng']], '朝阳街': [['cháo'], ['yáng'], ['jiē']], '芝罘': [['zhī'], ['fú']], '牟平': [['mù'], ['píng']], '长岛': [['cháng'], ['dǎo']], '莱州': [['lái'], ['zhōu']],
                    '栖霞': [['qī'], ['xiá']], '大悦城': [['dà'], ['yuè'], ['chéng']], '所城里': [['suǒ'], ['chéng'], ['lǐ']],
                    '蓬莱阁': [['péng'], ['lái'], ['gé']], '养马岛': [['yǎng'], ['mǎ'], ['dǎo']], '长江路': [['cháng'], ['jiāng'], ['lù']],
-                   '重庆': [['chóng'], ['qìng']], '银行': [['yín'], ['háng']], '乐天': [['lè'], ['tiān']], '南长山': [['nán'], ['cháng'], ['shān']],
+                   '重庆': [['chóng'], ['qìng']],  '便宜坊': [['biàn'], ['yí'], ['fāng']], '银行': [['yín'], ['háng']], '乐天': [['lè'], ['tiān']], '南长山': [['nán'], ['cháng'], ['shān']],
                    '北长山': [['běi'], ['cháng'], ['shān']], '长山': [['cháng'], ['shān']], '大柳行': [['dà'], ['liǔ'], ['háng']]})
 
 INIT = {'b': 'ㅂ', 'p': 'ㅍ', 'm': 'ㅁ', 'f': 'ㅍ', 'd': 'ㄷ', 't': 'ㅌ', 'n': 'ㄴ', 'l': 'ㄹ', 'g': 'ㄱ', 'k': 'ㅋ', 'h': 'ㅎ',
@@ -179,7 +179,7 @@ def reading(zh):
     import jieba, logging
     jieba.setLogLevel(logging.WARNING)
     if not getattr(reading, 'ready', False):
-        for w in ('穆峰达', '替尔泊肽', '注射液', '大药房', '毓璜顶', '所城里', '朝阳街', '蓬莱小面', '鲅鱼水饺', '海肠捞饭', '芝罘'):
+        for w in ('穆峰达', '替尔泊肽', '注射液', '大药房', '毓璜顶', '所城里', '朝阳街', '蓬莱小面', '鲅鱼水饺', '海肠捞饭', '芝罘', '便宜坊', '红米肠粉', '流沙包', '艇仔粥'):
             jieba.add_word(w)
         reading.ready = True
     s = (zh or '').replace('（', '(').replace('）', ')')
