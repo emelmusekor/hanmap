@@ -348,6 +348,10 @@ for p in out:
         if not d:
             raise SystemExit('숙박료가 없다: ' + p['zh'])
         p['hp'], p['won'] = hprows(d), d.get('total') or 0
+        if d.get('ll'):  # 트립닷컴에 실린 고덕 좌표(GCJ-02)
+            p['ll'] = d['ll']
+            p['area'] = area_by_ll(p['ll'])
+            p.pop('approx', None)
         p['turl'] = f"https://kr.trip.com/hotels/detail/?hotelId={d['id']}&checkIn={HP['checkIn']}&checkOut={HP['checkOut']}&adult=2&children=0&crn=1&curr=KRW&locale=ko-KR"
         if d.get('rating'):
             p['rating'], p['ratingSrc'] = d['rating'], f"트립닷컴 10점 만점 (후기 {d['rev']}건)"
