@@ -226,8 +226,8 @@ for p in load('area_places.json', {'places': []})['places']:
 TH = load('themes.json', {'places': [], 'patch': {}, 'themes': []})
 th_menu = lambda a: [{'zh': m[0], 'ko': m[1], 'price': m[2] if len(m) > 2 else ''} for m in a]
 for p in TH['places']:
-    ll = to_gcj(p['lnglat'], 'gcj02')
-    add({**{k: v for k, v in p.items() if k != 'lnglat'}, 'cat': 'food', 'area': area_by_ll(ll), 'll': ll, 'approx': True, 'menu': th_menu(p.get('menu', []))})
+    ll = to_gcj(p.get('lnglat'), 'gcj02')
+    add({**{k: v for k, v in p.items() if k != 'lnglat'}, 'cat': 'food', 'area': area_by_ll(ll) if ll else p['area'], 'll': ll, 'approx': True, 'menu': th_menu(p.get('menu', []))})
 for zh, v in TH['patch'].items():
     seen[norm(zh)].update({**v, **({'menu': th_menu(v['menu'])} if 'menu' in v else {})})
 
@@ -377,7 +377,10 @@ for sc in load('scenarios.json', []):
             print('!! scenario', sc['k'], 'missing', z)
     if sc['k'] == 'depart':
         ids += AIR
-    scen.append({'k': sc['k'], 'e': sc['e'], 't': sc['t'], 'tips': sc['tips'], 'ids': ids})
+    # seq: 적힌 차례대로 가는 상황(번호와 길 선이 나온다). 나머지는 골라 가는 목록이라 번호가 없다
+    if sc.get('seq') and len(sc['notes']) != len(ids):
+        raise SystemExit('순서 상황의 장소가 빠졌다: ' + sc['k'])
+    scen.append({'k': sc['k'], 'e': sc['e'], 't': sc['t'], 'tips': sc['tips'], 'ids': ids, **({'seq': 1, 'notes': sc['notes']} if sc.get('seq') else {})})
 themes, themed = [], set()
 for t in TH['themes']:
     ids = list(AIR) if t['k'] == 'th_air' else []
