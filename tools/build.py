@@ -403,6 +403,17 @@ for d in load('route.json', []):
         else:
             print('!! route', d['k'], 'missing', z)
     route.append({'k': d['k'], 'e': '', 't': d['t'], 'tips': d['tips'], 'ids': ids, 'notes': notes})
+# 며칠째인지는 route.json 하나만 따른다. 옛 일정의 'N일차 …' 문장은 지운다
+for p in out:
+    days = [d['k'][1:] for d in route if p['id'] in d['ids']]
+    p.pop('day', None)
+    if days:
+        p['day'], p['plan'] = '·'.join(days), True
+    for f in ('desc', 'note'):
+        if re.search(r'\d일차', p.get(f) or '') and p['id'] not in ('ap_0',) and p['cat'] != 'transit':
+            p[f] = ' '.join(x for x in re.split(r'(?<=[가-힣)]\.) ', p[f]) if not re.search(r'\d일차', x)).strip()
+            if not p[f]:
+                del p[f]
 # 여행모드에 남길 곳: 샤오훙수에서 두 편 이상 추천된 곳과 꼭 필요한 교통·약국·공항 식당
 PICK = {byzh[norm(z)] for z in ('烟台蓬莱国际机场', '烟台站', '烟台毓璜顶医院', '漱玉平民大药房 (毓璜顶店)', '燕喜堂 (庆善街店)') if norm(z) in byzh} | set(AIR[:2])
 for p in out:
