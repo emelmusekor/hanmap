@@ -227,7 +227,7 @@ TH = load('themes.json', {'places': [], 'patch': {}, 'themes': []})
 th_menu = lambda a: [{'zh': m[0], 'ko': m[1], 'price': m[2] if len(m) > 2 else ''} for m in a]
 for p in TH['places']:
     ll = to_gcj(p.get('lnglat'), 'gcj02')
-    add({**{k: v for k, v in p.items() if k != 'lnglat'}, 'cat': 'food', 'area': area_by_ll(ll) if ll else p['area'], 'll': ll, 'approx': True, 'menu': th_menu(p.get('menu', []))})
+    add({**{k: v for k, v in p.items() if k != 'lnglat'}, 'cat': p.get('cat', 'food'), 'area': area_by_ll(ll) if ll else p['area'], 'll': ll, 'approx': True, 'menu': th_menu(p.get('menu', []))})
 for zh, v in TH['patch'].items():
     seen[norm(zh)].update({**v, **({'menu': th_menu(v['menu'])} if 'menu' in v else {})})
 
@@ -390,7 +390,9 @@ for t in TH['themes']:
         ids.append(byzh[norm(z)])
     ids = [i for i in ids if any(p['id'] == i and p['cat'] == 'food' for p in out)]
     themed |= set(ids)
-    themes.append({'k': t['k'], 'e': t['e'], 't': t['t'], 'tips': t['tips'], 'ids': ids})
+    if t.get('notes') and len(t['notes']) != len(ids):
+        raise SystemExit('테마 설명 수가 맞지 않는다: ' + t['k'])
+    themes.append({'k': t['k'], 'e': t['e'], 't': t['t'], 'tips': t['tips'], 'ids': ids, **({'notes': t['notes']} if t.get('notes') else {})})
 for p in out:
     if p['cat'] == 'food' and p['id'] not in themed:
         raise SystemExit('테마가 없는 맛집: ' + p['zh'])
