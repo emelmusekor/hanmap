@@ -312,22 +312,47 @@ HLL = {'张裕解百纳1892酒店(烟台山景区朝阳步行街店)': ([121.400
 def hrate(h):
     m = re.search(r'후기 ([\d,]+)건', h.get('ratingSrc') or '')
     return str(h['rating']), '트립닷컴 10점 만점' + (' (후기 %s건)' % m.group(1) if m else '')
-def hprice(h):
-    m = re.search(r'KRW ([\d,]+)', h.get('price') or '')
-    return ('트립닷컴 참고가 1박 약 %s원 (2026년 12월 말 기준이고 1월 값은 달라요)' % m.group(1)) if m else ''
+# 숙박료는 hotel_prices.json(2027-01-12~15, 3박, 2명, 침대 2개 방, 무료 취소) 하나만 따른다
+HP = load('hotel_prices.json', {'hotels': {}})
+def won(n):
+    return f'{n:,}원'
+def hprows(d):
+    if not d.get('total'):
+        return [['트윈룸', '1월 12~15일에는 트윈룸이 없어요. 침대 하나짜리 방만 나와요.'], ['확인한 날', '2026년 12월 24일 · 트립닷컴']]
+    yuan = round(d['total'] / HP['nights'] / 200)
+    bf = {0: '조식 없음', 1: '조식 1인 포함'}.get(d['bf'], '조식 2인 포함')
+    rows = [['3박 합계', f"{won(d['total'])} · {bf} · 세금 포함"], ['1박', f"{won(round(d['total'] / HP['nights']))} (약 {yuan}위안)"], ['방', f"{d['room']} · {d['bed']} · {d['size']}"]]
+    if d.get('btotal') and d['bf'] < 2:
+        rows.append(['조식 2인 포함', f"3박 {won(d['btotal'])} (1박 약 {round(d['btotal'] / HP['nights'] / 200)}위안)" + (f" · {d['broom']}" if d['broom'] != d['room'] else '')])
+    m = re.search(r'(\d+)월 (\d+)일 ([\d:]+)', d['cancel'])
+    rows.append(['취소', f'{m[1]}월 {m[2]}일 {m[3]} 전까지 무료' if m else '취소하면 돌려받지 못해요'])
+    rows.append(['확인한 날', '2026년 12월 24일 · 트립닷컴 · 예약할 때 값이 달라질 수 있어요'])
+    return rows
 byn = {norm(p['zh']): p for p in out}
 for h in HI.get('existing', []):
     o = byn.get(norm(h['zh']))
     if o and h.get('rating'):
         o['rating'], o['ratingSrc'] = hrate(h)
         o['turl'] = h.get('tripUrl') or ''
-        o['note'] = ' '.join(x for x in (o.get('note'), hprice(h)) if x)
+        pass
 for h in HI.get('hotels', []):
     ll, cs = HLL[h['zh']]
     ll = to_gcj(ll, cs)
     r, rs = hrate(h)
     out.append({'id': 'ht' + hashlib.md5(norm(h['zh']).encode('utf-8')).hexdigest()[:7], 'ko': h['ko'], 'zh': h['zh'], 'area': area_by_ll(ll), 'cat': 'hotel', 'desc': h['why'],
-                'note': ' '.join(x for x in ((h.get('caution') or ''), hprice(h)) if x), 'addr': h['addr'], 'rating': r, 'ratingSrc': rs, 'turl': h.get('tripUrl') or '', 'll': ll, 'approx': cs == 'gcj02'})
+                'note': re.sub(r' ?(참고 가격이 다른 호텔보다 높아요\. )?두 가격 표시의 차이가 커서 날짜를 넣고 다시 확인해야 해요\.', '', h.get('caution') or '').strip(), 'addr': h['addr'], 'rating': r, 'ratingSrc': rs, 'turl': h.get('tripUrl') or '', 'll': ll, 'approx': cs == 'gcj02'})
+HPI = {norm(z): d for z, d in HP['hotels'].items()}
+for p in out:
+    if p['cat'] == 'hotel':
+        d = HPI.get(norm(p['zh']))
+        if not d:
+            raise SystemExit('숙박료가 없다: ' + p['zh'])
+        p['hp'], p['won'] = hprows(d), d.get('total') or 0
+        p['turl'] = f"https://kr.trip.com/hotels/detail/?hotelId={d['id']}&checkIn={HP['checkIn']}&checkOut={HP['checkOut']}&adult=2&children=0&crn=1&curr=KRW&locale=ko-KR"
+        if d.get('rating'):
+            p['rating'], p['ratingSrc'] = d['rating'], f"트립닷컴 10점 만점 (후기 {d['rev']}건)"
+        if not p.get('note'):
+            p.pop('note', None)
 ll = to_gcj([121.3937, 37.6037], 'wgs84')
 out.append({'id': 'is_zhifudao', 'ko': '즈푸다오 (즈푸도)', 'zh': '芝罘岛', 'area': 'zhifu_mall', 'cat': 'sight', 'desc': '모래톱으로 뭍과 이어진 섬이에요. 라오예산(298m), 둥커우촌(일출), 시커우촌(해넘이)이 있어요.', 'll': ll, 'approx': True})
 byn = {norm(p['zh']): p for p in out}
@@ -380,6 +405,13 @@ for sc in load('scenarios.json', []):
     # seq: 적힌 차례대로 가는 상황(번호와 길 선이 나온다). 나머지는 골라 가는 목록이라 번호가 없다
     if sc.get('seq') and len(sc['notes']) != len(ids):
         raise SystemExit('순서 상황의 장소가 빠졌다: ' + sc['k'])
+    if sc['k'] == 'stay':  # 숙소는 모두 넣고 트윈룸 값이 싼 순서로 세운다
+        AR = {'zhifu_old': '구시가', 'zhifu_mall': '쒀청리·완다·역', 'kaifaqu': '개발구 바닷가', 'laishan': '라이산', 'penglai': '펑라이', 'far': '공항'}
+        hs = sorted((p for p in out if p['cat'] == 'hotel'), key=lambda p: (not p['won'], p['won']))
+        ids = [p['id'] for p in hs]
+        scen.append({'k': sc['k'], 'e': sc['e'], 't': sc['t'], 'tips': sc['tips'], 'ids': ids, 'notes': [
+            ('라이산 바닷가' if p['area'] == 'zhifu_mall' and p['ll'][0] > 121.42 else AR[p['area']]) + ' · ' + ((f"3박 {won(p['won'])} · " + p['hp'][0][1].split(' · ')[1]) if p['won'] else '트윈룸 없음') for p in hs]})
+        continue
     scen.append({'k': sc['k'], 'e': sc['e'], 't': sc['t'], 'tips': sc['tips'], 'ids': ids, **({'seq': 1, 'notes': sc['notes']} if sc.get('seq') else {})})
 themes, themed = [], set()
 for t in TH['themes']:

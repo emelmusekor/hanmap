@@ -168,7 +168,7 @@ body{color:var(--ink);font:16px/1.5 system-ui,"Malgun Gothic","Apple SD Gothic N
 <div id="big" role="dialog" aria-modal="true"><b class="zh" id="big-zh"></b><span id="big-ko"></span><button type="button" id="big-x">닫기</button></div>
 <div id="toast" role="status"></div>
 <script src="vendor/leaflet.js"></script>
-<script src="data.js?v=1224e"></script>
+<script src="data.js?v=1224f"></script>
 <script>
 const AREAS = [
   ['zhifu_old', '구시가·바닷가'], ['zhifu_mall', '즈푸 시내'], ['laishan', '라이산'], ['kaifaqu', '개발구·푸산'],
@@ -284,7 +284,7 @@ function sheetHtml(p) {
   const menu = (p.menu || []).length ? '<ul class="menu">' + p.menu.map(m => `<li><b class="zh">${esc(m.zh)}</b>${m.rd ? ` <span class="rd">${esc(m.rd)}</span>` : ''} · ${esc(m.ko)}${m.price ? ' · ' + esc(m.price) : ''}</li>`).join('') + '</ul>' : '';
   return `<div class="hd"><div><span class="ko">${esc(p.ko)} <small class="kc">${p.tmp ? p.kn : c[1]}</small></span><span class="zh">${esc(p.zh)}${p.rd ? ` <span class="rd">${esc(p.rd)}</span>` : ''}</span></div>${p.tmp ? '' : `<button class="ib fav" type="button" aria-pressed="${fav.has(p.id)}" aria-label="별표">★</button>`}<button class="ib x" type="button" aria-label="닫기">✕</button></div>
 <div class="tags">${tags.join('')}</div>
-${p.desc ? `<p class="desc">${esc(p.desc)}</p>` : ''}${[['입장권', p.tk], ['섬 안내', p.isl]].map(([h, a]) => a ? `<div class="tk"><b>${h}</b>${a.filter(r => r[1]).map(r => `<p><i>${r[0]}</i> ${esc(r[1])}</p>`).join('')}</div>` : '').join('')}${p.xn ? `<p class="xn"><b>샤오훙수 평</b> ${esc(p.xn)}${p.xc ? `<br><span>주의: ${esc(p.xc)}</span>` : ''}</p>` : ''}${menu}
+${p.desc ? `<p class="desc">${esc(p.desc)}</p>` : ''}${[['1월 12~15일 트윈룸 값', p.hp], ['입장권', p.tk], ['섬 안내', p.isl]].map(([h, a]) => a ? `<div class="tk"><b>${h}</b>${a.filter(r => r[1]).map(r => `<p><i>${r[0]}</i> ${esc(r[1])}</p>`).join('')}</div>` : '').join('')}${p.xn ? `<p class="xn"><b>샤오훙수 평</b> ${esc(p.xn)}${p.xc ? `<br><span>주의: ${esc(p.xc)}</span>` : ''}</p>` : ''}${menu}
 ${p.addr ? `<p class="addr zh">${esc(p.addr)}${p.phone ? ' · ' + esc(p.phone) : ''}${p.hours ? ' · ' + esc(p.hours) : ''}</p>` : ''}
 ${p.note ? `<p class="note">${esc(p.note)}</p>` : ''}
 ${st.sc && !p.tmp ? '<button class="scb scback" type="button">‹ ' + esc(SC().t) + (isSeq() ? ' 순서 보기</button>' : ' 목록 보기</button>') : ''}
