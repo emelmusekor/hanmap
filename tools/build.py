@@ -355,6 +355,9 @@ for p in out:
         p['turl'] = f"https://kr.trip.com/hotels/detail/?hotelId={d['id']}&checkIn={HP['checkIn']}&checkOut={HP['checkOut']}&adult=2&children=0&crn=1&curr=KRW&locale=ko-KR"
         if d.get('rating'):
             p['rating'], p['ratingSrc'] = d['rating'], f"트립닷컴 10점 만점 (후기 {d['rev']}건)"
+        p.pop('plan', None)
+        if p['zh'] == HP.get('pick'):  # 정한 숙소
+            p['plan'], p['note'] = True, HP['pickNote'] + ' ' + (p.get('note') or '')
         if not p.get('note'):
             p.pop('note', None)
 ll = to_gcj([121.3937, 37.6037], 'wgs84')
@@ -411,10 +414,10 @@ for sc in load('scenarios.json', []):
         raise SystemExit('순서 상황의 장소가 빠졌다: ' + sc['k'])
     if sc['k'] == 'stay':  # 숙소는 모두 넣고 트윈룸 값이 싼 순서로 세운다
         AR = {'zhifu_old': '구시가', 'zhifu_mall': '쒀청리·완다·역', 'kaifaqu': '개발구 바닷가', 'laishan': '라이산', 'penglai': '펑라이', 'far': '공항'}
-        hs = sorted((p for p in out if p['cat'] == 'hotel'), key=lambda p: (not p['won'], p['won']))
+        hs = sorted((p for p in out if p['cat'] == 'hotel'), key=lambda p: (p['zh'] != HP.get('pick'), not p['won'], p['won']))
         ids = [p['id'] for p in hs]
         scen.append({'k': sc['k'], 'e': sc['e'], 't': sc['t'], 'tips': sc['tips'], 'ids': ids, 'notes': [
-            ('라이산 바닷가' if p['area'] == 'zhifu_mall' and p['ll'][0] > 121.42 else AR[p['area']]) + ' · ' + ((f"3박 {won(p['won'])} · " + p['hp'][0][1].split(' · ')[1]) if p['won'] else '트윈룸 없음') for p in hs]})
+            ('정한 숙소 · ' if p['zh'] == HP.get('pick') else '') + ('라이산 바닷가' if p['area'] == 'zhifu_mall' and p['ll'][0] > 121.42 else AR[p['area']]) + ' · ' + ((f"3박 {won(p['won'])} · " + p['hp'][0][1].split(' · ')[1]) if p['won'] else '트윈룸 없음') for p in hs]})
         continue
     scen.append({'k': sc['k'], 'e': sc['e'], 't': sc['t'], 'tips': sc['tips'], 'ids': ids, **({'seq': 1, 'notes': sc['notes']} if sc.get('seq') else {})})
 themes, themed = [], set()

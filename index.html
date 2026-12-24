@@ -168,7 +168,7 @@ body{color:var(--ink);font:16px/1.5 system-ui,"Malgun Gothic","Apple SD Gothic N
 <div id="big" role="dialog" aria-modal="true"><b class="zh" id="big-zh"></b><span id="big-ko"></span><button type="button" id="big-x">닫기</button></div>
 <div id="toast" role="status"></div>
 <script src="vendor/leaflet.js"></script>
-<script src="data.js?v=1224g"></script>
+<script src="data.js?v=1225a"></script>
 <script>
 const AREAS = [
   ['zhifu_old', '구시가·바닷가'], ['zhifu_mall', '즈푸 시내'], ['laishan', '라이산'], ['kaifaqu', '개발구·푸산'],
@@ -200,6 +200,8 @@ const isTh = () => !st.trip && st.sc.startsWith('th_');  // 테마별 맛집을 
 // 번호와 선은 차례대로 가는 길(여행모드, seq 상황)에서만 나와요
 const isSeq = () => !!SC() && (st.trip || !!SC().seq);
 const km = (a, b) => Math.hypot((a.ll[0] - b.ll[0]) * 88.3, (a.ll[1] - b.ll[1]) * 111.2) * 1.3;  // 직선거리에 1.3을 곱한 어림값
+// 순서 번호: 숙소는 번호 대신 '숙'으로 적고 셈에서 뺀다
+const seqNo = (ids, i) => BYID[ids[i]].cat === 'hotel' ? '숙' : ids.slice(0, i + 1).filter(d => BYID[d].cat !== 'hotel').length;
 const step = (a, b) => { if (!a.ll || !b.ll) return ''; const d = km(a, b); return d < 0.06 ? '바로 옆' : d <= 1.6 ? '걸어서 약 ' + Math.max(1, Math.round(d * 1000 / 70)) + '분' : '택시로 약 ' + Math.round(d) + 'km'; };
 const tripUrl = p => p.turl || (p.trip === 'train' ? 'https://kr.trip.com/trains/china/' : p.cat === 'hotel' ? 'https://kr.trip.com/hotels/list?city=533' : 'https://kr.trip.com/things-to-do/list?keyword=' + encodeURIComponent(kw(p).split(' ')[0]));
 function match(p) {
@@ -243,7 +245,7 @@ const short = p => p.ko.replace(/\s*\(.*$/, '');
 function icon(p) {
   const c = CI[p.cat] || CI.other;
   return L.divIcon({className: '', iconSize: [30, 30], iconAnchor: [15, 36],
-    html: `<div class="pin${p.approx ? ' ap' : ''}${fav.has(p.id) ? ' fv' : ''}${p.plan ? ' pl' : ''}${cur === p.id ? ' on' : ''}" style="--k:${c[3]}"><i><s>${isSeq() ? SC().ids.indexOf(p.id) + 1 : c[2]}</s></i><b>${esc(short(p))}</b></div>`});
+    html: `<div class="pin${p.approx ? ' ap' : ''}${fav.has(p.id) ? ' fv' : ''}${p.plan ? ' pl' : ''}${cur === p.id ? ' on' : ''}" style="--k:${c[3]}"><i><s>${isSeq() ? seqNo(SC().ids, SC().ids.indexOf(p.id)) : c[2]}</s></i><b>${esc(short(p))}</b></div>`});
 }
 const layer = L.layerGroup().addTo(map);
 function draw() {
@@ -382,9 +384,9 @@ function scSheet() {
   const x = SC(); if (!x) return; cur = null;
   const sq = isSeq(), rows = x.ids.map((id, i) => {
     const p = BYID[id], c = CI[p.cat] || CI.other, next = sq && BYID[x.ids[i + 1]], go = next ? step(p, next) : '';
-    return `<div class="it" role="button" tabindex="0" data-id="${esc(id)}"><em${sq ? ' class="no"' : ''} style="--k:${c[3]}">${sq ? i + 1 : c[2]}</em><span><b>${esc(p.ko)}</b><small${x.notes ? '' : ' class="zh"'}>${esc(x.notes ? x.notes[i] : (AN[p.area] ? AN[p.area] + ' · ' : '') + p.zh)}</small></span>${!sq && p.rating ? `<u>★ ${esc(p.rating)}</u>` : ''}</div>${go ? `<div class="go">↓ ${go}</div>` : ''}`;
+    return `<div class="it" role="button" tabindex="0" data-id="${esc(id)}"><em${sq ? ' class="no"' : ''} style="--k:${c[3]}">${sq ? seqNo(x.ids, i) : c[2]}</em><span><b>${esc(p.ko)}</b><small${x.notes ? '' : ' class="zh"'}>${esc(x.notes ? x.notes[i] : (AN[p.area] ? AN[p.area] + ' · ' : '') + p.zh)}</small></span>${!sq && p.rating ? `<u>★ ${esc(p.rating)}</u>` : ''}</div>${go ? `<div class="go">↓ ${go}</div>` : ''}`;
   }).join('');
-  const s = $('#sheet'); s.innerHTML = `<div class="hd"><div><span class="ko">${x.e} ${esc(x.t)}</span></div><button class="ib x scx" type="button" aria-label="닫기">✕</button></div><ul class="sct">${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>${rows}<button class="scb scfav" type="button">이 ${x.ids.length}곳 모두 별표</button> <button class="scb scoff" type="button">${st.trip ? '여행모드 끄기' : isTh() ? '맛집 모두 보기' : '상황 끄기'}</button>`;
+  const s = $('#sheet'); s.innerHTML = `<div class="hd"><div><span class="ko">${x.e} ${esc(x.t)}</span></div><button class="ib x scx" type="button" aria-label="닫기">✕</button></div><ul class="sct">${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>${rows}<button class="scb scfav" type="button">이 ${new Set(x.ids).size}곳 모두 별표</button> <button class="scb scoff" type="button">${st.trip ? '여행모드 끄기' : isTh() ? '맛집 모두 보기' : '상황 끄기'}</button>`;
   s.scrollTop = 0; s.classList.add('on', 'scs');
 }
 $('#scen').onclick = e => {
