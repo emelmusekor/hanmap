@@ -317,16 +317,21 @@ HP = load('hotel_prices.json', {'hotels': {}})
 def won(n):
     return f'{n:,}원'
 def hprows(d):
+    day = f"2026년 12월 {int(d['when'][-2:])}일 · 트립닷컴"
     if not d.get('total'):
-        return [['트윈룸', '1월 12~15일에는 트윈룸이 없어요. 침대 하나짜리 방만 나와요.'], ['확인한 날', '2026년 12월 24일 · 트립닷컴']]
+        return [['트윈룸', '1월 12~15일에는 트윈룸이 없어요. 침대 하나짜리 방만 나와요.'], ['확인한 날', day]]
     yuan = round(d['total'] / HP['nights'] / 200)
     bf = {0: '조식 없음', 1: '조식 1인 포함'}.get(d['bf'], '조식 2인 포함')
     rows = [['3박 합계', f"{won(d['total'])} · {bf} · 세금 포함"], ['1박', f"{won(round(d['total'] / HP['nights']))} (약 {yuan}위안)"], ['방', f"{d['room']} · {d['bed']} · {d['size']}"]]
     if d.get('btotal') and d['bf'] < 2:
         rows.append(['조식 2인 포함', f"3박 {won(d['btotal'])} (1박 약 {round(d['btotal'] / HP['nights'] / 200)}위안)" + (f" · {d['broom']}" if d['broom'] != d['room'] else '')])
+    x = d.get('mix')
+    if x:  # 침대 하나가 더 큰 방
+        b2 = f" · 2인 조식 포함 {won(x['btotal'])}" if x['btotal'] and x['bf'] < 2 else ''
+        rows.append(['한쪽 침대가 큰 방', f"{x['beds']} · {x['room']} · {x['size']} · 3박 {won(x['total'])} · " + {0: '조식 없음', 1: '조식 1인 포함'}.get(x['bf'], '조식 2인 포함') + b2])
     m = re.search(r'(\d+)월 (\d+)일 ([\d:]+)', d['cancel'])
     rows.append(['취소', f'{m[1]}월 {m[2]}일 {m[3]} 전까지 무료' if m else '취소하면 돌려받지 못해요'])
-    rows.append(['확인한 날', '2026년 12월 24일 · 트립닷컴 · 예약할 때 값이 달라질 수 있어요'])
+    rows.append(['확인한 날', day + ' · 예약할 때 값이 달라질 수 있어요'])
     return rows
 byn = {norm(p['zh']): p for p in out}
 for h in HI.get('existing', []):
