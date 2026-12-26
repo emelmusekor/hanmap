@@ -57,6 +57,9 @@ def _syl(py):
 HAN = re.compile(r'[\u4e00-\u9fff]+')
 
 
+load_phrases_dict({'崆峒': [['kong'], ['tong']]})  # 崆峒岛는 쿵퉁다오. 그냥 두면 峒을 '둥'으로 읽는다
+
+
 def translit(s):
     def rep(m):
         out = []
@@ -179,7 +182,7 @@ def reading(zh):
     import jieba, logging
     jieba.setLogLevel(logging.WARNING)
     if not getattr(reading, 'ready', False):
-        for w in ('穆峰达', '替尔泊肽', '注射液', '大药房', '毓璜顶', '所城里', '朝阳街', '蓬莱小面', '鲅鱼水饺', '海肠捞饭', '芝罘', '便宜坊', '红米肠粉', '流沙包', '艇仔粥'):
+        for w in ('穆峰达', '崆峒岛', '崆峒胜境', '东游宫', '紫微堂', '瑶池广场', '八仙街', '八仙过海', '替尔泊肽', '注射液', '大药房', '毓璜顶', '所城里', '朝阳街', '蓬莱小面', '鲅鱼水饺', '海肠捞饭', '芝罘', '便宜坊', '红米肠粉', '流沙包', '艇仔粥'):
             jieba.add_word(w)
         reading.ready = True
     s = (zh or '').replace('（', '(').replace('）', ')')

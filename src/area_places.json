@@ -471,29 +471,6 @@
    "coordSrc": "ctrip"
   },
   {
-   "ko": "쿵퉁 성징 (쿵퉁다오 섬 테마 관광지)",
-   "zh": "崆峒胜境",
-   "addr": "",
-   "area": "zhifu_old",
-   "cat": "sight",
-   "desc": "2026년 7월 28일에 문을 연 섬 관광지예요. 즈푸완 광장 YT 주부두에서 배로 20~30분 가고, 예약해야 들어갈 수 있어요. 개장 때 성인 요금은 왕복 배표를 포함해 199위안이었고, 2026년 11월 10일부터는 겨울 시간표(첫 배 10:20, 폐장 17:30)로 운영해요.",
-   "rating": 4.3,
-   "ratingSrc": "携程",
-   "src": [
-    "https://c.m.163.com/news/a/L330L0US0519FRSC.html",
-    "https://www.wingontravel.com/discovery/scenic-kongtong-wonderland-154256553",
-    "https://you.ctrip.com/sight/yantai170.html"
-   ],
-   "conf": "2+",
-   "lnglat": [
-    121.392101,
-    37.544002
-   ],
-   "coordsys": "gcj02",
-   "coordSrc": "ctrip",
-   "coordApprox": true
-  },
-  {
    "ko": "중수거 (서점·문구)",
    "zh": "钟书阁",
    "addr": "芝罘区朝阳街A20-1号",

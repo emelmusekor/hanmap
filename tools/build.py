@@ -185,6 +185,11 @@ for p in load('transit.json', []):
     ll = to_gcj(p['lnglat'], 'wgs84')
     add({'id': p['id'], 'ko': p['ko'], 'zh': p['zh'], 'area': area_by_ll(ll), 'cat': 'transit', 'desc': p['desc'], 'll': ll, 'approx': bool(p.get('approx')), 'trip': p.get('trip') or ''})
 
+# 2-1b) 쿵퉁다오: 부두와 섬 안의 곳들(좌표는 GCJ-02, 섬 안 위치는 위성사진에서 잡은 값). isle=배로 들어가는 곳
+for p in load('kongtong.json', []):
+    ll = to_gcj(p['lnglat'], 'gcj02')
+    add({**{k: v for k, v in p.items() if k != 'lnglat'}, 'area': 'isle' if p.get('isle') else p.get('area') or area_by_ll(ll), 'll': ll, 'approx': bool(p.get('approx')), 'menu': [{'zh': z, 'ko': k, 'price': ''} for z, k in p.get('menu', [])]})
+
 # 2-2) 공항 안 식당: 국제선 승객이 갈 수 있는 곳만 (보안검색 전, 국제선 출국심사 후)
 AIR = []
 for i, p in enumerate(x for x in load('airport_food.json', {}).get('places', []) if x.get('zone') in ('landside', 'intl_airside')):
@@ -448,13 +453,15 @@ for d in load('route.json', []):
             ids.append(byzh[norm(z)]); notes.append(n)
         else:
             print('!! route', d['k'], 'missing', z)
-    route.append({'k': d['k'], 'e': '', 't': d['t'], 'tips': d['tips'], 'ids': ids, 'notes': notes})
+    route.append({'k': d['k'], 'e': '💨' if d.get('alt') else '', 't': d['t'], 'tips': d['tips'], 'ids': ids, 'notes': notes, **({'alt': 1} if d.get('alt') else {})})
 # 며칠째인지는 route.json 하나만 따른다. 옛 일정의 'N일차 …' 문장은 지운다
 for p in out:
-    days = [d['k'][1:] for d in route if p['id'] in d['ids']]
+    days = [d['k'][1:] for d in route if p['id'] in d['ids'] and not d.get('alt')]
     p.pop('day', None)
     if days:
         p['day'], p['plan'] = '·'.join(days), True
+    elif any(p['id'] in d['ids'] for d in route):  # 배가 쉬는 날 일정에만 있는 곳
+        p['plan'], p['alt'] = True, 1
     for f in ('desc', 'note'):
         if re.search(r'\d일차', p.get(f) or '') and p['id'] not in ('ap_0',) and p['cat'] != 'transit':
             p[f] = ' '.join(x for x in re.split(r'(?<=[가-힣)]\.) ', p[f]) if not re.search(r'\d일차', x)).strip()
